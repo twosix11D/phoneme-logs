@@ -1008,3 +1008,37 @@
 [09:55:59] background: flush_rms
 [09:55:59] background: flush_jit_code_cache rc=0 (1=ok, 0=VM ban, -1=loi)
 [09:55:59] [EXIT] thoat sach
+[09:55:59] [FRAME-PROBE] t=120s buf 240x320 nonzero=76800/76800 (100.0%) cksum=09c422ac83f819b0
+[10:15:23] FPS hien thi=0.0/s gen moi=0.0/s vong pump=0.1/s (pacing tu-nhien, profile=custom) frame tb=40.5ms xau=495.3ms input cho max=0.0ms tb=0.0ms | pha/khung evt=0.1ms vm=0.0ms copy=0.4ms hien=2.5ms (xau evt=0.1 vm=0.1 copy=3.8 hien=15.9) heap=22.4 MB | render-thuc GL:21 UI:0 rot:5 | sock=0B/0lan/0ms sockN=0B/0lan/0ms cho=26lan/39ms(ngu=1092ms doi=0ms khoa=0ms join=0ms clinit=0ms) choN=1052ms thr=3 gc=0us/0lan(max 0us) nap:lop=0lan/0ms jar=0lan/0ms anh=0/0ms ve: draw=1885/12ms reg=3802/3ms fill=130/2ms str=0/0ms
+[10:15:23] HEARTBEAT RSS=63.7 MB free=892.7 MB (thuan=36.2 inactive=856.5) heap=22.4 MB fps=0.0 bay=-2 chedo=gpu render=GL toc-do=tu-nhien profile=custom audio=BAT malloc=87.7 MB pool=0.88 MB
+[10:15:23] RAM don (dinh ky): RSS truoc=63.7 MB sau=63.7 MB, heap Java=22.4 MB, free truoc=890.8 MB sau=888.8 MB (thuan truoc=34.3 sau=32.3, inactive truoc=856.4 sau=856.4) — da xoa 0 icon cache + 0 icon game + pool + malloc tra ve 0.0 KB. Heap Java do VM tu GC, khong ep duoc (C ABI khong co ham force-GC).
+[10:15:23] [FRAME-PROBE] t=1284s buf 240x320 nonzero=76800/76800 (100.0%) cksum=6b55b5a9f28d9452
+[10:15:23] [log-upload] loi mang: The request timed out.
+[10:15:23] [GC] [phoneMETrace][gc][962290572 us][host=80b25b964abbf3f8] end roots=2050 scanned=66156 reclaimed=58880 live=66156->7276 bytes=13295615->1328620 pause_us=165293 collections=5
+[10:15:33] foreground: reset GL backing (drawable moi sau khi ra nen)
+[10:15:33] [AUDIO] resume (het ngat quang)
+[10:15:33] WATCHDOG cuu khung seq=6508 (cho > 33ms) — lan dau tien; neu so nay tang thi duong post co van de
+[10:15:33] FPS hien thi=0.1/s gen moi=0.1/s vong pump=5.2/s (pacing tu-nhien, profile=custom) frame tb=1163097.6ms xau=1163097.6ms input cho max=0.0ms tb=0.0ms | pha/khung evt=1.2ms vm=0.8ms copy=0.3ms hien=5.8ms (xau evt=0.3 vm=0.3 copy=0.1 hien=5.8) heap=10.7 MB | render-thuc GL:1 UI:0 rot:1 | sock=0B/0lan/0ms sockN=0B/1lan/244685ms cho=1lan/198ms(ngu=129968ms doi=0ms khoa=0ms join=0ms clinit=0ms) choN=129770ms thr=3 gc=165293us/1lan(max 165293us) nap:lop=0lan/0ms jar=0lan/0ms anh=0/0ms ve: draw=65/0ms reg=72/0ms fill=0/0ms str=0/0ms
+[10:15:34] [GC] [phoneMETrace][gc][972966851 us][host=80b25b964abbf3f8] end roots=2059 scanned=7467 reclaimed=172 live=7467->7295 bytes=1361970->1331062 pause_us=6234 collections=6
+[10:15:34] [GC] [phoneMETrace][gc][972972416 us][host=80b25b964abbf3f8] end roots=2059 scanned=7295 reclaimed=0 live=7295->7295 bytes=1331062->1331062 pause_us=4793 collections=7
+[10:15:34] [GL-ERR] uploadTexture loi 0x0502 (INVALID_OPERATION) - khung loi thu 15000
+[10:15:35] [GC] [phoneMETrace][gc][973899082 us][host=80b25b964abbf3f8] end roots=2060 scanned=7540 reclaimed=243 live=7540->7297 bytes=1376576->1332310 pause_us=4139 collections=8
+[10:15:35] SOCK connect 112.213.94.23:14445 ok
+[10:15:36] pump: gen=6600 changes=6600 keys=0 state=1
+[10:15:36] pump: gen=6600 changes=6600 keys=0 state=1
+[10:15:36] pump: gen=6600 changes=6600 keys=0 state=1
+[10:15:38] FPS hien thi=32.4/s gen moi=32.4/s vong pump=154.4/s (pacing tu-nhien, profile=custom) frame tb=91.7ms xau=11179.3ms input cho max=0.0ms tb=0.0ms | pha/khung evt=0.0ms vm=0.0ms copy=0.4ms hien=1.8ms (xau evt=0.2 vm=0.2 copy=6.1 hien=17.0) heap=11.4 MB | render-thuc GL:162 UI:0 rot:0 | sock=0B/0lan/0ms sockN=2438B/2lan/100ms cho=162lan/693ms(ngu=3373ms doi=0ms khoa=0ms join=0ms clinit=0ms) choN=2679ms thr=3 gc=15166us/3lan(max 6234us) nap:lop=3lan/26ms jar=0lan/0ms anh=4/0ms ve: draw=10386/59ms reg=24908/24ms fill=1445/7ms str=0/0ms
+[10:15:43] FPS hien thi=56.8/s gen moi=56.8/s vong pump=225.2/s (pacing tu-nhien, profile=custom) frame tb=17.6ms xau=20.9ms input cho max=0.0ms tb=0.0ms | pha/khung evt=0.0ms vm=0.0ms copy=0.3ms hien=1.4ms (xau evt=0.3 vm=0.3 copy=1.8 hien=18.4) heap=11.9 MB | render-thuc GL:284 UI:0 rot:0 | sock=0B/0lan/0ms sockN=0B/0lan/0ms cho=284lan/384ms(ngu=5375ms doi=0ms khoa=0ms join=0ms clinit=0ms) choN=4990ms thr=3 gc=0us/0lan(max 0us) nap:lop=0lan/0ms jar=0lan/0ms anh=0/0ms ve: draw=20518/104ms reg=42176/31ms fill=1415/11ms str=0/0ms
+[10:15:46] [GL-ERR] uploadTexture loi 0x0502 (INVALID_OPERATION) - khung loi thu 15600
+[10:15:47] pump: gen=7200 changes=7200 keys=0 state=1
+[10:15:47] pump: gen=7200 changes=7200 keys=0 state=1
+[10:15:48] FPS hien thi=56.4/s gen moi=56.4/s vong pump=223.8/s (pacing tu-nhien, profile=custom) frame tb=17.7ms xau=24.0ms input cho max=0.0ms tb=0.0ms | pha/khung evt=0.0ms vm=0.0ms copy=0.3ms hien=1.0ms (xau evt=0.1 vm=0.0 copy=2.6 hien=10.1) heap=12.4 MB | render-thuc GL:282 UI:0 rot:0 | sock=0B/0lan/0ms sockN=0B/0lan/0ms cho=282lan/379ms(ngu=5352ms doi=0ms khoa=0ms join=0ms clinit=0ms) choN=4972ms thr=3 gc=0us/0lan(max 0us) nap:lop=0lan/0ms jar=0lan/0ms anh=0/0ms ve: draw=20631/107ms reg=42108/29ms fill=1415/11ms str=0/0ms
+[10:15:53] FPS hien thi=56.8/s gen moi=56.8/s vong pump=226.0/s (pacing tu-nhien, profile=custom) frame tb=17.6ms xau=23.3ms input cho max=0.0ms tb=0.0ms | pha/khung evt=0.0ms vm=0.0ms copy=0.3ms hien=1.2ms (xau evt=0.4 vm=0.4 copy=1.8 hien=18.0) heap=12.9 MB | render-thuc GL:284 UI:0 rot:0 | sock=0B/0lan/0ms sockN=0B/0lan/0ms cho=284lan/384ms(ngu=5361ms doi=0ms khoa=0ms join=0ms clinit=0ms) choN=4976ms thr=3 gc=0us/0lan(max 0us) nap:lop=0lan/0ms jar=0lan/0ms anh=0/0ms ve: draw=21038/109ms reg=42312/30ms fill=1420/11ms str=0/0ms
+[10:15:53] [FRAME-PROBE] t=1314s buf 240x320 nonzero=76800/76800 (100.0%) cksum=24149c023caabe54
+[10:15:53] HEARTBEAT RSS=50.5 MB free=958.6 MB (thuan=104.1 inactive=854.4) heap=12.9 MB fps=56.8 bay=-3 chedo=gpu render=GL toc-do=tu-nhien profile=custom audio=BAT malloc=82.3 MB pool=0.88 MB
+[10:15:53] RAM don (dinh ky): RSS truoc=50.5 MB sau=50.5 MB, heap Java=12.9 MB, free truoc=958.6 MB sau=958.6 MB (thuan truoc=104.2 sau=104.2, inactive truoc=854.4 sau=854.4) — da xoa 0 icon cache + 0 icon game + pool + malloc tra ve 0.0 KB. Heap Java do VM tu GC, khong ep duoc (C ABI khong co ham force-GC).
+[10:15:54] background: game dang chay — tam dung present GL (khong submit GPU work tu nen)
+[10:15:54] [AUDIO] suspend (ngat quang / app xuong nen)
+[10:15:54] background: flush_rms
+[10:15:54] background: flush_jit_code_cache rc=0 (1=ok, 0=VM ban, -1=loi)
+[10:15:54] [EXIT] thoat sach
