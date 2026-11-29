@@ -558,3 +558,39 @@
 [18:57:06] background: flush_rms
 [18:57:06] background: flush_jit_code_cache rc=0 (1=ok, 0=VM ban, -1=loi)
 [18:57:06] [EXIT] thoat sach
+[18:57:07] FPS hien thi=10.4/s gen moi=10.4/s vong pump=163.8/s (pacing 60, profile=custom) frame tb=87.7ms xau=118.5ms input cho max=0.0ms tb=0.0ms | pha/khung evt=0.1ms vm=0.1ms copy=0.3ms hien=2.0ms (xau evt=0.3 vm=0.2 copy=1.2 hien=2.3) heap=19.0 MB | render-thuc GL:52 UI:0 rot:0 | sock=0B/0lan/0ms sockN=0B/0lan/0ms cho=2lan/2ms(ngu=4474ms doi=0ms khoa=0ms join=0ms clinit=0ms) choN=4471ms thr=3 gc=0us/0lan(max 0us) nap:lop=0lan/0ms jar=0lan/0ms anh=0/0ms ve: draw=1287/12ms reg=3796/11ms fill=104/2ms str=0/0ms p95=94ms p99=100ms low1%=8.5fps blk=-
+[18:57:07] [SAMPLE] doan=1 fps=10.4 ticks=402 top: IIIllIlIIIIIIIIIIIIIIIIIIIllllIIIlIlllllIllIlIIIIIIlIlIllIIIIIlIIIllIIlIIIllllllIllIIIIlIIlllIlIIIIlIIllIIl.llllIIlllIlIlIIllIlllIIllllIlIIlllllIllIIlIIllIIlIlIlllIlllIllllllIlIIlIlllIllllIIIIIIIlIlIlIllIl(LIIlIIIIIIlIIlIIIIIlIIIlIIIIIlIIlIlllllIlllllllII 13% java.lang.String.hashCode()I 9% lIIlllIIlIIllllllIlllIIlIlIlIlIlllllIlllIIIlllIllllIIIlIIIIllllIlIIIllllllIIllIIIlllIlIIlIllIlIll.IIllllllllllllllIIIlllIIIlIlIIlIlIlllIIIIlllllIIllIIlIIlllllIIlIIlllIIIIllIIIIIIIllIlIlllllIllIlI(I)Z 7% IIIllIlIIIIIIIIIIIIIIIIIIIllllIIIlIlllllIllIlIIIIIIlIlIllIIIIIlIIIllIIlIIIllllllIllIIIIlIIlllIlIIIIlIIllIIl.llllIIlllIlIlIIllIlllIIllllIlIIlllllIllIIlIIllIIlIlIlllIlllIllllllIlIIlIlllIllllIIIIIIIlIlIlIllIl(II)I 7% lIIlllIIlIIllllllIlllIIlIlIlIlIlllllIlllIIIlllIllllIIIlIIIIllllIlIIIllllllIIllIIIlllIlIIlIllIlIll.IlIIllIlIlIIIlIIIlIIIIIlIIIlllIlIllIIIllIIIIlIIlIlIlllllIIIIIlIlIlllIlIIllIIlIlIllllIlIIllIIlllll()V 4% IIlIIIIIIlIIlIIIIIlIIIlIIIIIlIIlIlllllIlllllllIIllIlIIlIlllIIllIlIlIlllIlllIIIIIlllIIIIllIIlIIIIIllIlIlllI.llllIIlllIlIlIIllIlllIIllllIlIIlllllIllIIlIIllIIlIlIlllIlllIllllllIlIIlIlllIllllIIIIIIIlIlIlIllIl(Ljavax/microedition/lcdui/Image;IIIIIIII)V 3% IlIllIIlIIIlIIlIIlllIllllIlllIllIlIllIlllllllIllIIllllIIIllIlllIlllIIIIlIIllIIIIlIIIllIIIIllIlIIl.llllIIlllIlIlIIllIlllIIllllIlIIlllllIllIIlIIllIIlIlIlllIlllIllllllIlIIlIlllIllllIIIIIIIlIlIlIllIl(LIIlIIIIIIlIIlIIIIIlIIIlIIIIIlIIlIlllllIlllllllIIllIlIIlIll 3% lIIlllIIlIIllllllIlllIIlIlIlIlIlllllIlllIIIlllIllllIIIlIIIIllllIlIIIllllllIIllIIIlllIlIIlIllIlIll.lIIIllIIlllIllllIIllIlIIIIIlIllIIIlllIIllllIIlllIIlIIIIlIlllIIlIIIllIllIllllllIlllIlllIllIIllIlII()V 3% lIIIlllIIIIIIIllllIlllllllIIlIIlllllIlIllIIlIIIIIIIlIIlIIlIIlIllIIllIllIlIIlllIIIllIlIIlIllIlllII.llllIIlllIlIlIIllIlllIIllllIlIIlllllIllIIlIIllIIlIlIlllIlllIllllllIlIIlIlllIllllIIIIIIIlIlIlIllIl(LIIlIIIIIIlIIlIIIIIlIIIlIIIIIlIIlIlllllIlllllllIIllIlIIlIll 3% IlIllIIlIIIlIIlIIlllIllllIlllIllIlIllIlllllllIllIIllllIIIllIlllIlllIIIIlIIllIIIIlIIIllIIIIllIlIIl.IlllIIIllIllIIllIllIlIlIIlIIllllIIIIlIIIIIlIIIlIIIllllIIllIlllllIlIlIlIIlIllIIIlIIlIllIIIIIIllllI()V 3%
+[19:08:02] HEARTBEAT RSS=79.0 MB free=1212.2 MB (thuan=171.0 inactive=1041.2) heap=19.0 MB fps=10.4 bay=0 chedo=gpu render=GL toc-do=60 profile=custom audio=BAT malloc=112.5 MB pool=0.59 MB
+[19:08:02] RAM don (dinh ky): RSS truoc=79.1 MB sau=79.1 MB, heap Java=19.0 MB, free truoc=1214.6 MB sau=1214.6 MB (thuan truoc=173.2 sau=173.2, inactive truoc=1041.4 sau=1041.4) — da xoa 0 icon cache + 0 icon game + pool + malloc tra ve 0.0 KB. Heap Java do VM tu GC, khong ep duoc (C ABI khong co ham force-GC).
+[19:08:02] foreground: reset GL backing (drawable moi sau khi ra nen)
+[19:08:02] [AUDIO] resume (het ngat quang)
+[19:08:02] FPS hien thi=0.0/s gen moi=0.0/s vong pump=0.0/s (pacing 60, profile=custom) frame tb=0.0ms xau=0.0ms input cho max=0.0ms tb=0.0ms | pha/khung evt=0.0ms vm=0.0ms copy=0.0ms hien=0.0ms (xau evt=4.5 vm=0.0 copy=0.0 hien=0.0) heap=19.0 MB | render-thuc GL:0 UI:0 rot:0 | sock=0B/0lan/0ms sockN=0B/0lan/0ms cho=0lan/0ms(ngu=0ms doi=0ms khoa=0ms join=0ms clinit=0ms) choN=0ms thr=3 gc=0us/0lan(max 0us) nap:lop=0lan/0ms jar=0lan/0ms anh=0/0ms ve: draw=3/0ms reg=49/2ms fill=2/0ms str=0/0ms p95=0ms p99=0ms low1%=0.0fps blk=-
+[19:08:02] [SAMPLE] doan=1 fps=0.0 ticks=16 top: IIIllIlIIIIIIIIIIIIIIIIIIIllllIIIlIlllllIllIlIIIIIIlIlIllIIIIIlIIIllIIlIIIllllllIllIIIIlIIlllIlIIIIlIIllIIl.llllIIlllIlIlIIllIlllIIllllIlIIlllllIllIIlIIllIIlIlIlllIlllIllllllIlIIlIlllIllllIIIIIIIlIlIlIllIl(II)I 31% lIlIlIIllIIlIIlIIllIlllIIIIllIIIlIllIlIlIIIlIlIIIIIlIlllllIIIlIllIlIIIIIIllIlIIlIIlllllllIIIIllll.llllIIlllIlIlIIllIlllIIllllIlIIlllllIllIIlIIllIIlIlIlllIlllIllllllIlIIlIlllIllllIIIIIIIlIlIlIllIl()LlIlIlIIllIIlIIlIIllIlllIIIIllIIIlIllIlIlIIIlIlIIIIIlIllll 25% IIIllIlIIIIIIIIIIIIIIIIIIIllllIIIlIlllllIllIlIIIIIIlIlIllIIIIIlIIIllIIlIIIllllllIllIIIIlIIlllIlIIIIlIIllIIl.llllIIlllIlIlIIllIlllIIllllIlIIlllllIllIIlIIllIIlIlIlllIlllIllllllIlIIlIlllIllllIIIIIIIlIlIlIllIl(LIIlIIIIIIlIIlIIIIIlIIIlIIIIIlIIlIlllllIlllllllII 18% lIIlllIIlIIllllllIlllIIlIlIlIlIlllllIlllIIIlllIllllIIIlIIIIllllIlIIIllllllIIllIIIlllIlIIlIllIlIll.IIlllIllllIIIIlIIlllIllIIIIllIlIlIIIIlIIlIIIlIlIIIIIIIIIIllllllIlIIIIllIIllllllIlIllIlIllIIlIIIll(I)I 12% IIIllIlIIIIIIIIIIIIIIIIIIIllllIIIlIlllllIllIlIIIIIIlIlIllIIIIIlIIIllIIlIIIllllllIllIIIIlIIlllIlIIIIlIIllIIl.llllIIlllIlIlIIllIlllIIllllIlIIlllllIllIIlIIllIIlIlIlllIlllIllllllIlIIlIlllIllllIIIIIIIlIlIlIllIl(LIIlIIIIIIlIIlIIIIIlIIIlIIIIIlIIlIlllllIlllllllII 6% main.llllIIlllIlIlIIllIlllIIllllIlIIlllllIllIIlIIllIIlIlIlllIlllIllllllIlIIlIlllIllllIIIIIIIlIlIlIllIl.paint(Ljavax/microedition/lcdui/Graphics;)V 6%
+[19:08:02] [BLOCKED] t6:ngu:72861ms
+[19:08:02] [log-upload] loi mang: The request timed out.
+[19:08:02] [FRAME-PROBE] t=885s buf 240x320 nonzero=76606/76800 (99.7%) cksum=714d597e36341582
+[19:08:03] [GC] [phoneMETrace][gc][313240488 us][host=8b3fe23496105657] end roots=2613 scanned=57552 reclaimed=3020 live=57552->54532 bytes=10276388->9826058 pause_us=15000 collections=34
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:04] pump: gen=2400 changes=2400 keys=190 state=1
+[19:08:05] background: game dang chay — tam dung present GL (khong submit GPU work tu nen)
+[19:08:05] [AUDIO] suspend (ngat quang / app xuong nen)
+[19:08:05] background: flush_rms
+[19:08:05] background: flush_jit_code_cache rc=0 (1=ok, 0=VM ban, -1=loi)
+[19:08:05] [EXIT] thoat sach
