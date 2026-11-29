@@ -556,3 +556,60 @@
 [13:00:53] destroy_midlet rc=0 err=''
 [13:00:53] [AUDIO] reset (doi game / don sach player)
 [13:00:53] phien ket thuc: trinh chieu 4909 khung (GL 4909, UI 0) | buf cuoi: nonzero=76772/76800 cksum=9af8bd12f8948327 (probe cach 19s) | GL upload loi: 0 khung
+[13:00:53] Quet game: /var/mobile/Containers/Data/Application/8744660C-7D36-4CF5-BEAC-4467C530A7E8/Documents -> 1 file .jar
+[13:00:53] Quet game: /var/mobile/Documents -> KHONG DOC DUOC (sandbox tu choi — bo qua)
+[13:00:53] Quet game: /var/mobile/Media/Downloads -> KHONG DOC DUOC (sandbox tu choi — bo qua)
+[13:00:53] Quet game: /var/mobile/Library/Downloads -> KHONG TON TAI (bo qua)
+[13:00:53] Quet game: /var/mobile/Containers/Data/Application/8744660C-7D36-4CF5-BEAC-4467C530A7E8/Downloads -> KHONG TON TAI (bo qua)
+[13:00:53] Quet game: tong 1 file .jar trong 0.0s (sau toi da 3 cap, cap 5s, 4 muc da duyet)
+[13:00:53]   game: DragonBoy v2.3.7 class=main.GameMidlet file=NRO237_Pre1.1.jar
+[13:00:54] Chon game: DragonBoy (NRO237_Pre1.1.jar)
+[13:00:54] 1.2.4 BGRA upload: TAT — dung RGBA + swap NEON (GL_BGRA_EXT) [1.2.8: BGRA TexSubImage2D da bi tu choi truoc do]
+[13:00:54] render=GL (che do gpu, OpenGL ES 2.0, glTexSubImage2D, texture tai su dung)
+[13:00:54] VM thread bat dau. NSHomeDirectory=/var/mobile/Containers/Data/Application/8744660C-7D36-4CF5-BEAC-4467C530A7E8
+[13:00:54] Game: DragonBoy (NRO237_Pre1.1.jar) class=main.GameMidlet
+[13:00:54] c_api_version=0x00010300 (expect 0x00010300)
+[13:00:54] create OK
+[13:00:54] CORE core log opened
+[13:00:54] configure_log_file rc=0
+[13:00:54] configure(home) rc=0 err=''
+[13:00:54] configure_jit(1) rc=0 jit_status=0 jit_switch=on (1=ready, 0=unavailable; tat cong tac JIT trong Cai dat de chay interpreter nhu 1.1.7)
+[13:00:54] aot_switch=on (PHONEME_JIT_AOT=(unset); tat cong tac AOT trong Cai dat de chay nhu 1.2.4)
+[13:00:54] configure_translation(off) rc=0
+[13:00:54] configure_keymap rc=0
+[13:00:54] configure_permission_prompt rc=0
+[13:00:54] configure_app_heap(32 MB) rc=0
+[13:00:54] configure_app_frame_pacing(60 fps OVERRIDE, profile=custom) rc=0
+[13:00:54] CANH BAO: FPS Limit override — game co the chay nhanh hon thiet ke; neu sai logic / rot mang thi ve Tu nhien
+[13:00:54] [AUDIO] am thanh BAT
+[13:00:54] [AUDIO] reset (doi game / don sach player)
+[13:00:54] audio=BAT (bridge AVFoundation)
+[13:00:54] calling phoneme_start_jar ...
+[13:00:54] start_jar rc=0 err='' midlet_err=''
+[13:00:54] suite_id that=929750259 (luu de hien cache/xoa dung file)
+[13:00:54] MIDlet STARTED state=1 is_running=1
+[13:00:54] RAM baseline luc vao game: RSS=121.5 MB free=837.5 MB (thuan=96.3 inactive=741.2) heap Java=0.0 MB (heap cap=32 MB) cheDoNhe=TAT man=1.00x malloc=15.3 MB pool=0.59 MB
+[13:00:54] LCDUI ev kind=1 comp=1 type=0 idx=0 arg0=0 arg1=0 arg2=0 arg3=0 text='' detail=''
+[13:00:54] LCDUI ev kind=2 comp=100001 type=22 idx=0 arg0=0 arg1=0 arg2=0 arg3=0 text='' detail=''
+[13:00:54] LCDUI ev kind=3 comp=100001 type=22 idx=0 arg0=1 arg1=0 arg2=0 arg3=-1007 text='' detail=''
+[13:00:54] [LOAD] lan mo: STARTED -> khung dau 0.01s (buf 240x320 nonzero=0/76800 cksum=72a90bf63ffb9325 — KHUNG DAU DEN)
+[13:00:54] RENDER=GL-ACTIVE
+[13:00:54] [GC] [phoneMETrace][gc][220926097 us][host=2dcee8918c7f5389] end roots=1057 scanned=5819 reclaimed=438 live=5819->5381 bytes=990205->855055 pause_us=237 collections=1
+[13:00:55] [GC] [phoneMETrace][gc][221156404 us][host=2dcee8918c7f5389] end roots=1376 scanned=6631 reclaimed=672 live=6631->5959 bytes=1198562->1016447 pause_us=432 collections=2
+[13:00:55] [GC] [phoneMETrace][gc][221253762 us][host=2dcee8918c7f5389] end roots=1926 scanned=6971 reclaimed=353 live=6971->6618 bytes=1226025->1143177 pause_us=329 collections=3
+[13:00:55] PERM perm='javax.microedition.io.Connector.socket' resource='socket://112.213.94.23:14445' -> ALLOWED
+[13:00:55] LCDUI ev kind=4 comp=100001 type=22 idx=0 arg0=0 arg1=0 arg2=0 arg3=0 text='' detail=''
+[13:00:55] LCDUI ev kind=14 comp=0 type=0 idx=0 arg0=0 arg1=0 arg2=0 arg3=0 text='' detail=''
+[13:00:55] SOCK connect 112.213.94.23:14445 ok
+[13:00:55] [FRAME-PROBE] khung dau KHONG den sau 0.65s (nonzero=76800)
+[13:00:55] [GC] [phoneMETrace][gc][221744048 us][host=8d763a1fd0bc1562] end roots=2041 scanned=7967 reclaimed=692 live=7967->7275 bytes=1560337->1335170 pause_us=353 collections=4
+[13:00:56] POINTER pressed x=183 y=114 (canvas 240x320 frame 240x320)
+[13:00:56] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone10-3/S1795931814.txt","sha":"eaa9e3b980d9805ce93fd1be81610bb5f9e6d03b"}
+[13:00:56] POINTER dragged x=183 y=114 (canvas 240x320 frame 240x320)
+[13:00:56] POINTER released x=183 y=114 (canvas 240x320 frame 240x320)
+[13:00:58] Nguoi dung bam ve Danh sach — bao VM dung sach se.
+[13:00:58] VM loop ket thuc. gen_changes=164 reason=user-back
+[13:00:58] [phoneME-jit] attempts=0 compiled=0 executed_methods=0 rejected=0 deopt=0 bg_published=0 bg_queue_peak=0 aot_hits=0 aot_loaded=0 aot_saved=0 aot_blacklisted=0 aot_load_fail=0 aot_install_fail=0 aot_load_us=0 aot_install_calls=0 aot_install_us=0 aot_hash_us=0 aot_patch_us=0
+[13:00:58] destroy_midlet rc=0 err=''
+[13:00:58] [AUDIO] reset (doi game / don sach player)
+[13:00:58] phien ket thuc: trinh chieu 164 khung (GL 164, UI 0) | buf cuoi: nonzero=76800/76800 cksum=51aca50259cd273c (probe cach 4s) | GL upload loi: 0 khung
