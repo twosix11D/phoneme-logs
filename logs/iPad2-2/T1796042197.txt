@@ -1,4 +1,4 @@
-[2026-11-30 19:36:37] TurboTV v1.17.29 log — launch iPad2,2 iOS 9.3.5 (bootstrap) home=/var/mobile Documents=/var/mobile/Documents
+[2026-11-30 19:36:37] TurboTV v1.17.29 log — file moi tao
 [2026-11-30 19:36:37] log-upload: phien T1796042197 (file se la logs/<may>/T1796042197.txt tren kho phoneme-logs)
 [2026-11-30 19:36:37] settings restore: khong co file fallback — dung defaults
 [2026-11-30 19:36:37] TurboTV v1.17.29 launch iPad2,2 iOS 9.3.5 60fps=NO theme=YouTube streamClient=VISIONOS
@@ -306,3 +306,20 @@
 [2026-11-30 19:43:24] proxy dual write loi errno=41
 [2026-11-30 19:43:25] proxy dual write EPIPE x17 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
 [2026-11-30 19:43:26] thumb: thanh cong 60, that bai 0 (tong 60)
+[2026-11-30 19:43:28] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
+[2026-11-30 19:43:28] vao nen — background task bat dau (phat am thanh tiep tuc)
+[2026-11-30 19:43:28] vao nen v1.17.29: video rate=1.00 audio rate=1.00 userPaused=NO hls=NO pip=khong (phat nen BAT — khong pause)
+[2026-11-30 19:43:29] nen+1s player: video rate=1.00 audio rate=1.00 pip=TAT audioSession=song
+[2026-11-30 19:43:31] nen+3s: state=2 bgConLai=176s
+[2026-11-30 19:43:32] nen+3s player: video rate=1.00 audio rate=1.00 pip=TAT audioSession=song
+[2026-11-30 19:43:33] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPad2-2/T1796042197.txt","sha":"43fa43303b3954e808c41fed23e85e59bdd5baaa"}
+[2026-11-30 19:43:33] item KHONG ReadyToPlay sau 10s (q=1 itag=136 hls=NO, lien tiep 3) — coi nhu loi, chuyen duong
+[2026-11-30 19:43:34] crumb: handover bat dau — fallback q=1 itag=136 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
+[2026-11-30 19:43:34] playback FAILED/STALL q=1 itag=136 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
+[2026-11-30 19:43:34] playback FAILED/STALL q=1: bo qua buoc direct + itag doi (khong ReadyToPlay 3 lan lien tiep)
+[2026-11-30 19:43:34] build q=2 progressive itag=18 DIRECT c=VISIONOS
+[2026-11-30 19:43:35] proxy dual write EPIPE x8 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-11-30 19:43:38] ready: video tracks=1 audio tracks=1 videoSize=640x360 (q=2 itag=18 hls=NO)
+[2026-11-30 19:43:38] nen+10s: state=2 bgConLai=-1s
+[2026-11-30 19:43:38] nen+10s player: video rate=1.00 audio rate=-1.00 pip=TAT audioSession=song
+[2026-11-30 19:43:38] first frame at 0.2s (q=2 itag=18 hls=NO)
