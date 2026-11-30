@@ -1,4 +1,4 @@
-[2026-12-01 05:18:40] TurboTV v1.17.29 log — launch iPhone5,2 iOS 6.1.3 (bootstrap) home=/var/mobile Documents=/var/mobile/Documents
+[2026-12-01 05:18:40] TurboTV v1.17.29 log — file moi tao
 [2026-12-01 05:18:40] log-upload: phien T1796077120 (file se la logs/<may>/T1796077120.txt tren kho phoneme-logs)
 [2026-12-01 05:18:40] settings restore: khong co file fallback — dung defaults
 [2026-12-01 05:18:40] TurboTV v1.17.29 launch iPhone5,2 iOS 6.1.3 60fps=NO theme=YouTube streamClient=VISIONOS
@@ -559,3 +559,49 @@
 [2026-12-01 05:27:15] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
 [2026-12-01 05:27:15] vao nen — background task bat dau (phat am thanh tiep tuc)
 [2026-12-01 05:27:15] vao nen v1.17.29: video rate=1.00 audio rate=-1.00 userPaused=NO hls=YES pip=khong (phat nen BAT — khong pause)
+[2026-12-01 05:27:15] hls NEN: tra segment 55 (1147176 byte)
+[2026-12-01 05:27:15] hls NEN: yeu cau segment 56 session 5
+[2026-12-01 05:27:16] hls NEN: tra segment 56 (1175564 byte)
+[2026-12-01 05:27:16] hls NEN: yeu cau segment 57 session 5
+[2026-12-01 05:27:16] nen+1s player: video rate=1.00 audio rate=-1.00 pip=TAT audioSession=song
+[2026-12-01 05:27:16] hls NEN: tra segment 57 (1209404 byte)
+[2026-12-01 05:27:16] hls NEN: yeu cau segment 58 session 5
+[2026-12-01 05:27:17] hls NEN: tra segment 58 (1159396 byte)
+[2026-12-01 05:27:17] hls NEN: yeu cau segment 59 session 5
+[2026-12-01 05:27:17] hls NEN: tra segment 59 (1171804 byte)
+[2026-12-01 05:27:17] hls NEN: yeu cau segment 60 session 5
+[2026-12-01 05:27:18] hls NEN: tra segment 60 (1173684 byte)
+[2026-12-01 05:27:18] hls NEN: yeu cau segment 61 session 5
+[2026-12-01 05:27:18] nen+3s: state=1 bgConLai=-1s
+[2026-12-01 05:27:18] nen+3s player: video rate=1.00 audio rate=-1.00 pip=TAT audioSession=song
+[2026-12-01 05:27:18] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone5-2/T1796077120.txt","sha":"c1110d20fee6e132e2a37e1b6822ac8facc08cb0"}
+[2026-12-01 05:27:18] hls NEN: tra segment 61 (1220308 byte)
+[2026-12-01 05:27:19] hls NEN: yeu cau segment 62 session 5
+[2026-12-01 05:27:19] hls NEN: tra segment 62 (1138904 byte)
+[2026-12-01 05:27:19] hls NEN: yeu cau segment 63 session 5
+[2026-12-01 05:27:19] hls NEN: tra segment 63 (1139280 byte)
+[2026-12-01 05:27:23] hls NEN: yeu cau segment 64 session 5
+[2026-12-01 05:27:23] hls NEN: tra segment 64 (1217300 byte)
+[2026-12-01 05:27:25] nen+10s: state=1 bgConLai=-1s
+[2026-12-01 05:27:25] nen+10s player: video rate=1.00 audio rate=-1.00 pip=TAT audioSession=song
+[2026-12-01 05:27:27] playback STALL >12s at 294.8s (q=0 itag=137 hls=YES) — kich hoat fallback
+[2026-12-01 05:27:27] crumb: handover bat dau — fallback q=0 itag=137 hls=YES err=Video bị kẹt, không tải được dữ liệu.
+[2026-12-01 05:27:27] playback FAILED/STALL q=0 itag=137 hls=YES via DIRECT err=TubePro code=20 desc=Video bị kẹt, không tải được dữ liệu. underlying=(null)
+[2026-12-01 05:27:27] proxy started on 127.0.0.1:18080
+[2026-12-01 05:27:27] build q=0 dual videoItag=137 audio=a140 via PROXY c=VISIONOS
+[2026-12-01 05:27:27] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 294.8s)
+[2026-12-01 05:27:28] crumb: handover bat dau — fallback q=0 itag=137 hls=NO err=The operation could not be completed
+[2026-12-01 05:27:28] playback FAILED/STALL q=0 itag=137 hls=NO via PROXY err=AVFoundationErrorDomain code=-11800 desc=The operation could not be completed underlying=Error Domain=NSOSStatusErrorDomain Code=-12842 "The operation couldn’t be completed. (OSStatus error -12842.)"
+[2026-12-01 05:27:28] proxy dual write EPIPE x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-01 05:27:28] build q=0 dual videoItag=137 audio=a140 via DIRECT c=VISIONOS
+[2026-12-01 05:27:28] crumb: handover bat dau — fallback q=0 itag=137 hls=NO err=The operation could not be completed
+[2026-12-01 05:27:28] playback FAILED/STALL q=0 itag=137 hls=NO via DIRECT err=AVFoundationErrorDomain code=-11800 desc=The operation could not be completed underlying=Error Domain=NSOSStatusErrorDomain Code=-12842 "The operation couldn’t be completed. (OSStatus error -12842.)"
+[2026-12-01 05:27:28] build q=1 dual videoItag=136 audio=a140 via PROXY c=VISIONOS
+[2026-12-01 05:27:28] crumb: handover bat dau — fallback q=1 itag=136 hls=NO err=The operation could not be completed
+[2026-12-01 05:27:28] playback FAILED/STALL q=1 itag=136 hls=NO via PROXY err=AVFoundationErrorDomain code=-11800 desc=The operation could not be completed underlying=Error Domain=NSOSStatusErrorDomain Code=-12842 "The operation couldn’t be completed. (OSStatus error -12842.)"
+[2026-12-01 05:27:28] build q=1 dual videoItag=136 audio=a140 via DIRECT c=VISIONOS
+[2026-12-01 05:27:29] crumb: handover bat dau — fallback q=1 itag=136 hls=NO err=The operation could not be completed
+[2026-12-01 05:27:29] playback FAILED/STALL q=1 itag=136 hls=NO via DIRECT err=AVFoundationErrorDomain code=-11800 desc=The operation could not be completed underlying=Error Domain=NSOSStatusErrorDomain Code=-12842 "The operation couldn’t be completed. (OSStatus error -12842.)"
+[2026-12-01 05:27:29] build q=2 progressive itag=18 DIRECT c=VISIONOS
+[2026-12-01 05:27:30] ready: video tracks=1 audio tracks=1 videoSize=640x360 (q=2 itag=18 hls=NO)
+[2026-12-01 05:27:30] first frame at 0.3s (q=2 itag=18 hls=NO)
