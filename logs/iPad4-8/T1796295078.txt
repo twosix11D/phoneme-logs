@@ -105,3 +105,204 @@
 [2026-12-04 17:27:58] background task re-arm lan 1 (phat nen van BAT)
 [2026-12-04 17:27:58] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
 [2026-12-04 17:27:58] vao nen — background task bat dau (phat am thanh tiep tuc)
+[2026-12-04 17:27:59] MEMORY WARNING — bo nho trong 19 MB — xa session cu + cache thumb
+[2026-12-04 17:27:59] thumb cache cleared (memory warning)
+[2026-12-04 17:28:01] playback STALL >12s at 536.8s (q=2 itag=18 hls=NO) — kich hoat fallback
+[2026-12-04 17:28:01] crumb: handover bat dau — fallback q=2 itag=18 hls=NO err=Video bị kẹt, không tải được dữ liệu.
+[2026-12-04 17:28:01] playback FAILED/STALL q=2 itag=18 hls=NO via DIRECT err=TubePro code=20 desc=Video bị kẹt, không tải được dữ liệu. underlying=(null)
+[2026-12-04 17:28:01] nen+3s: state=0 bgConLai=-1s
+[2026-12-04 17:28:02] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPad4-8/T1796295078.txt","sha":"1f18f2e8133d19ea87433af0269c2f995c490fdc"}
+[2026-12-04 17:28:08] nen+10s: state=0 bgConLai=-1s
+[2026-12-04 17:34:30] chapter -> seek 1043s
+[2026-12-04 17:34:31] crumb: seek bat dau -> 1043.0s (dur 2517.0s q=2 hls=NO seg~208 ram=10MB sess=? item=ready)
+[2026-12-04 17:34:31] crumb: seek completion finished=1 serial=3
+[2026-12-04 17:34:31] crumb: seek xong 1043.0s
+[2026-12-04 17:34:34] player: bam Thu lai — chay lai fetchStreams
+[2026-12-04 17:34:34] fetchStreams kJUJ3kfwy1I: LUOT 1/8 VISIONOS (VD=CgtaQW4yaUN2, daDangNhap=NO, pot=-)
+[2026-12-04 17:34:34] fetchWatchdog reset luot 1 (da cho 0s, cua so moi 120s, cap 150s)
+[2026-12-04 17:34:35] hlsManifestUrl CAP NHAT cho kJUJ3kfwy1I (duong cuoi D6)
+[2026-12-04 17:34:35] streams: chon audio '' (trackId , cach dau-tien, vung vi)
+[2026-12-04 17:34:35] audio tracks: 2 ban — chon Bản âm thanh 139 (itag 139) | Bản âm thanh 139(139), Bản âm thanh 140(140)
+[2026-12-04 17:34:35] fetchStreams kJUJ3kfwy1I: VISIONOS khong co progressive — lay them itag 18 tu ANDROID
+[2026-12-04 17:34:35] fetchStreams kJUJ3kfwy1I: da gop progressive ANDROID (18/22/37) vao stream VISIONOS
+[2026-12-04 17:34:35] fetchStreams kJUJ3kfwy1I c=VISIONOS keys=(
+    18,
+    a140,
+    "a140-index",
+    "a140-init",
+    audioItag,
+    audioTracks,
+    captionTracks,
+    v133,
+    "v133-index",
+    "v133-init",
+    v134,
+    "v134-index",
+    "v134-init",
+    v135,
+    "v135-index",
+    "v135-init",
+    v160,
+    "v160-index",
+    "v160-init",
+    v298,
+    "v298-index",
+    "v298-init",
+    v299,
+    "v299-index",
+    "v299-init"
+) duration=2517
+[2026-12-04 17:34:35] chat luong mac dinh: 720p -> q=1 auto=NO
+[2026-12-04 17:34:35] build q=1 HLS remux itag=298 audio=a140 c=VISIONOS (thu duong TS truoc)
+[2026-12-04 17:34:35] hls open OK session=2 video segs=444 audio segs=253 duration=2516.8s vTimescale=15360 aTimescale=44100
+[2026-12-04 17:34:35] HLS open OK q=1 playlist=http://127.0.0.1:18090/2/p.m3u8
+[2026-12-04 17:34:35] crumb: handover xong — HLS session 2 q=1 at 0.0s
+[2026-12-04 17:34:35] sabr TVHTML5 /player khong co SABR URL (playability UNPLAYABLE) — thu ANDROID
+[2026-12-04 17:34:35] crumb: handover bat dau — fallback q=1 itag=298 hls=YES err=Could not connect to the server.
+[2026-12-04 17:34:35] playback FAILED/STALL q=1 itag=298 hls=YES via DIRECT err=NSURLErrorDomain code=-1004 desc=Could not connect to the server. underlying=Error Domain=NSOSStatusErrorDomain Code=-1004 "(null)"
+[2026-12-04 17:34:35] proxy started on 127.0.0.1:18080
+[2026-12-04 17:34:35] build q=1 dual videoItag=298 audio=a140 via PROXY c=VISIONOS
+[2026-12-04 17:34:35] sabr mo session ANDROID SABR OK (du phong)
+[2026-12-04 17:34:36] proxy dual write EPIPE x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-04 17:34:36] sabr PO token: Create tra HTTP 403 (key co the bi khoa)
+[2026-12-04 17:34:36] sabr PO token: challenge khong giai duoc
+[2026-12-04 17:34:36] sabr PO token: khong san sang (qua 70s hoac BotGuard loi) — thu SABR khong token
+[2026-12-04 17:34:36] SABR gan vao HLS session 2 (itag 298)
+[2026-12-04 17:34:45] item KHONG ReadyToPlay sau 10s (q=1 itag=298 hls=NO, lien tiep 1) — coi nhu loi, chuyen duong
+[2026-12-04 17:34:45] crumb: handover bat dau — fallback q=1 itag=298 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
+[2026-12-04 17:34:45] playback FAILED/STALL q=1 itag=298 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
+[2026-12-04 17:34:45] build q=1 dual videoItag=298 audio=a140 via DIRECT c=VISIONOS
+[2026-12-04 17:34:46] proxy dual write loi errno=41
+[2026-12-04 17:34:55] ready: video tracks=1 audio tracks=0 videoSize=1280x720 (q=1 itag=298 hls=NO)
+[2026-12-04 17:34:57] playback STALL >12s at 0.0s (q=1 itag=298 hls=NO) — kich hoat fallback
+[2026-12-04 17:34:57] crumb: handover bat dau — fallback q=1 itag=298 hls=NO err=Video bị kẹt, không tải được dữ liệu.
+[2026-12-04 17:34:57] playback FAILED/STALL q=1 itag=298 hls=NO via DIRECT err=TubePro code=20 desc=Video bị kẹt, không tải được dữ liệu. underlying=(null)
+[2026-12-04 17:34:57] build q=2 progressive itag=18 DIRECT c=VISIONOS
+[2026-12-04 17:35:07] item KHONG ReadyToPlay sau 10s (q=2 itag=18 hls=NO, lien tiep 1) — coi nhu loi, chuyen duong
+[2026-12-04 17:35:07] crumb: handover bat dau — fallback q=2 itag=18 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
+[2026-12-04 17:35:07] playback FAILED/STALL q=2 itag=18 hls=NO via DIRECT err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
+[2026-12-04 17:35:17] player: bam Thu lai — chay lai fetchStreams
+[2026-12-04 17:35:17] fetchStreams kJUJ3kfwy1I: LUOT 1/8 VISIONOS (VD=CgtaQW4yaUN2, daDangNhap=NO, pot=-)
+[2026-12-04 17:35:17] fetchWatchdog reset luot 1 (da cho 0s, cua so moi 120s, cap 150s)
+[2026-12-04 17:35:17] hlsManifestUrl CAP NHAT cho kJUJ3kfwy1I (duong cuoi D6)
+[2026-12-04 17:35:17] streams: chon audio '' (trackId , cach dau-tien, vung vi)
+[2026-12-04 17:35:17] audio tracks: 2 ban — chon Bản âm thanh 139 (itag 139) | Bản âm thanh 139(139), Bản âm thanh 140(140)
+[2026-12-04 17:35:17] fetchStreams kJUJ3kfwy1I: VISIONOS khong co progressive — lay them itag 18 tu ANDROID
+[2026-12-04 17:35:17] fetchStreams kJUJ3kfwy1I: da gop progressive ANDROID (18/22/37) vao stream VISIONOS
+[2026-12-04 17:35:17] fetchStreams kJUJ3kfwy1I c=VISIONOS keys=(
+    18,
+    a140,
+    "a140-index",
+    "a140-init",
+    audioItag,
+    audioTracks,
+    captionTracks,
+    v133,
+    "v133-index",
+    "v133-init",
+    v134,
+    "v134-index",
+    "v134-init",
+    v135,
+    "v135-index",
+    "v135-init",
+    v160,
+    "v160-index",
+    "v160-init",
+    v298,
+    "v298-index",
+    "v298-init",
+    v299,
+    "v299-index",
+    "v299-init"
+) duration=2517
+[2026-12-04 17:35:17] chat luong mac dinh: 720p -> q=1 auto=NO
+[2026-12-04 17:35:17] build q=1 HLS remux itag=298 audio=a140 c=VISIONOS (thu duong TS truoc)
+[2026-12-04 17:35:17] hls open OK session=3 video segs=444 audio segs=253 duration=2516.8s vTimescale=15360 aTimescale=44100
+[2026-12-04 17:35:17] HLS open OK q=1 playlist=http://127.0.0.1:18090/3/p.m3u8
+[2026-12-04 17:35:17] crumb: handover xong — HLS session 3 q=1 at 0.0s
+[2026-12-04 17:35:18] crumb: handover bat dau — fallback q=1 itag=298 hls=YES err=Could not connect to the server.
+[2026-12-04 17:35:18] playback FAILED/STALL q=1 itag=298 hls=YES via DIRECT err=NSURLErrorDomain code=-1004 desc=Could not connect to the server. underlying=Error Domain=NSOSStatusErrorDomain Code=-1004 "(null)"
+[2026-12-04 17:35:18] build q=1 dual videoItag=298 audio=a140 via PROXY c=VISIONOS
+[2026-12-04 17:35:18] proxy dual write EPIPE x2 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-04 17:35:18] sabr TVHTML5 /player khong co SABR URL (playability UNPLAYABLE) — thu ANDROID
+[2026-12-04 17:35:18] sabr mo session ANDROID SABR OK (du phong)
+[2026-12-04 17:35:18] sabr PO token: Create tra HTTP 403 (key co the bi khoa)
+[2026-12-04 17:35:18] sabr PO token: challenge khong giai duoc
+[2026-12-04 17:35:18] sabr PO token: khong san sang (qua 70s hoac BotGuard loi) — thu SABR khong token
+[2026-12-04 17:35:18] SABR gan vao HLS session 3 (itag 298)
+[2026-12-04 17:35:21] quality tap -> q=2 auto=NO at 0.0s
+[2026-12-04 17:35:21] crumb: handover bat dau — doi chat luong q=2 at 0.0s
+[2026-12-04 17:35:21] build q=2 progressive itag=18 DIRECT c=VISIONOS
+[2026-12-04 17:35:31] item KHONG ReadyToPlay sau 10s (q=2 itag=18 hls=NO, lien tiep 1) — coi nhu loi, chuyen duong
+[2026-12-04 17:35:31] crumb: handover bat dau — fallback q=2 itag=18 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
+[2026-12-04 17:35:31] playback FAILED/STALL q=2 itag=18 hls=NO via DIRECT err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
+[2026-12-04 17:35:32] crumb: handover bat dau — fallback q=2 itag=18 hls=NO err=The request timed out.
+[2026-12-04 17:35:32] playback FAILED/STALL q=2 itag=18 hls=NO via DIRECT err=NSURLErrorDomain code=-1001 desc=The request timed out. underlying=Error Domain=NSOSStatusErrorDomain Code=-1001 "(null)"
+[2026-12-04 17:35:37] dislikes: 40
+[2026-12-04 17:35:37] sponsorblock: video khong co doan bo qua
+[2026-12-04 17:35:37] fetchStreams HTZvm4c4SEA: LUOT 1/8 VISIONOS (VD=CgtaQW4yaUN2, daDangNhap=NO, pot=-)
+[2026-12-04 17:35:37] fetchWatchdog reset luot 1 (da cho 0s, cua so moi 120s, cap 150s)
+[2026-12-04 17:35:38] hlsManifestUrl CAP NHAT cho HTZvm4c4SEA (duong cuoi D6)
+[2026-12-04 17:35:38] streams: chon audio '' (trackId , cach dau-tien, vung vi)
+[2026-12-04 17:35:38] audio tracks: 2 ban — chon Bản âm thanh 139 (itag 139) | Bản âm thanh 139(139), Bản âm thanh 140(140)
+[2026-12-04 17:35:38] fetchStreams HTZvm4c4SEA: VISIONOS khong co progressive — lay them itag 18 tu ANDROID
+[2026-12-04 17:35:38] fetchStreams HTZvm4c4SEA: da gop progressive ANDROID (18/22/37) vao stream VISIONOS
+[2026-12-04 17:35:38] fetchStreams HTZvm4c4SEA c=VISIONOS keys=(
+    18,
+    a140,
+    "a140-index",
+    "a140-init",
+    audioItag,
+    audioTracks,
+    captionTracks,
+    v133,
+    "v133-index",
+    "v133-init",
+    v134,
+    "v134-index",
+    "v134-init",
+    v135,
+    "v135-index",
+    "v135-init",
+    v136,
+    "v136-index",
+    "v136-init",
+    v137,
+    "v137-index",
+    "v137-init",
+    v160,
+    "v160-index",
+    "v160-init"
+) duration=3556
+[2026-12-04 17:35:38] chat luong mac dinh: 720p -> q=1 auto=NO
+[2026-12-04 17:35:38] build q=1 HLS remux itag=136 audio=a140 c=VISIONOS (thu duong TS truoc)
+[2026-12-04 17:35:38] hls open OK session=4 video segs=711 audio segs=357 duration=3555.9s vTimescale=15360 aTimescale=44100
+[2026-12-04 17:35:38] HLS open OK q=1 playlist=http://127.0.0.1:18090/4/p.m3u8
+[2026-12-04 17:35:38] crumb: handover xong — HLS session 4 q=1 at 0.0s
+[2026-12-04 17:35:38] crumb: handover bat dau — fallback q=1 itag=136 hls=YES err=Could not connect to the server.
+[2026-12-04 17:35:38] playback FAILED/STALL q=1 itag=136 hls=YES via DIRECT err=NSURLErrorDomain code=-1004 desc=Could not connect to the server. underlying=Error Domain=NSOSStatusErrorDomain Code=-1004 "(null)"
+[2026-12-04 17:35:38] build q=1 dual videoItag=136 audio=a140 via PROXY c=VISIONOS
+[2026-12-04 17:35:38] sabr TVHTML5 /player khong co SABR URL (playability UNPLAYABLE) — thu ANDROID
+[2026-12-04 17:35:38] proxy dual write EPIPE x2 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-04 17:35:38] sabr mo session ANDROID SABR OK (du phong)
+[2026-12-04 17:35:39] sabr PO token: Create tra HTTP 403 (key co the bi khoa)
+[2026-12-04 17:35:39] sabr PO token: challenge khong giai duoc
+[2026-12-04 17:35:39] sabr PO token: khong san sang (qua 70s hoac BotGuard loi) — thu SABR khong token
+[2026-12-04 17:35:39] SABR gan vao HLS session 4 (itag 136)
+[2026-12-04 17:35:45] watchNext HTZvm4c4SEA: 12 goi y, 0 chuong
+[2026-12-04 17:35:45] related: 12 video (OK)
+[2026-12-04 17:35:47] watch panels: 0 chuong, 20 binh luan (co ma dang)
+[2026-12-04 17:35:47] thumb: thanh cong 60, that bai 0 (tong 60)
+[2026-12-04 17:35:48] item KHONG ReadyToPlay sau 10s (q=1 itag=136 hls=NO, lien tiep 1) — coi nhu loi, chuyen duong
+[2026-12-04 17:35:48] crumb: handover bat dau — fallback q=1 itag=136 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
+[2026-12-04 17:35:48] playback FAILED/STALL q=1 itag=136 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
+[2026-12-04 17:35:48] build q=1 dual videoItag=136 audio=a140 via DIRECT c=VISIONOS
+[2026-12-04 17:35:58] item KHONG ReadyToPlay sau 10s (q=1 itag=136 hls=NO, lien tiep 2) — coi nhu loi, chuyen duong
+[2026-12-04 17:35:58] crumb: handover bat dau — fallback q=1 itag=136 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
+[2026-12-04 17:35:58] playback FAILED/STALL q=1 itag=136 hls=NO via DIRECT err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
+[2026-12-04 17:35:58] playback FAILED/STALL q=1: bo qua buoc direct + itag doi (khong ReadyToPlay 2 lan lien tiep)
+[2026-12-04 17:35:58] build q=2 progressive itag=18 DIRECT c=VISIONOS
+[2026-12-04 17:36:01] ready: video tracks=1 audio tracks=1 videoSize=640x360 (q=2 itag=18 hls=NO)
+[2026-12-04 17:36:02] first frame at 0.2s (q=2 itag=18 hls=NO)
+[2026-12-04 17:45:17] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
