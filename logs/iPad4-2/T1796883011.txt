@@ -3186,3 +3186,37 @@
 [2026-12-10 16:53:12] hls NEN: tra segment 601 (2177416 byte)
 [2026-12-10 17:40:23] background task het han — dung tai nen
 [2026-12-10 17:51:05] background task re-arm lan 1 (phat nen van BAT)
+[2026-12-10 17:51:05] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
+[2026-12-10 17:51:05] vao nen — background task bat dau (phat am thanh tiep tuc)
+[2026-12-10 17:51:05] gian doan am thanh BAT DAU - video rate=-1.00 (cho het gian doan)
+[2026-12-10 17:51:05] gian doan am thanh BAT DAU - video rate=-1.00 (cho het gian doan)
+[2026-12-10 17:51:05] gian doan am thanh BAT DAU - video rate=0.00 (cho het gian doan)
+[2026-12-10 17:51:08] nen+3s: state=0 bgConLai=-1s
+[2026-12-10 17:51:08] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPad4-2/T1796883011.txt","sha":"53e97f7515e36c987dbfcf34b94b0be7ebe9e846"}
+[2026-12-10 17:51:09] playback STALL >12s at 3143.1s (q=0 itag=299 hls=YES) — kich hoat fallback
+[2026-12-10 17:51:09] crumb: handover bat dau — fallback q=0 itag=299 hls=YES err=Video bị kẹt, không tải được dữ liệu.
+[2026-12-10 17:51:09] playback FAILED/STALL q=0 itag=299 hls=YES via DIRECT err=TubePro code=20 desc=Video bị kẹt, không tải được dữ liệu. underlying=(null)
+[2026-12-10 17:51:09] proxy started on 127.0.0.1:18080
+[2026-12-10 17:51:09] build q=0 dual videoItag=299 audio=a140 via PROXY c=VISIONOS
+[2026-12-10 17:51:09] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 3143.1s)
+[2026-12-10 17:51:09] proxy dual write EPIPE x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-10 17:51:15] nen+10s: state=0 bgConLai=-1s
+[2026-12-10 17:51:19] item KHONG ReadyToPlay sau 10s (q=0 itag=299 hls=NO, lien tiep 1) — coi nhu loi, chuyen duong
+[2026-12-10 17:51:19] crumb: handover bat dau — fallback q=0 itag=299 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
+[2026-12-10 17:51:19] playback FAILED/STALL q=0 itag=299 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
+[2026-12-10 17:51:19] build q=0 dual videoItag=299 audio=a140 via DIRECT c=VISIONOS
+[2026-12-10 17:51:21] proxy dual write EPIPE x20 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-10 17:51:29] item KHONG ReadyToPlay sau 10s (q=0 itag=299 hls=NO, lien tiep 2) — coi nhu loi, chuyen duong
+[2026-12-10 17:51:29] crumb: handover bat dau — fallback q=0 itag=299 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
+[2026-12-10 17:51:29] playback FAILED/STALL q=0 itag=299 hls=NO via DIRECT err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
+[2026-12-10 17:51:29] playback FAILED/STALL q=0: bo qua buoc direct + itag doi (khong ReadyToPlay 2 lan lien tiep)
+[2026-12-10 17:51:29] build q=1 dual videoItag=298 audio=a140 via PROXY c=VISIONOS
+[2026-12-10 17:51:31] proxy dual write EPIPE x2 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-10 17:51:39] item KHONG ReadyToPlay sau 10s (q=1 itag=298 hls=NO, lien tiep 3) — coi nhu loi, chuyen duong
+[2026-12-10 17:51:39] crumb: handover bat dau — fallback q=1 itag=298 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
+[2026-12-10 17:51:39] playback FAILED/STALL q=1 itag=298 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
+[2026-12-10 17:51:39] playback FAILED/STALL q=1: bo qua buoc direct + itag doi (khong ReadyToPlay 3 lan lien tiep)
+[2026-12-10 17:51:39] build q=2 progressive itag=18 DIRECT c=VISIONOS
+[2026-12-10 17:51:40] ready: video tracks=1 audio tracks=1 videoSize=640x360 (q=2 itag=18 hls=NO)
+[2026-12-10 17:51:41] first frame at 0.3s (q=2 itag=18 hls=NO)
+[2026-12-10 17:51:41] proxy dual write EPIPE x10 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
