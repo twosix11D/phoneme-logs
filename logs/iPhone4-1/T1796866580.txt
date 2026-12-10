@@ -1,4 +1,4 @@
-[2026-12-10 08:36:20] TurboTV v1.17.29 log — launch iPhone4,1 iOS 9.3.6 (bootstrap) home=/var/mobile Documents=/var/mobile/Documents
+[2026-12-10 08:36:20] TurboTV v1.17.29 log — file moi tao
 [2026-12-10 08:36:20] log-upload: phien T1796866580 (file se la logs/<may>/T1796866580.txt tren kho phoneme-logs)
 [2026-12-10 08:36:20] settings restore: khong co file fallback — dung defaults
 [2026-12-10 08:36:20] TurboTV v1.17.29 launch iPhone4,1 iOS 9.3.6 60fps=NO theme=YouTube streamClient=VISIONOS
@@ -247,3 +247,32 @@
 [2026-12-10 08:42:33] playback FAILED/STALL q=0 itag=298 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
 [2026-12-10 08:42:33] build q=0 dual videoItag=135 audio=a140 via PROXY c=VISIONOS
 [2026-12-10 08:42:34] proxy dual write EPIPE x4 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-10 08:42:38] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
+[2026-12-10 08:42:38] vao nen — background task bat dau (phat am thanh tiep tuc)
+[2026-12-10 08:42:38] vao nen v1.17.29: video rate=1.00 audio rate=1.00 userPaused=NO hls=NO pip=khong (phat nen BAT — khong pause)
+[2026-12-10 08:42:39] nen+1s player: video rate=1.00 audio rate=1.00 pip=TAT audioSession=song
+[2026-12-10 08:42:41] nen+3s: state=1 bgConLai=176s
+[2026-12-10 08:42:41] nen+3s player: video rate=1.00 audio rate=1.00 pip=TAT audioSession=song
+[2026-12-10 08:42:43] item KHONG ReadyToPlay sau 10s (q=0 itag=135 hls=NO, lien tiep 2) — coi nhu loi, chuyen duong
+[2026-12-10 08:42:43] crumb: handover bat dau — fallback q=0 itag=135 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
+[2026-12-10 08:42:43] playback FAILED/STALL q=0 itag=135 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
+[2026-12-10 08:42:43] playback FAILED/STALL q=0: bo qua buoc direct + itag doi (khong ReadyToPlay 2 lan lien tiep)
+[2026-12-10 08:42:43] build q=1 dual videoItag=298 audio=a140 via PROXY c=VISIONOS
+[2026-12-10 08:42:44] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone4-1/T1796866580.txt","sha":"e4917afd327297e64962817d72912d0f50e649f2"}
+[2026-12-10 08:42:44] proxy dual write EPIPE x10 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-10 08:42:48] nen+10s: state=1 bgConLai=169s
+[2026-12-10 08:42:48] nen+10s player: video rate=1.00 audio rate=1.00 pip=TAT audioSession=song
+[2026-12-10 08:42:53] item KHONG ReadyToPlay sau 10s (q=1 itag=298 hls=NO, lien tiep 3) — coi nhu loi, chuyen duong
+[2026-12-10 08:42:53] crumb: handover bat dau — fallback q=1 itag=298 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
+[2026-12-10 08:42:53] playback FAILED/STALL q=1 itag=298 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
+[2026-12-10 08:42:53] playback FAILED/STALL q=1: bo qua buoc direct + itag doi (khong ReadyToPlay 3 lan lien tiep)
+[2026-12-10 08:42:54] build q=2 dual videoItag=134 audio=a140 via PROXY c=VISIONOS
+[2026-12-10 08:42:55] proxy dual write EPIPE x9 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-10 08:43:04] item KHONG ReadyToPlay sau 10s (q=2 itag=134 hls=NO, lien tiep 4) — coi nhu loi, chuyen duong
+[2026-12-10 08:43:04] crumb: handover bat dau — fallback q=2 itag=134 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
+[2026-12-10 08:43:04] playback FAILED/STALL q=2 itag=134 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
+[2026-12-10 08:43:04] playback FAILED/STALL q=2: bo qua buoc direct + itag doi (khong ReadyToPlay 4 lan lien tiep)
+[2026-12-10 08:43:10] proxy dual write EPIPE x2 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-10 08:43:27] proxy dual write EPIPE x3 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-10 08:43:41] proxy dual write EPIPE x4 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-10 08:44:11] gian doan am thanh BAT DAU - video rate=0.00 (cho het gian doan)
