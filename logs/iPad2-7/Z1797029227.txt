@@ -1,0 +1,283 @@
+[2026-12-11 14:47:07] LOG: da xoay log — file cu 50.9 MB (>= 20 MB) da tu xoa, tao log moi (2.3.26)
+[2026-12-11 14:47:07] TurboZalo 2.3.26 khoi dong (session Z1797029227, may iPad2,7)
+[2026-12-11 14:47:07] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-11 14:47:07] KHOI DONG: bat dau nap du lieu local
+[2026-12-11 14:47:07] DU LIEU MAY: da nap 5 hoi thoai, 5 ban (tu lan truoc)
+[2026-12-11 14:47:07] KHOI DONG: nap du lieu local xong: 5 hoi thoai, 5 ban
+[2026-12-11 14:47:07] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.26 | CFBundleShortVersionString=2.3.26 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-11 14:47:08] KHOI DONG: da dung tab bar
+[2026-12-11 14:47:08] LIST: dong 0 ten='Long Pham' xemtruoc=':-(('
+[2026-12-11 14:47:08] LIST: dong 1 ten='Lê Vỹ' xemtruoc=''
+[2026-12-11 14:47:08] LIST: dong 2 ten='Nhỏ Ơi' xemtruoc=''
+[2026-12-11 14:47:08] LIST: dong 3 ten='Trần Mai Bảo Trâm' xemtruoc=''
+[2026-12-11 14:47:08] LIST: dong 4 ten='Zalo' xemtruoc=''
+[2026-12-11 14:47:08] SESS: mirror cookie sang .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,zpsid,zpw_sek,_zlang,app.event.zalo.me)
+[2026-12-11 14:47:08] Khoi phuc: co phien luu (uid=613292977469317679), kiem tra jr/userinfo
+[2026-12-11 14:47:08] NOTIFY: mo app — xoa badge (2)
+[2026-12-11 14:47:08] RAM: khoi dong 13.8 MB (resident)
+[2026-12-11 14:47:08] Khoi phuc: phien con han, ten=Long Phạm
+[2026-12-11 14:47:08] CTX: goi getServerInfo host=https://wpa.chat.zalo.me (sp_mtn=-1 bkt=-1)
+[2026-12-11 14:47:08] CTX: getServerInfo HTTP 200, 61658 byte
+[2026-12-11 14:47:08] LP: host tu getServerInfo: ctrs_new=https://ws4-ctl.chat.zalo.me chts_new=https://lp3-msg.chat.zalo.me (dang dung lp_control=https://ws4-ctl.chat.zalo.me)
+[2026-12-11 14:47:08] CTX: getServerInfo xong, ping_interval=180000 ms
+[2026-12-11 14:47:08] API: tai danh sach ban be + nhom
+[2026-12-11 14:47:08] WS: co 7 wsUrls: 1:ws3-msg.chat.zalo.me, 2:ws4-msg.chat.zalo.me, 3:ws5-msg.chat.zalo.me, 4:ws1-msg.chat.zalo.me, 5:ws2-msg.chat.zalo.me, 6:ws8-msg.chat.zalo.me, 7:ws12-msg.chat.zalo.me
+[2026-12-11 14:47:08] LP: vong lp_control bat dau (host=https://ws4-ctl.chat.zalo.me, kieu=PC697, queue=4,5,14,17,18,19,20,603_1,603_0,604_0, timeout=15s, loi nghi 5s)
+[2026-12-11 14:47:09] WS: thu URL 1/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=1797029229018&zpw_ver=697&zpw_type=3...) kieu=PC697
+[2026-12-11 14:47:09] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=ECDHE-RSA-AES256-GCM-SHA384 (sau 0.2s)
+[2026-12-11 14:47:09] WS: socket VoIP da gan co (fd=21)
+[2026-12-11 14:47:09] VOIP-SOCKET adopt fd=21 (stream giu mo, adopted=1)
+[2026-12-11 14:47:09] WS: gui handshake: GET /?t=1797029229018&zpw_ver=697&zpw_type=30 (bo header day du, cookie co, ten=[zpw_sek,_zlang,__zi,zpsid,zpw_sek,app.event.zalo.me])
+[2026-12-11 14:47:09] VOIP-SOCKET DATA fd=21 (appState=mo)
+[2026-12-11 14:47:09] API: getlg xong: 0 nhom
+[2026-12-11 14:47:09] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-11 14:47:09] WS: listener da mo
+[2026-12-11 14:47:09] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-11 14:47:09] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=PC697
+[2026-12-11 14:47:09] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-11 14:47:09] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-11 14:47:09] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-11 14:47:09] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-11 14:47:09] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-11 14:47:09] WS: ping moi 15000 ms
+[2026-12-11 14:47:09] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-11 14:47:09] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-11 14:47:09] API: getfriends xong: 5 ban
+[2026-12-11 14:47:09] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-11 14:47:09] API: danh sach xong: 5 hoi thoai, 5 ban
+[2026-12-11 14:47:09] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 1/7)
+[2026-12-11 14:47:09] API: dong bo xong: 5 hoi thoai (5 co avatar, 1 co tin cuoi), 5 ban
+[2026-12-11 14:47:09] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-11 14:47:09] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-11 14:47:09] Avatar: tai 0 anh, loi 0 (tu dia: 5)
+[2026-12-11 14:47:09] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-11 14:47:09] VOIP-SOCKET drop fd=21 (rc=0, adopted con lai=0)
+[2026-12-11 14:47:09] WS: tim home shard VoIP (AUTHEN rong) — sang URL 2/7
+[2026-12-11 14:47:09] WS: thu URL 2/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws4-msg.chat.zalo.me:443 (path /?t=1797029229582&zpw_ver=697&zpw_type=3...) kieu=PC697
+[2026-12-11 14:47:09] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=ECDHE-RSA-AES256-GCM-SHA384 (sau 0.1s)
+[2026-12-11 14:47:09] WS: socket VoIP da gan co (fd=41)
+[2026-12-11 14:47:09] VOIP-SOCKET adopt fd=41 (stream giu mo, adopted=1)
+[2026-12-11 14:47:09] WS: gui handshake: GET /?t=1797029229582&zpw_ver=697&zpw_type=30 (bo header day du, cookie co, ten=[zpw_sek,_zlang,__zi,zpsid,zpw_sek,app.event.zalo.me])
+[2026-12-11 14:47:09] VOIP-SOCKET DATA fd=41 (appState=mo)
+[2026-12-11 14:47:09] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-11 14:47:09] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-11 14:47:09] WS: listener da mo
+[2026-12-11 14:47:09] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=PC697
+[2026-12-11 14:47:09] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-11 14:47:09] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-11 14:47:09] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-11 14:47:09] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-11 14:47:09] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-11 14:47:09] WS: ping moi 15000 ms
+[2026-12-11 14:47:09] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-11 14:47:09] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-11 14:47:09] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-11 14:47:09] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 2/7)
+[2026-12-11 14:47:09] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-11 14:47:09] VOIP-SOCKET drop fd=41 (rc=0, adopted con lai=0)
+[2026-12-11 14:47:09] WS: tim home shard VoIP (AUTHEN rong) — sang URL 3/7
+[2026-12-11 14:47:09] WS: thu URL 3/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws5-msg.chat.zalo.me:443 (path /?t=1797029229890&zpw_ver=697&zpw_type=3...) kieu=PC697
+[2026-12-11 14:47:09] POLL: dang tra ve keys=groupMsgs,lastActionIdOther,msgs,pageMsgs,clearUnreads,lastActionId,more,clearUnreadsReact
+[2026-12-11 14:47:09] POLL: poll thay 1 tin (gop co loc trung theo cliMsgId/msgId)
+[2026-12-11 14:47:10] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=ECDHE-RSA-AES256-GCM-SHA384 (sau 0.2s)
+[2026-12-11 14:47:10] WS: socket VoIP da gan co (fd=41)
+[2026-12-11 14:47:10] VOIP-SOCKET adopt fd=41 (stream giu mo, adopted=1)
+[2026-12-11 14:47:10] WS: gui handshake: GET /?t=1797029229890&zpw_ver=697&zpw_type=30 (bo header day du, cookie co, ten=[zpw_sek,_zlang,__zi,zpsid,zpw_sek,app.event.zalo.me])
+[2026-12-11 14:47:10] VOIP-SOCKET DATA fd=41 (appState=mo)
+[2026-12-11 14:47:10] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-11 14:47:10] WS: listener da mo
+[2026-12-11 14:47:10] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-11 14:47:10] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=PC697
+[2026-12-11 14:47:10] LP: giai ma response data = AES-zpw_enk (lan dau — dinh dang that cua server)
+[2026-12-11 14:47:10] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-11 14:47:10] LP: voip act=request ts=1796994762 tuoi=34468s params=co uidN=co
+[2026-12-11 14:47:10] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-11 14:47:10] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-11 14:47:10] LP: voip request CU/stale-replay (tuoi=34468s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:10] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-11 14:47:10] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-11 14:47:10] LP: voip act=answer_ack ts=1796994774 tuoi=34456s params=co uidN=co
+[2026-12-11 14:47:10] WS: ping moi 15000 ms
+[2026-12-11 14:47:10] LP: voip act=end_call ts=1796994775 tuoi=34455s params=co uidN=co
+[2026-12-11 14:47:10] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-11 14:47:10] LP: voip cancel CU/stale-replay (tuoi=34455s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:10] LP: voip act=request ts=1796994778 tuoi=34452s params=co uidN=co
+[2026-12-11 14:47:10] API: loi moi xong: den 0, da gui 0, goi y 0
+[2026-12-11 14:47:10] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-11 14:47:10] LP: voip request CU/stale-replay (tuoi=34452s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:10] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-11 14:47:10] LP: voip act=cancel ts=1796994806 tuoi=34424s params=co uidN=co
+[2026-12-11 14:47:10] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 3/7)
+[2026-12-11 14:47:10] LP: voip cancel CU/stale-replay (tuoi=34424s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:10] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-11 14:47:10] LP: voip act=request ts=1796995934 tuoi=33296s params=co uidN=co
+[2026-12-11 14:47:10] VOIP-SOCKET drop fd=41 (rc=0, adopted con lai=0)
+[2026-12-11 14:47:10] LP: voip request CU/stale-replay (tuoi=33296s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:10] WS: tim home shard VoIP (AUTHEN rong) — sang URL 4/7
+[2026-12-11 14:47:10] LP: voip act=cancel ts=1796995950 tuoi=33280s params=co uidN=co
+[2026-12-11 14:47:10] WS: thu URL 4/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws1-msg.chat.zalo.me:443 (path /?t=1797029230344&zpw_ver=697&zpw_type=3...) kieu=PC697
+[2026-12-11 14:47:10] LP: voip cancel CU/stale-replay (tuoi=33280s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:10] LP: voip act=request ts=1796995954 tuoi=33276s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip request CU/stale-replay (tuoi=33276s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:10] LP: voip act=answer_ack ts=1796995959 tuoi=33271s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip act=request ts=1796995978 tuoi=33252s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip request CU/stale-replay (tuoi=33252s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:10] LP: voip act=cancel ts=1796995988 tuoi=33242s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip cancel CU/stale-replay (tuoi=33242s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:10] LP: voip act=request ts=1796995991 tuoi=33239s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip request CU/stale-replay (tuoi=33239s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:10] LP: voip act=cancel ts=1796996009 tuoi=33221s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip cancel CU/stale-replay (tuoi=33221s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:10] LP: voip act=request ts=1796996012 tuoi=33218s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip request CU/stale-replay (tuoi=33218s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:10] LP: voip act=answer_ack ts=1796996016 tuoi=33214s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip act=end_call ts=1796996030 tuoi=33200s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip cancel CU/stale-replay (tuoi=33200s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:10] LP: voip act=ring_ring ts=1796996037 tuoi=33193s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip act=answer ts=1796996038 tuoi=33192s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip act=end_call ts=1796996046 tuoi=33184s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip cancel CU/stale-replay (tuoi=33184s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:10] LP: voip act=request ts=1796997388 tuoi=31842s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip request CU/stale-replay (tuoi=31842s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:10] LP: voip act=cancel ts=1796997393 tuoi=31837s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip cancel CU/stale-replay (tuoi=31837s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:10] LP: voip act=request ts=1796997407 tuoi=31823s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip request CU/stale-replay (tuoi=31823s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:10] LP: voip act=cancel ts=1796997411 tuoi=31819s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip cancel CU/stale-replay (tuoi=31819s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:10] LP: voip act=request ts=1796997414 tuoi=31816s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip request CU/stale-replay (tuoi=31816s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:10] LP: poll #1 ok kieu=PC697 lastActionId=1833726500863 qs={14:1832385177023,17:8584655630643,18:8584655630643,19:1298195691783,20:1298195691783,4:1833726500863,5:1832385177023,603_0:1832385177023,603_1:1832385177023,604_0:1832385177023} controls=24 voip=24 khac={} more=1
+[2026-12-11 14:47:10] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=ECDHE-RSA-AES256-GCM-SHA384 (sau 0.1s)
+[2026-12-11 14:47:10] WS: socket VoIP da gan co (fd=41)
+[2026-12-11 14:47:10] VOIP-SOCKET adopt fd=41 (stream giu mo, adopted=1)
+[2026-12-11 14:47:10] WS: gui handshake: GET /?t=1797029230344&zpw_ver=697&zpw_type=30 (bo header day du, cookie co, ten=[zpw_sek,_zlang,__zi,zpsid,zpw_sek,app.event.zalo.me])
+[2026-12-11 14:47:10] VOIP-SOCKET DATA fd=41 (appState=mo)
+[2026-12-11 14:47:10] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-11 14:47:10] WS: listener da mo
+[2026-12-11 14:47:10] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-11 14:47:10] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-11 14:47:10] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-11 14:47:10] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=PC697
+[2026-12-11 14:47:10] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-11 14:47:10] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-11 14:47:10] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-11 14:47:10] WS: ping moi 15000 ms
+[2026-12-11 14:47:10] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-11 14:47:10] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-11 14:47:10] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-11 14:47:10] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 4/7)
+[2026-12-11 14:47:10] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-11 14:47:10] VOIP-SOCKET drop fd=41 (rc=0, adopted con lai=0)
+[2026-12-11 14:47:10] WS: tim home shard VoIP (AUTHEN rong) — sang URL 5/7
+[2026-12-11 14:47:10] WS: thu URL 5/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws2-msg.chat.zalo.me:443 (path /?t=1797029230684&zpw_ver=697&zpw_type=3...) kieu=PC697
+[2026-12-11 14:47:10] LP: voip act=answer_ack ts=1796997419 tuoi=31811s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip act=end_call ts=1796997445 tuoi=31785s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip cancel CU/stale-replay (tuoi=31785s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:10] LP: voip act=request ts=1796997450 tuoi=31780s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip request CU/stale-replay (tuoi=31780s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:10] LP: voip act=answer_ack ts=1796997456 tuoi=31774s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip act=end_call ts=1796997474 tuoi=31756s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip cancel CU/stale-replay (tuoi=31756s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:10] LP: voip act=request ts=1796997481 tuoi=31749s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip request CU/stale-replay (tuoi=31749s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:10] LP: voip act=cancel ts=1796997485 tuoi=31745s params=co uidN=co
+[2026-12-11 14:47:10] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=ECDHE-RSA-AES256-GCM-SHA384 (sau 0.1s)
+[2026-12-11 14:47:10] LP: voip cancel CU/stale-replay (tuoi=31745s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:10] LP: voip act=ring_ring ts=1796997490 tuoi=31740s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip act=answer ts=1796997494 tuoi=31736s params=co uidN=co
+[2026-12-11 14:47:10] WS: socket VoIP da gan co (fd=41)
+[2026-12-11 14:47:10] LP: voip act=request ts=1796997501 tuoi=31729s params=co uidN=co
+[2026-12-11 14:47:10] VOIP-SOCKET adopt fd=41 (stream giu mo, adopted=1)
+[2026-12-11 14:47:10] LP: voip request CU/stale-replay (tuoi=31729s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:10] WS: gui handshake: GET /?t=1797029230684&zpw_ver=697&zpw_type=30 (bo header day du, cookie co, ten=[zpw_sek,_zlang,__zi,zpsid,zpw_sek,app.event.zalo.me])
+[2026-12-11 14:47:10] LP: voip act=cancel ts=1796997504 tuoi=31726s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip cancel CU/stale-replay (tuoi=31726s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:10] LP: voip act=request ts=1796997506 tuoi=31724s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip request CU/stale-replay (tuoi=31724s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:10] LP: voip act=cancel ts=1796997530 tuoi=31700s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip cancel CU/stale-replay (tuoi=31700s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:10] LP: voip act=request ts=1796998668 tuoi=30562s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip request CU/stale-replay (tuoi=30562s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:10] VOIP-SOCKET DATA fd=41 (appState=mo)
+[2026-12-11 14:47:10] LP: voip act=answer_ack ts=1796998677 tuoi=30553s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip act=request ts=1796998690 tuoi=30540s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip request CU/stale-replay (tuoi=30540s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:10] LP: voip act=cancel ts=1796998694 tuoi=30536s params=co uidN=co
+[2026-12-11 14:47:10] LP: voip cancel CU/stale-replay (tuoi=30536s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:10] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-11 14:47:10] LP: voip act=request ts=1796998696 tuoi=30534s params=co uidN=co
+[2026-12-11 14:47:10] WS: listener da mo
+[2026-12-11 14:47:10] LP: voip request CU/stale-replay (tuoi=30534s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:10] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-11 14:47:10] LP: voip act=answer_ack ts=1796998706 tuoi=30524s params=co uidN=co
+[2026-12-11 14:47:10] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=PC697
+[2026-12-11 14:47:10] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-11 14:47:10] LP: voip act=end_call ts=1796998716 tuoi=30514s params=co uidN=co
+[2026-12-11 14:47:10] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-11 14:47:10] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-11 14:47:10] LP: voip cancel CU/stale-replay (tuoi=30514s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:11] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-11 14:47:11] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-11 14:47:11] LP: voip act=request ts=1797000793 tuoi=28437s params=co uidN=co
+[2026-12-11 14:47:11] WS: ping moi 15000 ms
+[2026-12-11 14:47:11] LP: voip request CU/stale-replay (tuoi=28437s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:11] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-11 14:47:11] LP: voip act=answer_ack ts=1797000798 tuoi=28432s params=co uidN=co
+[2026-12-11 14:47:11] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-11 14:47:11] LP: voip act=end_call ts=1797000810 tuoi=28420s params=co uidN=co
+[2026-12-11 14:47:11] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-11 14:47:11] LP: voip cancel CU/stale-replay (tuoi=28420s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:11] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 5/7)
+[2026-12-11 14:47:11] LP: voip act=request ts=1797000816 tuoi=28414s params=co uidN=co
+[2026-12-11 14:47:11] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-11 14:47:11] LP: voip request CU/stale-replay (tuoi=28414s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:11] VOIP-SOCKET drop fd=41 (rc=0, adopted con lai=0)
+[2026-12-11 14:47:11] LP: voip act=answer_ack ts=1797000818 tuoi=28412s params=co uidN=co
+[2026-12-11 14:47:11] WS: tim home shard VoIP (AUTHEN rong) — sang URL 6/7
+[2026-12-11 14:47:11] LP: voip act=request ts=1797000829 tuoi=28401s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip request CU/stale-replay (tuoi=28401s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:11] WS: thu URL 6/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws8-msg.chat.zalo.me:443 (path /?t=1797029231121&zpw_ver=697&zpw_type=3...) kieu=PC697
+[2026-12-11 14:47:11] LP: voip act=answer_ack ts=1797000833 tuoi=28397s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip act=request ts=1797000858 tuoi=28372s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip request CU/stale-replay (tuoi=28372s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:11] LP: voip act=answer_ack ts=1797000860 tuoi=28370s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip act=request ts=1797000876 tuoi=28354s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip request CU/stale-replay (tuoi=28354s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:11] LP: voip act=answer_ack ts=1797000881 tuoi=28349s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip act=end_call ts=1797000906 tuoi=28324s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip cancel CU/stale-replay (tuoi=28324s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:11] LP: voip act=request ts=1797000910 tuoi=28320s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip request CU/stale-replay (tuoi=28320s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:11] LP: voip act=answer_ack ts=1797000920 tuoi=28310s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip act=end_call ts=1797000933 tuoi=28297s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip cancel CU/stale-replay (tuoi=28297s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:11] LP: voip act=request ts=1797000937 tuoi=28293s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip request CU/stale-replay (tuoi=28293s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:11] LP: voip act=answer_ack ts=1797000940 tuoi=28290s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip act=end_call ts=1797000948 tuoi=28282s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip cancel CU/stale-replay (tuoi=28282s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:11] LP: voip act=request ts=1797001871 tuoi=27359s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip request CU/stale-replay (tuoi=27359s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:11] LP: voip act=answer_ack ts=1797001875 tuoi=27355s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip act=request ts=1797001897 tuoi=27333s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip request CU/stale-replay (tuoi=27333s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:11] LP: voip act=answer_ack ts=1797001899 tuoi=27331s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip act=request ts=1797001929 tuoi=27301s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip request CU/stale-replay (tuoi=27301s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:11] LP: voip act=answer_ack ts=1797001938 tuoi=27292s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip act=end_call ts=1797001947 tuoi=27283s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip cancel CU/stale-replay (tuoi=27283s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:11] LP: voip act=request ts=1797001956 tuoi=27274s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip request CU/stale-replay (tuoi=27274s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:11] LP: voip act=answer_ack ts=1797001958 tuoi=27272s params=co uidN=co
+[2026-12-11 14:47:11] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=ECDHE-RSA-AES256-GCM-SHA384 (sau 0.1s)
+[2026-12-11 14:47:11] LP: voip act=request ts=1797004120 tuoi=25110s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip request CU/stale-replay (tuoi=25110s >20) -> bo qua, khong ring/prejoin
+[2026-12-11 14:47:11] LP: voip act=answer_ack ts=1797004123 tuoi=25107s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip act=end_call ts=1797004136 tuoi=25094s params=co uidN=co
+[2026-12-11 14:47:11] LP: voip cancel CU/stale-replay (tuoi=25094s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-11 14:47:11] WS: socket VoIP da gan co (fd=41)
+[2026-12-11 14:47:11] VOIP-SOCKET adopt fd=41 (stream giu mo, adopted=1)
+[2026-12-11 14:47:11] LP: poll #2 ok kieu=PC697 lastActionId=1833726500863 qs={14:1832385177023,17:8584655630643,18:8584655630643,19:1298195691783,20:1298269099624,4:1833726500863,5:1832385177023,603_0:1832385177023,603_1:1832385177023,604_0:1832385177023} controls=50 voip=50 khac={} more=1
+[2026-12-11 14:47:11] WS: gui handshake: GET /?t=1797029231121&zpw_ver=697&zpw_type=30 (bo header day du, cookie co, ten=[zpw_sek,_zlang,__zi,zpsid,zpw_sek,app.event.zalo.me])
