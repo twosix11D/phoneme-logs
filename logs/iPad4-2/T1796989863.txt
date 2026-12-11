@@ -241,3 +241,27 @@
 [2026-12-11 18:53:17] sabr SABR cookie moi: 34 byte (backoff 0ms)
 [2026-12-11 18:53:17] sabr SABR segment 12000ms: server tra segment khac startMs (lay segment phu hop nhat)
 [2026-12-11 18:53:17] hls segment 2 video qua SABR (3090926 byte)
+[2026-12-11 18:53:21] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
+[2026-12-11 18:53:21] vao nen — background task bat dau (phat am thanh tiep tuc)
+[2026-12-11 18:53:22] PiP: da goi startPictureInPicture (cho delegate xac nhan)
+[2026-12-11 18:53:22] vao nen v1.17.29: tu bat PiP (Home) — video rate=1.00
+[2026-12-11 18:53:22] vao nen v1.17.29: video rate=1.00 audio rate=-1.00 userPaused=NO hls=YES pip=dang bat (phat nen BAT — khong pause)
+[2026-12-11 18:53:23] nen+1s player: video rate=1.00 audio rate=-1.00 pip=BAT audioSession=song
+[2026-12-11 18:53:24] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPad4-2/T1796989863.txt","sha":"7b152bc3633ae7cf11bb78ff0f8067d695e5f507"}
+[2026-12-11 18:53:25] nen+3s: state=2 bgConLai=-1s
+[2026-12-11 18:53:25] nen+3s player: video rate=1.00 audio rate=-1.00 pip=BAT audioSession=song
+[2026-12-11 18:53:32] nen+10s: state=2 bgConLai=-1s
+[2026-12-11 18:53:32] nen+10s player: video rate=1.00 audio rate=-1.00 pip=BAT audioSession=song
+[2026-12-11 18:53:55] playback STALL >12s at 29.5s (q=0 itag=137 hls=YES) — kich hoat fallback
+[2026-12-11 18:53:55] crumb: handover bat dau — fallback q=0 itag=137 hls=YES err=Video bị kẹt, không tải được dữ liệu.
+[2026-12-11 18:53:55] playback FAILED/STALL q=0 itag=137 hls=YES via DIRECT err=TubePro code=20 desc=Video bị kẹt, không tải được dữ liệu. underlying=(null)
+[2026-12-11 18:53:55] proxy started on 127.0.0.1:18080
+[2026-12-11 18:53:55] build q=0 dual videoItag=137 audio=a140 via PROXY c=VISIONOS
+[2026-12-11 18:53:55] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 29.5s)
+[2026-12-11 18:53:56] proxy dual write EPIPE x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-11 18:53:58] proxy HLS write loi errno=41
+[2026-12-11 18:54:05] item KHONG ReadyToPlay sau 10s (q=0 itag=137 hls=NO, lien tiep 1) — coi nhu loi, chuyen duong
+[2026-12-11 18:54:05] crumb: handover bat dau — fallback q=0 itag=137 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
+[2026-12-11 18:54:05] playback FAILED/STALL q=0 itag=137 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
+[2026-12-11 18:54:05] build q=0 dual videoItag=137 audio=a140 via DIRECT c=VISIONOS
+[2026-12-11 18:54:07] proxy dual write EPIPE x18 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
