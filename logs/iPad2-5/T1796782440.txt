@@ -2502,3 +2502,33 @@
 [2026-12-11 22:19:57] playback FAILED/STALL q=2 itag=135 hls=NO via DIRECT err=NSURLErrorDomain code=-1102 desc=You do not have permission to access the requested resource. underlying=Error Domain=NSOSStatusErrorDomain Code=-12660 "(null)"
 [2026-12-11 22:20:53] background task het han — dung tai nen
 [2026-12-12 07:24:43] background task re-arm lan 3 (phat nen van BAT)
+[2026-12-12 07:24:43] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
+[2026-12-12 07:24:43] vao nen — background task bat dau (phat am thanh tiep tuc)
+[2026-12-12 07:24:43] Auto: len 2 -> 1 (on dinh 32686s)
+[2026-12-12 07:24:43] quality tap -> q=1 auto=NO at 0.0s
+[2026-12-12 07:24:43] crumb: handover bat dau — doi chat luong q=1 at 0.0s
+[2026-12-12 07:24:43] build q=1 HLS remux itag=136 audio=a140 c=VISIONOS (thu duong TS truoc)
+[2026-12-12 07:24:44] hls fetch HTTP 403 range 740-14043 rr1---sn-8qj-uccz.googlevideo.com itag=136 ip=14.174.122.47 exp=1796804131
+[2026-12-12 07:24:44] hls fetch HTTP 403 range 0-739 rr1---sn-8qj-uccz.googlevideo.com itag=136 ip=14.174.122.47 exp=1796804131
+[2026-12-12 07:24:44] hls fetch HTTP 403 range 732-7795 rr1---sn-8qj-uccz.googlevideo.com itag=139 ip=14.174.122.47 exp=1796804131
+[2026-12-12 07:24:44] hls fetch HTTP 403 range 0-731 rr1---sn-8qj-uccz.googlevideo.com itag=139 ip=14.174.122.47 exp=1796804131
+[2026-12-12 07:24:44] hls open FAILED: Error Domain=TubePro Code=11 "Không đọc được init video (HTTP 403)" UserInfo={NSLocalizedDescription=Không đọc được init video (HTTP 403)}
+[2026-12-12 07:24:44] HLS open FAILED q=1: Error Domain=TubePro Code=11 "Không đọc được init video (HTTP 403)" UserInfo={NSLocalizedDescription=Không đọc được init video (HTTP 403)} -> roi ve dual-player
+[2026-12-12 07:24:44] build q=1 dual videoItag=136 audio=a140 via PROXY c=VISIONOS
+[2026-12-12 07:24:45] crumb: handover bat dau — fallback q=1 itag=136 hls=NO err=Could not connect to the server.
+[2026-12-12 07:24:45] playback FAILED/STALL q=1 itag=136 hls=NO via PROXY err=NSURLErrorDomain code=-1004 desc=Could not connect to the server. underlying=Error Domain=NSOSStatusErrorDomain Code=-1004 "(null)"
+[2026-12-12 07:24:45] build q=1 dual videoItag=136 audio=a140 via DIRECT c=VISIONOS
+[2026-12-12 07:24:45] crumb: handover bat dau — fallback q=1 itag=136 hls=NO err=You do not have permission to access the requested resource.
+[2026-12-12 07:24:45] playback FAILED/STALL q=1 itag=136 hls=NO via DIRECT err=NSURLErrorDomain code=-1102 desc=You do not have permission to access the requested resource. underlying=Error Domain=NSOSStatusErrorDomain Code=-12660 "(null)"
+[2026-12-12 07:24:45] build q=2 dual videoItag=134 audio=a140 via PROXY c=VISIONOS
+[2026-12-12 07:24:45] crumb: handover bat dau — fallback q=2 itag=134 hls=NO err=Could not connect to the server.
+[2026-12-12 07:24:45] playback FAILED/STALL q=2 itag=134 hls=NO via PROXY err=NSURLErrorDomain code=-1004 desc=Could not connect to the server. underlying=Error Domain=NSOSStatusErrorDomain Code=-1004 "(null)"
+[2026-12-12 07:24:46] build q=2 dual videoItag=134 audio=a140 via DIRECT c=VISIONOS
+[2026-12-12 07:24:46] crumb: handover bat dau — fallback q=2 itag=134 hls=NO err=You do not have permission to access the requested resource.
+[2026-12-12 07:24:46] playback FAILED/STALL q=2 itag=134 hls=NO via DIRECT err=NSURLErrorDomain code=-1102 desc=You do not have permission to access the requested resource. underlying=Error Domain=NSOSStatusErrorDomain Code=-12660 "(null)"
+[2026-12-12 07:24:46] build q=2 dual videoItag=135 audio=a140 via DIRECT c=VISIONOS
+[2026-12-12 07:24:46] crumb: handover bat dau — fallback q=2 itag=135 hls=NO err=You do not have permission to access the requested resource.
+[2026-12-12 07:24:46] playback FAILED/STALL q=2 itag=135 hls=NO via DIRECT err=NSURLErrorDomain code=-1102 desc=You do not have permission to access the requested resource. underlying=Error Domain=NSOSStatusErrorDomain Code=-12660 "(null)"
+[2026-12-12 07:24:46] nen+3s: state=0 bgConLai=-1s
+[2026-12-12 07:24:47] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPad2-5/T1796782440.txt","sha":"d8b94aec6a9453e21f42e38010f79dd143ae0705"}
+[2026-12-12 07:24:53] nen+10s: state=1 bgConLai=-1s
