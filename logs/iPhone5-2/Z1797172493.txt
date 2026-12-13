@@ -216,3 +216,778 @@
 [2026-12-13 21:34:54] QR: buoc 1 xong, login version=***1423.
 [2026-12-13 21:34:54] QR: buoc 2 xong (logininfo HTTP 200)
 [2026-12-13 21:34:54] QR: da tao ma, het han sau 60s
+[2026-12-13 21:35:05] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone5-2/Z***2493.txt","sha":"495057fe2d761e374b9793ba598750e15a1902de"}
+[2026-12-13 21:35:06] QR: buoc 4 raw: {"error_code":0,"error_message":"","data":{"avatar":"https://s120-ava-talk.zadn.vn/0/9/c/f/19/120/4e766e26e577eddfcb***4712b17f0.jpg","display_name":"Vinh","chatUid":"***0051"}}
+[2026-12-13 21:35:06] QR: da quet xong, ten=Vinh
+[2026-12-13 21:35:21] QR: cho xac nhan 15 giay — chua thay xac nhan
+[2026-12-13 21:35:23] QR: buoc 5 raw: {"error_code":0,"error_message":"","data":{"chatUid":"***0051"}}
+[2026-12-13 21:35:23] QR: buoc 5 khong co url (error_code=0) — dung checkSession mac dinh (nhu zca-js)
+[2026-12-13 21:35:23] QR: xac nhan xong (buoc 5/6)
+[2026-12-13 21:35:23] QR: buoc 6a xong (checkSession HTTP 200)
+[2026-12-13 21:35:23] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,_zlang,zpsid,zpw_sek)
+[2026-12-13 21:35:23] Dang nhap xong: ten=Vinh avatar=co
+[2026-12-13 21:35:23] QR: imei <cat> da tao (uuid-md5)
+[2026-12-13 21:35:23] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,_zlang,zpsid,zpw_sek)
+[2026-12-13 21:35:23] CTX: goi getServerInfo host=https://wpa.chat.zalo.me (sp_mtn=-1 bkt=-1)
+[2026-12-13 21:35:24] CTX: getServerInfo HTTP 200, 61685 byte
+[2026-12-13 21:35:24] LP: host tu getServerInfo: ctrs_new=https://ws3-ctl.chat.zalo.me chts_new=https://lp6-msg.chat.zalo.me (dang dung lp_control=https://ws3-ctl.chat.zalo.me)
+[2026-12-13 21:35:24] CTX: getServerInfo truoc phien xong, dr_config sp_mtn=1 bkt=35
+[2026-12-13 21:35:24] CTX: goi getLoginInfo host=https://wpa.chat.zalo.me (zcid co, enk <cat>, cookie <cat> co, ten: zpw_sek(.chat.zalo.me), __zi(.zalo.me), _zlang(.zalo.me), zpsid(.zalo.me), zpw_sek(.zalo.me))
+[2026-12-13 21:35:24] CTX: getLoginInfo HTTP 200, 36816 byte
+[2026-12-13 21:35:24] LP: host tu getLoginInfo: ctrs_new=https://ws1-ctl.chat.zalo.me chts_new=https://lp5-msg.chat.zalo.me fallback_LP=https://hws.chat.zalo.me
+[2026-12-13 21:35:24] CTX: getLoginInfo xong: uid=***0051 secretKey=co serviceMap=co wsUrls=7
+[2026-12-13 21:35:24] CTX: goi getServerInfo host=https://wpa.chat.zalo.me (sp_mtn=1 bkt=35)
+[2026-12-13 21:35:24] CTX: getServerInfo HTTP 200, 61683 byte
+[2026-12-13 21:35:24] LP: host tu getServerInfo: ctrs_new=https://ws1-ctl.chat.zalo.me chts_new=https://lp9-msg.chat.zalo.me (dang dung lp_control=https://ws1-ctl.chat.zalo.me)
+[2026-12-13 21:35:24] CTX: getServerInfo xong, ping_interval=180000 ms
+[2026-12-13 21:35:24] QR: context xong (secretKey/serviceMap/wsUrls co du)
+[2026-12-13 21:35:24] Dang nhap xong: ten=Vinh — vao man chinh ngay (WS mo sau)
+[2026-12-13 21:35:24] Khoi phuc: da luu phien sau QR (uid=***0051, context du)
+[2026-12-13 21:35:24] MAN CHINH: dang dong man dang nhap
+[2026-12-13 21:35:24] API: tai danh sach ban be + nhom
+[2026-12-13 21:35:24] LP: vong lp_control bat dau (host=https://ws1-ctl.chat.zalo.me, kieu=30, queue=4,5,14,17,18,19,20,603_1,603_0,604_0, timeout=15s, loi nghi 5s)
+[2026-12-13 21:35:24] WS: co 7 wsUrls: 1:ws4-msg.chat.zalo.me, 2:ws2-msg.chat.zalo.me, 3:ws12-msg.chat.zalo.me, 4:ws8-msg.chat.zalo.me, 5:ws5-msg.chat.zalo.me, 6:ws3-msg.chat.zalo.me, 7:ws1-msg.chat.zalo.me
+[2026-12-13 21:35:24] WS: thu URL 1/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws4-msg.chat.zalo.me:443 (path /?t=***4282&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-13 21:35:24] API: getfriends xong: 65 ban
+[2026-12-13 21:35:24] API: getlg xong: 3 nhom, dang lay ten nhom
+[2026-12-13 21:35:24] LP: giai ma response data = AES-zpw_enk <cat> dau — dinh dang that cua server)
+[2026-12-13 21:35:24] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-13 21:35:24] API: getmg-v2 xong (ten nhom)
+[2026-12-13 21:35:24] API: danh sach xong: 68 hoi thoai, 65 ban
+[2026-12-13 21:35:24] API: dong bo xong: 68 hoi thoai (65 co avatar, 0 co tin cuoi), 65 ban
+[2026-12-13 21:35:24] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-13 21:35:24] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-13 21:35:24] MAN CHINH: da mo (dismiss xong)
+[2026-12-13 21:35:24] API: tai danh sach ban be + nhom
+[2026-12-13 21:35:24] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.5s)
+[2026-12-13 21:35:24] WS: socket VoIP da gan co (fd=20)
+[2026-12-13 21:35:24] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-13 21:35:24] WS: gui handshake: GET /?t=***4282&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-13 21:35:24] VOIP-SOCKET DATA fd=20 (appState=mo)
+[2026-12-13 21:35:24] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-13 21:35:24] WS: listener da mo
+[2026-12-13 21:35:24] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-13 21:35:24] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-13 21:35:24] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-13 21:35:24] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-13 21:35:24] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-13 21:35:24] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-13 21:35:24] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-13 21:35:24] WS: ping moi 15000 ms
+[2026-12-13 21:35:24] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:24] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:24] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:24] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 1/7)
+[2026-12-13 21:35:24] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-13 21:35:24] VOIP-SOCKET drop fd=20 (rc=0, adopted con lai=0)
+[2026-12-13 21:35:24] WS: tim home shard VoIP (AUTHEN rong) — sang URL 2/7
+[2026-12-13 21:35:24] WS: thu URL 2/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws2-msg.chat.zalo.me:443 (path /?t=***4948&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-13 21:35:25] API: getfriends xong: 65 ban
+[2026-12-13 21:35:25] API: getlg xong: 3 nhom, dang lay ten nhom
+[2026-12-13 21:35:25] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-13 21:35:25] API: getmg-v2 xong (ten nhom)
+[2026-12-13 21:35:25] API: danh sach xong: 68 hoi thoai, 65 ban
+[2026-12-13 21:35:25] API: dong bo xong: 68 hoi thoai (65 co avatar, 0 co tin cuoi), 65 ban
+[2026-12-13 21:35:25] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-13 21:35:25] Avatar: tai 1 anh, loi 0 (tu dia: 0)
+[2026-12-13 21:35:25] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-13 21:35:25] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.5s)
+[2026-12-13 21:35:25] WS: socket VoIP da gan co (fd=20)
+[2026-12-13 21:35:25] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-13 21:35:25] WS: gui handshake: GET /?t=***4948&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-13 21:35:25] VOIP-SOCKET DATA fd=20 (appState=mo)
+[2026-12-13 21:35:25] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-13 21:35:25] WS: listener da mo
+[2026-12-13 21:35:25] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-13 21:35:25] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-13 21:35:25] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-13 21:35:25] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-13 21:35:25] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-13 21:35:25] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-13 21:35:25] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-13 21:35:25] WS: ping moi 15000 ms
+[2026-12-13 21:35:25] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:25] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:25] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:25] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 2/7)
+[2026-12-13 21:35:25] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-13 21:35:25] VOIP-SOCKET drop fd=20 (rc=0, adopted con lai=0)
+[2026-12-13 21:35:25] WS: tim home shard VoIP (AUTHEN rong) — sang URL 3/7
+[2026-12-13 21:35:25] WS: thu URL 3/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws12-msg.chat.zalo.me:443 (path /?t=***5627&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-13 21:35:25] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-13 21:35:25] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.0s)
+[2026-12-13 21:35:25] WS: socket VoIP da gan co (fd=20)
+[2026-12-13 21:35:25] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-13 21:35:25] WS: gui handshake: GET /?t=***5627&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-13 21:35:25] VOIP-SOCKET DATA fd=20 (appState=mo)
+[2026-12-13 21:35:25] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-13 21:35:25] WS: listener da mo
+[2026-12-13 21:35:25] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-13 21:35:25] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-13 21:35:25] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-13 21:35:25] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-13 21:35:25] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-13 21:35:25] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-13 21:35:25] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-13 21:35:25] WS: ping moi 15000 ms
+[2026-12-13 21:35:25] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:25] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:25] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:25] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 3/7)
+[2026-12-13 21:35:25] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-13 21:35:25] VOIP-SOCKET drop fd=20 (rc=0, adopted con lai=0)
+[2026-12-13 21:35:25] WS: tim home shard VoIP (AUTHEN rong) — sang URL 4/7
+[2026-12-13 21:35:25] WS: thu URL 4/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws8-msg.chat.zalo.me:443 (path /?t=***5809&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-13 21:35:25] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-13 21:35:25] WS: socket VoIP da gan co (fd=20)
+[2026-12-13 21:35:25] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-13 21:35:25] WS: gui handshake: GET /?t=***5809&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-13 21:35:25] VOIP-SOCKET DATA fd=20 (appState=mo)
+[2026-12-13 21:35:25] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-13 21:35:25] WS: listener da mo
+[2026-12-13 21:35:25] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-13 21:35:25] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-13 21:35:25] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-13 21:35:25] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-13 21:35:25] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-13 21:35:25] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-13 21:35:25] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-13 21:35:25] WS: ping moi 15000 ms
+[2026-12-13 21:35:25] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:25] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:25] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:25] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 4/7)
+[2026-12-13 21:35:25] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-13 21:35:25] VOIP-SOCKET drop fd=20 (rc=0, adopted con lai=0)
+[2026-12-13 21:35:25] WS: tim home shard VoIP (AUTHEN rong) — sang URL 5/7
+[2026-12-13 21:35:26] WS: thu URL 5/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws5-msg.chat.zalo.me:443 (path /?t=***6000&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-13 21:35:26] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.6s)
+[2026-12-13 21:35:26] WS: socket VoIP da gan co (fd=20)
+[2026-12-13 21:35:26] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-13 21:35:26] WS: gui handshake: GET /?t=***6000&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-13 21:35:26] VOIP-SOCKET DATA fd=20 (appState=mo)
+[2026-12-13 21:35:26] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-13 21:35:26] WS: listener da mo
+[2026-12-13 21:35:26] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-13 21:35:26] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-13 21:35:26] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-13 21:35:26] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-13 21:35:26] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-13 21:35:26] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-13 21:35:26] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-13 21:35:26] WS: ping moi 15000 ms
+[2026-12-13 21:35:26] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:26] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:26] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:26] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 5/7)
+[2026-12-13 21:35:26] LP: giu vong lp_control chay qua xoay WS (dang poll #3) — chi dung khi stop/logout
+[2026-12-13 21:35:26] VOIP-SOCKET drop fd=20 (rc=0, adopted con lai=0)
+[2026-12-13 21:35:26] WS: tim home shard VoIP (AUTHEN rong) — sang URL 6/7
+[2026-12-13 21:35:26] WS: thu URL 6/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***6743&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-13 21:35:27] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.7s)
+[2026-12-13 21:35:27] WS: socket VoIP da gan co (fd=20)
+[2026-12-13 21:35:27] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-13 21:35:27] WS: gui handshake: GET /?t=***6743&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-13 21:35:27] VOIP-SOCKET DATA fd=20 (appState=mo)
+[2026-12-13 21:35:27] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-13 21:35:27] WS: listener da mo
+[2026-12-13 21:35:27] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-13 21:35:27] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-13 21:35:27] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-13 21:35:27] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-13 21:35:27] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-13 21:35:27] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-13 21:35:27] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-13 21:35:27] WS: ping moi 15000 ms
+[2026-12-13 21:35:27] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:27] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:27] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:27] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 6/7)
+[2026-12-13 21:35:27] LP: giu vong lp_control chay qua xoay WS (dang poll #4) — chi dung khi stop/logout
+[2026-12-13 21:35:27] VOIP-SOCKET drop fd=20 (rc=0, adopted con lai=0)
+[2026-12-13 21:35:27] WS: tim home shard VoIP (AUTHEN rong) — sang URL 7/7
+[2026-12-13 21:35:27] WS: thu URL 7/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws1-msg.chat.zalo.me:443 (path /?t=***7562&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-13 21:35:28] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.5s)
+[2026-12-13 21:35:28] WS: socket VoIP da gan co (fd=20)
+[2026-12-13 21:35:28] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-13 21:35:28] WS: gui handshake: GET /?t=***7562&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-13 21:35:28] VOIP-SOCKET DATA fd=20 (appState=mo)
+[2026-12-13 21:35:28] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-13 21:35:28] WS: listener da mo
+[2026-12-13 21:35:28] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-13 21:35:28] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-13 21:35:28] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-13 21:35:28] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-13 21:35:28] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-13 21:35:28] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-13 21:35:28] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-13 21:35:28] WS: ping moi 15000 ms
+[2026-12-13 21:35:28] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:28] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:28] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-13 21:35:28] WS: het 1 vong tim home shard (7 shard, khong shard nao liet ke 604) — o lai shard hien tai (hanh vi 2.1.7)
+[2026-12-13 21:35:28] WS: recv v=1 cmd=610 subCmd=1
+[2026-12-13 21:35:28] WS: cmd 610 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-13 21:35:28] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-13 21:35:28] WS: pull offline cmd 603 subCmd 1 tra ve 1 control (cursor=(khong co), more=0)
+[2026-12-13 21:35:28] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-13 21:35:28] WS: recv v=1 cmd=611 subCmd=1
+[2026-12-13 21:35:28] WS: cmd 611 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-13 21:35:37] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-13 21:35:40] API: thu hoi loi moi data
+[2026-12-13 21:35:40] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-13 21:35:47] LIST: dong 0 ten='Nhóm ***0325' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:47] LIST: dong 1 ten='Nhóm ***8837' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:47] LIST: dong 2 ten='Nhóm ***9333' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:47] LIST: dong 3 ten='An Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:47] LIST: dong 4 ten='Bảo Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 5 ten='Bảy Thàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 6 ten='Beboo Cs' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 7 ten='Chot Don Dai Ly - Á Âu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 8 ten='Chuyện' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 9 ten='Củ Loa Linh Kiện Á Âu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 10 ten='Dat' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 11 ten='Dvdl Nguyễn Phú' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 12 ten='Gia Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 13 ten='Hà Chuẩn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 14 ten='Hân Muôi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 15 ten='Hằng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 16 ten='Huỳnh Thế Dũng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 17 ten='Khac Diep Audio' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 18 ten='Kiên Điện Lạnh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 19 ten='Kim Chung' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 20 ten='Kỳ' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 21 ten='Kỹ Thuật Âm Thanh Số' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 22 ten='Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 23 ten='Man Dang' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 24 ten='Mi Pha' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 25 ten='Minh Thành' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 26 ten='Minh Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 27 ten='Mùa Xuân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 28 ten='Năm Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 29 ten='Ngọc Hương' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 30 ten='Ngọc Liễu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 31 ten='Nguyễn Thái Học' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 32 ten='Nguyễn Trung' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 33 ten='Nguyễn Văn Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 34 ten='Nguyễn Văn Phụng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 35 ten='Nhanh Nguyễn Nhật Phi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 36 ten='Nhân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 37 ten='Nhân nguyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 38 ten='Nhi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 39 ten='Phan Việt' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 40 ten='Phúc Nhỏ' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 41 ten='Quân Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 42 ten='Quốc Thanh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 43 ten='Sang' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 44 ten='Sang Iphone' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 45 ten='Thanh Chip' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 46 ten='Thanh Tran' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 47 ten='Thanhhai' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 48 ten='Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 49 ten='Trang Sức Kim Hoàn Huế' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 50 ten='Trần Minh Nhật' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 51 ten='Trần Thị Chí' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 52 ten='Trần Thị Thuận' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 53 ten='Trịnh Quản' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 54 ten='Ut Thanh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 55 ten='Van Ut' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 56 ten='Văn À Phạm' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 57 ten='Văn Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 58 ten='Văn Tỏan' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 59 ten='Vinh Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 60 ten='Vui Vtpro' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 61 ten='Vũ Quân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 62 ten='Yến Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 63 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 64 ten='Điện Cơ Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 65 ten='Điện Máy Nguyễn Kim Thái Phát' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 66 ten='Điện Tử Ngọc Thuận' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:48] LIST: dong 67 ten='Điện Tử Trung Toán' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:49] CHAT: mo doan thread=***8524 ten='An Thư' (uid minh=***0051)
+[2026-12-13 21:35:49] CHAT: hien thread=***8524 ten='An Thư' soTin=0 tinDau=''
+[2026-12-13 21:35:49] WS: xin lich su cu (cmd 510) thread=***8524 reqId=req_5
+[2026-12-13 21:35:49] CHAT: mo hoi thoai xong sau 63ms — tong 0 tin, hien 0 tin gan nhat
+[2026-12-13 21:35:49] WS: recv v=1 cmd=510 subCmd=1
+[2026-12-13 21:35:49] WS: lich su cu 1-1: 0 tin
+[2026-12-13 21:35:49] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***8524 (dang cho: 1)
+[2026-12-13 21:35:49] Chat: lich su cu da gop: 0 tin (thread ***8524, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 0 tin khong ro thread)
+[2026-12-13 21:35:49] WS: da nhan lich su cu: 0 tin (thread ***8524)
+[2026-12-13 21:35:53] LIST: dong 0 ten='Nhóm ***0325' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 1 ten='Nhóm ***8837' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 2 ten='Nhóm ***9333' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 3 ten='An Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 4 ten='Bảo Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 5 ten='Bảy Thàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 6 ten='Beboo Cs' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 7 ten='Chot Don Dai Ly - Á Âu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 8 ten='Chuyện' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 9 ten='Củ Loa Linh Kiện Á Âu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 10 ten='Dat' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 11 ten='Dvdl Nguyễn Phú' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 12 ten='Gia Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 13 ten='Hà Chuẩn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 14 ten='Hân Muôi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 15 ten='Hằng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 16 ten='Huỳnh Thế Dũng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 17 ten='Khac Diep Audio' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 18 ten='Kiên Điện Lạnh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 19 ten='Kim Chung' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 20 ten='Kỳ' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 21 ten='Kỹ Thuật Âm Thanh Số' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 22 ten='Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 23 ten='Man Dang' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 24 ten='Mi Pha' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 25 ten='Minh Thành' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 26 ten='Minh Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 27 ten='Mùa Xuân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 28 ten='Năm Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 29 ten='Ngọc Hương' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 30 ten='Ngọc Liễu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 31 ten='Nguyễn Thái Học' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 32 ten='Nguyễn Trung' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 33 ten='Nguyễn Văn Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 34 ten='Nguyễn Văn Phụng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 35 ten='Nhanh Nguyễn Nhật Phi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 36 ten='Nhân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 37 ten='Nhân nguyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 38 ten='Nhi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 39 ten='Phan Việt' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 40 ten='Phúc Nhỏ' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 41 ten='Quân Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 42 ten='Quốc Thanh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 43 ten='Sang' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 44 ten='Sang Iphone' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 45 ten='Thanh Chip' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 46 ten='Thanh Tran' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 47 ten='Thanhhai' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 48 ten='Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 49 ten='Trang Sức Kim Hoàn Huế' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 50 ten='Trần Minh Nhật' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 51 ten='Trần Thị Chí' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 52 ten='Trần Thị Thuận' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 53 ten='Trịnh Quản' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 54 ten='Ut Thanh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 55 ten='Van Ut' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 56 ten='Văn À Phạm' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 57 ten='Văn Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 58 ten='Văn Tỏan' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 59 ten='Vinh Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 60 ten='Vui Vtpro' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 61 ten='Vũ Quân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 62 ten='Yến Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 63 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 64 ten='Điện Cơ Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 65 ten='Điện Máy Nguyễn Kim Thái Phát' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 66 ten='Điện Tử Ngọc Thuận' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:53] LIST: dong 67 ten='Điện Tử Trung Toán' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:35:58] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-13 21:35:58] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-13 21:36:00] CHAT: mo doan thread=***8524 ten='An Thư' (uid minh=***0051)
+[2026-12-13 21:36:00] CHAT: hien thread=***8524 ten='An Thư' soTin=0 tinDau=''
+[2026-12-13 21:36:00] WS: xin lich su cu (cmd 510) thread=***8524 reqId=req_6
+[2026-12-13 21:36:00] CHAT: mo hoi thoai xong sau 39ms — tong 0 tin, hien 0 tin gan nhat
+[2026-12-13 21:36:00] WS: recv v=1 cmd=510 subCmd=1
+[2026-12-13 21:36:00] WS: lich su cu 1-1: 0 tin
+[2026-12-13 21:36:00] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***8524 (dang cho: 1)
+[2026-12-13 21:36:00] Chat: lich su cu da gop: 0 tin (thread ***8524, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 0 tin khong ro thread)
+[2026-12-13 21:36:00] WS: da nhan lich su cu: 0 tin (thread ***8524)
+[2026-12-13 21:36:01] LIST: dong 0 ten='Nhóm ***0325' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 1 ten='Nhóm ***8837' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 2 ten='Nhóm ***9333' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 3 ten='An Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 4 ten='Bảo Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 5 ten='Bảy Thàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 6 ten='Beboo Cs' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 7 ten='Chot Don Dai Ly - Á Âu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 8 ten='Chuyện' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 9 ten='Củ Loa Linh Kiện Á Âu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 10 ten='Dat' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 11 ten='Dvdl Nguyễn Phú' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 12 ten='Gia Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 13 ten='Hà Chuẩn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 14 ten='Hân Muôi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 15 ten='Hằng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 16 ten='Huỳnh Thế Dũng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 17 ten='Khac Diep Audio' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 18 ten='Kiên Điện Lạnh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 19 ten='Kim Chung' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 20 ten='Kỳ' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 21 ten='Kỹ Thuật Âm Thanh Số' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 22 ten='Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 23 ten='Man Dang' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 24 ten='Mi Pha' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 25 ten='Minh Thành' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 26 ten='Minh Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 27 ten='Mùa Xuân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 28 ten='Năm Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 29 ten='Ngọc Hương' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 30 ten='Ngọc Liễu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 31 ten='Nguyễn Thái Học' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 32 ten='Nguyễn Trung' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 33 ten='Nguyễn Văn Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 34 ten='Nguyễn Văn Phụng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 35 ten='Nhanh Nguyễn Nhật Phi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 36 ten='Nhân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 37 ten='Nhân nguyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 38 ten='Nhi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 39 ten='Phan Việt' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 40 ten='Phúc Nhỏ' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 41 ten='Quân Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 42 ten='Quốc Thanh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 43 ten='Sang' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 44 ten='Sang Iphone' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 45 ten='Thanh Chip' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 46 ten='Thanh Tran' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 47 ten='Thanhhai' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 48 ten='Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 49 ten='Trang Sức Kim Hoàn Huế' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 50 ten='Trần Minh Nhật' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 51 ten='Trần Thị Chí' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 52 ten='Trần Thị Thuận' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 53 ten='Trịnh Quản' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 54 ten='Ut Thanh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 55 ten='Van Ut' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 56 ten='Văn À Phạm' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 57 ten='Văn Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 58 ten='Văn Tỏan' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 59 ten='Vinh Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 60 ten='Vui Vtpro' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 61 ten='Vũ Quân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 62 ten='Yến Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 63 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 64 ten='Điện Cơ Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 65 ten='Điện Máy Nguyễn Kim Thái Phát' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 66 ten='Điện Tử Ngọc Thuận' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:01] LIST: dong 67 ten='Điện Tử Trung Toán' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 0 ten='Nhóm ***0325' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 1 ten='Nhóm ***8837' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 2 ten='Nhóm ***9333' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 3 ten='An Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 4 ten='Bảo Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 5 ten='Bảy Thàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 6 ten='Beboo Cs' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 7 ten='Chot Don Dai Ly - Á Âu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 8 ten='Chuyện' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 9 ten='Củ Loa Linh Kiện Á Âu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 10 ten='Dat' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 11 ten='Dvdl Nguyễn Phú' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 12 ten='Gia Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 13 ten='Hà Chuẩn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 14 ten='Hân Muôi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 15 ten='Hằng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 16 ten='Huỳnh Thế Dũng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 17 ten='Khac Diep Audio' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 18 ten='Kiên Điện Lạnh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 19 ten='Kim Chung' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 20 ten='Kỳ' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 21 ten='Kỹ Thuật Âm Thanh Số' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 22 ten='Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 23 ten='Man Dang' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 24 ten='Mi Pha' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 25 ten='Minh Thành' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 26 ten='Minh Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 27 ten='Mùa Xuân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 28 ten='Năm Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 29 ten='Ngọc Hương' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 30 ten='Ngọc Liễu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 31 ten='Nguyễn Thái Học' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 32 ten='Nguyễn Trung' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 33 ten='Nguyễn Văn Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 34 ten='Nguyễn Văn Phụng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 35 ten='Nhanh Nguyễn Nhật Phi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 36 ten='Nhân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 37 ten='Nhân nguyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 38 ten='Nhi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 39 ten='Phan Việt' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 40 ten='Phúc Nhỏ' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 41 ten='Quân Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 42 ten='Quốc Thanh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 43 ten='Sang' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 44 ten='Sang Iphone' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 45 ten='Thanh Chip' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 46 ten='Thanh Tran' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 47 ten='Thanhhai' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 48 ten='Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 49 ten='Trang Sức Kim Hoàn Huế' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 50 ten='Trần Minh Nhật' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 51 ten='Trần Thị Chí' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 52 ten='Trần Thị Thuận' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 53 ten='Trịnh Quản' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 54 ten='Ut Thanh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 55 ten='Van Ut' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 56 ten='Văn À Phạm' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 57 ten='Văn Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 58 ten='Văn Tỏan' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 59 ten='Vinh Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 60 ten='Vui Vtpro' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 61 ten='Vũ Quân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 62 ten='Yến Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 63 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 64 ten='Điện Cơ Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 65 ten='Điện Máy Nguyễn Kim Thái Phát' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 66 ten='Điện Tử Ngọc Thuận' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:02] LIST: dong 67 ten='Điện Tử Trung Toán' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:06] CHAT: mo doan thread=***1244 ten='Gia Bảo' (uid minh=***0051)
+[2026-12-13 21:36:06] CHAT: hien thread=***1244 ten='Gia Bảo' soTin=0 tinDau=''
+[2026-12-13 21:36:06] WS: xin lich su cu (cmd 510) thread=***1244 reqId=req_7
+[2026-12-13 21:36:06] CHAT: mo hoi thoai xong sau 42ms — tong 0 tin, hien 0 tin gan nhat
+[2026-12-13 21:36:06] WS: recv v=1 cmd=510 subCmd=1
+[2026-12-13 21:36:06] WS: lich su cu 1-1: 0 tin
+[2026-12-13 21:36:06] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***1244 (dang cho: 1)
+[2026-12-13 21:36:06] Chat: lich su cu da gop: 0 tin (thread ***1244, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 0 tin khong ro thread)
+[2026-12-13 21:36:06] WS: da nhan lich su cu: 0 tin (thread ***1244)
+[2026-12-13 21:36:14] LIST: dong 0 ten='Nhóm ***0325' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 1 ten='Nhóm ***8837' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 2 ten='Nhóm ***9333' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 3 ten='An Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 4 ten='Bảo Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 5 ten='Bảy Thàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 6 ten='Beboo Cs' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 7 ten='Chot Don Dai Ly - Á Âu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 8 ten='Chuyện' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 9 ten='Củ Loa Linh Kiện Á Âu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 10 ten='Dat' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 11 ten='Dvdl Nguyễn Phú' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 12 ten='Gia Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 13 ten='Hà Chuẩn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 14 ten='Hân Muôi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 15 ten='Hằng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 16 ten='Huỳnh Thế Dũng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 17 ten='Khac Diep Audio' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 18 ten='Kiên Điện Lạnh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 19 ten='Kim Chung' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 20 ten='Kỳ' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 21 ten='Kỹ Thuật Âm Thanh Số' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 22 ten='Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 23 ten='Man Dang' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 24 ten='Mi Pha' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 25 ten='Minh Thành' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 26 ten='Minh Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 27 ten='Mùa Xuân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 28 ten='Năm Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 29 ten='Ngọc Hương' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 30 ten='Ngọc Liễu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 31 ten='Nguyễn Thái Học' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 32 ten='Nguyễn Trung' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 33 ten='Nguyễn Văn Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 34 ten='Nguyễn Văn Phụng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 35 ten='Nhanh Nguyễn Nhật Phi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 36 ten='Nhân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 37 ten='Nhân nguyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 38 ten='Nhi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 39 ten='Phan Việt' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 40 ten='Phúc Nhỏ' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 41 ten='Quân Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 42 ten='Quốc Thanh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 43 ten='Sang' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 44 ten='Sang Iphone' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 45 ten='Thanh Chip' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 46 ten='Thanh Tran' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 47 ten='Thanhhai' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 48 ten='Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 49 ten='Trang Sức Kim Hoàn Huế' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 50 ten='Trần Minh Nhật' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 51 ten='Trần Thị Chí' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 52 ten='Trần Thị Thuận' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 53 ten='Trịnh Quản' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 54 ten='Ut Thanh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 55 ten='Van Ut' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 56 ten='Văn À Phạm' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 57 ten='Văn Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 58 ten='Văn Tỏan' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 59 ten='Vinh Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 60 ten='Vui Vtpro' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 61 ten='Vũ Quân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 62 ten='Yến Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 63 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 64 ten='Điện Cơ Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 65 ten='Điện Máy Nguyễn Kim Thái Phát' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 66 ten='Điện Tử Ngọc Thuận' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:14] LIST: dong 67 ten='Điện Tử Trung Toán' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:24] API: tai danh sach ban be + nhom
+[2026-12-13 21:36:24] API: getlg xong: 3 nhom, dang lay ten nhom
+[2026-12-13 21:36:24] API: getfriends xong: 65 ban
+[2026-12-13 21:36:24] API: danh sach xong: 68 hoi thoai, 65 ban
+[2026-12-13 21:36:24] API: dong bo xong: 68 hoi thoai (65 co avatar, 0 co tin cuoi), 65 ban
+[2026-12-13 21:36:24] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-13 21:36:24] Avatar: tai 66 anh, loi 0 (tu dia: 0)
+[2026-12-13 21:36:24] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-13 21:36:24] API: getmg-v2 xong (ten nhom)
+[2026-12-13 21:36:24] API: danh sach xong: 68 hoi thoai, 65 ban
+[2026-12-13 21:36:24] API: dong bo xong: 68 hoi thoai (65 co avatar, 0 co tin cuoi), 65 ban
+[2026-12-13 21:36:24] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-13 21:36:24] Avatar: tai 66 anh, loi 0 (tu dia: 0)
+[2026-12-13 21:36:25] API: tai danh sach ban be + nhom
+[2026-12-13 21:36:25] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-13 21:36:25] API: getlg xong: 3 nhom, dang lay ten nhom
+[2026-12-13 21:36:25] API: getfriends xong: 65 ban
+[2026-12-13 21:36:25] API: danh sach xong: 68 hoi thoai, 65 ban
+[2026-12-13 21:36:25] API: dong bo xong: 68 hoi thoai (65 co avatar, 0 co tin cuoi), 65 ban
+[2026-12-13 21:36:25] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-13 21:36:25] Avatar: tai 76 anh, loi 0 (tu dia: 0)
+[2026-12-13 21:36:25] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-13 21:36:25] API: getmg-v2 xong (ten nhom)
+[2026-12-13 21:36:25] API: danh sach xong: 68 hoi thoai, 65 ban
+[2026-12-13 21:36:25] API: dong bo xong: 68 hoi thoai (65 co avatar, 0 co tin cuoi), 65 ban
+[2026-12-13 21:36:25] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-13 21:36:25] Avatar: tai 76 anh, loi 0 (tu dia: 0)
+[2026-12-13 21:36:25] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-13 21:36:25] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-13 21:36:25] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-13 21:36:27] CHAT: mo doan thread=***0867 ten='Điện Tử Ngọc Thuận' (uid minh=***0051)
+[2026-12-13 21:36:27] CHAT: hien thread=***0867 ten='Điện Tử Ngọc Thuận' soTin=0 tinDau=''
+[2026-12-13 21:36:27] WS: xin lich su cu (cmd 510) thread=***0867 reqId=req_9
+[2026-12-13 21:36:27] CHAT: mo hoi thoai xong sau 43ms — tong 0 tin, hien 0 tin gan nhat
+[2026-12-13 21:36:27] WS: recv v=1 cmd=510 subCmd=1
+[2026-12-13 21:36:27] WS: lich su cu 1-1: 0 tin
+[2026-12-13 21:36:27] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***0867 (dang cho: 1)
+[2026-12-13 21:36:27] Chat: lich su cu da gop: 0 tin (thread ***0867, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 0 tin khong ro thread)
+[2026-12-13 21:36:27] WS: da nhan lich su cu: 0 tin (thread ***0867)
+[2026-12-13 21:36:28] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-13 21:36:28] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-13 21:36:28] LIST: dong 0 ten='Nhóm ***0325' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 1 ten='Nhóm ***8837' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 2 ten='Nhóm ***9333' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 3 ten='An Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 4 ten='Bảo Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 5 ten='Bảy Thàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 6 ten='Beboo Cs' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 7 ten='Chot Don Dai Ly - Á Âu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 8 ten='Chuyện' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 9 ten='Củ Loa Linh Kiện Á Âu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 10 ten='Dat' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 11 ten='Dvdl Nguyễn Phú' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 12 ten='Gia Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 13 ten='Hà Chuẩn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 14 ten='Hân Muôi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 15 ten='Hằng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 16 ten='Huỳnh Thế Dũng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 17 ten='Khac Diep Audio' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 18 ten='Kiên Điện Lạnh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 19 ten='Kim Chung' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 20 ten='Kỳ' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 21 ten='Kỹ Thuật Âm Thanh Số' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 22 ten='Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 23 ten='Man Dang' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 24 ten='Mi Pha' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 25 ten='Minh Thành' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 26 ten='Minh Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 27 ten='Mùa Xuân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 28 ten='Năm Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 29 ten='Ngọc Hương' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 30 ten='Ngọc Liễu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 31 ten='Nguyễn Thái Học' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 32 ten='Nguyễn Trung' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 33 ten='Nguyễn Văn Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 34 ten='Nguyễn Văn Phụng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 35 ten='Nhanh Nguyễn Nhật Phi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 36 ten='Nhân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 37 ten='Nhân nguyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 38 ten='Nhi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 39 ten='Phan Việt' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 40 ten='Phúc Nhỏ' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 41 ten='Quân Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 42 ten='Quốc Thanh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 43 ten='Sang' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 44 ten='Sang Iphone' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 45 ten='Thanh Chip' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 46 ten='Thanh Tran' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 47 ten='Thanhhai' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 48 ten='Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 49 ten='Trang Sức Kim Hoàn Huế' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 50 ten='Trần Minh Nhật' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 51 ten='Trần Thị Chí' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 52 ten='Trần Thị Thuận' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 53 ten='Trịnh Quản' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 54 ten='Ut Thanh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 55 ten='Van Ut' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 56 ten='Văn À Phạm' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 57 ten='Văn Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 58 ten='Văn Tỏan' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 59 ten='Vinh Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 60 ten='Vui Vtpro' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 61 ten='Vũ Quân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 62 ten='Yến Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 63 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 64 ten='Điện Cơ Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 65 ten='Điện Máy Nguyễn Kim Thái Phát' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 66 ten='Điện Tử Ngọc Thuận' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:28] LIST: dong 67 ten='Điện Tử Trung Toán' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:44] GIAO DIEN: che do toi BAT
+[2026-12-13 21:36:54] LIST: dong 0 ten='Nhóm ***0325' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 1 ten='Nhóm ***8837' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 2 ten='Nhóm ***9333' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 3 ten='An Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 4 ten='Bảo Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 5 ten='Bảy Thàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 6 ten='Beboo Cs' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 7 ten='Chot Don Dai Ly - Á Âu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 8 ten='Chuyện' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 9 ten='Củ Loa Linh Kiện Á Âu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 10 ten='Dat' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 11 ten='Dvdl Nguyễn Phú' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 12 ten='Gia Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 13 ten='Hà Chuẩn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 14 ten='Hân Muôi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 15 ten='Hằng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 16 ten='Huỳnh Thế Dũng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 17 ten='Khac Diep Audio' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 18 ten='Kiên Điện Lạnh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 19 ten='Kim Chung' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 20 ten='Kỳ' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 21 ten='Kỹ Thuật Âm Thanh Số' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 22 ten='Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 23 ten='Man Dang' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 24 ten='Mi Pha' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 25 ten='Minh Thành' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 26 ten='Minh Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 27 ten='Mùa Xuân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 28 ten='Năm Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 29 ten='Ngọc Hương' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 30 ten='Ngọc Liễu' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 31 ten='Nguyễn Thái Học' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 32 ten='Nguyễn Trung' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 33 ten='Nguyễn Văn Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 34 ten='Nguyễn Văn Phụng' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 35 ten='Nhanh Nguyễn Nhật Phi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 36 ten='Nhân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 37 ten='Nhân nguyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 38 ten='Nhi' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 39 ten='Phan Việt' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 40 ten='Phúc Nhỏ' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 41 ten='Quân Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 42 ten='Quốc Thanh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 43 ten='Sang' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 44 ten='Sang Iphone' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 45 ten='Thanh Chip' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 46 ten='Thanh Tran' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 47 ten='Thanhhai' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 48 ten='Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 49 ten='Trang Sức Kim Hoàn Huế' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 50 ten='Trần Minh Nhật' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 51 ten='Trần Thị Chí' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 52 ten='Trần Thị Thuận' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 53 ten='Trịnh Quản' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 54 ten='Ut Thanh' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 55 ten='Van Ut' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 56 ten='Văn À Phạm' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 57 ten='Văn Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 58 ten='Văn Tỏan' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 59 ten='Vinh Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 60 ten='Vui Vtpro' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 61 ten='Vũ Quân' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 62 ten='Yến Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 63 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 64 ten='Điện Cơ Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 65 ten='Điện Máy Nguyễn Kim Thái Phát' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 66 ten='Điện Tử Ngọc Thuận' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:54] LIST: dong 67 ten='Điện Tử Trung Toán' xemtruoc='<bo-xem-truoc>'
+[2026-12-13 21:36:55] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-13 21:36:55] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=OK)
+[2026-12-13 21:36:55] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=(lon — chua tinh)
+[2026-12-13 21:36:55] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-13 21:36:55] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-13 21:36:55] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-13 21:36:55] AUDIO-BG: khong bat (congTac=BAT, dangGoi=khong, dangPhat=co)
+[2026-12-13 21:36:55] App xuong nen — gui log
