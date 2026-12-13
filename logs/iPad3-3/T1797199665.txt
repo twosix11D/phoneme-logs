@@ -1,211 +1,4 @@
-doi (khong ReadyToPlay 2 lan lien tiep)
-[2026-12-13 01:21:54] build q=1 dual videoItag=136 audio=a140 via PROXY c=VISIONOS
-[2026-12-13 01:21:54] sabr SABR cookie moi: 34 byte (backoff 0ms)
-[2026-12-13 01:21:54] hls audio 0 SABR loi — thu Direct
-[2026-12-13 01:21:54] sabr SABR segment 9984ms: server tra segment khac startMs (lay segment phu hop nhat)
-[2026-12-13 01:21:57] hls audio 1 SABR loi — thu Direct
-[2026-12-13 01:21:57] hls SABR tat trong session 31 (loi 2 segment lien tiep) — chi dung Direct
-[2026-12-13 01:22:02] sabr SABR cookie moi: 34 byte (backoff 0ms)
-[2026-12-13 01:22:02] sabr SABR segment 9984ms: server tra segment khac startMs (lay segment phu hop nhat)
-[2026-12-13 01:22:02] hls audio 1 SABR loi — thu Direct
-[2026-12-13 01:22:02] hls SABR tat trong session 31 (loi 3 segment lien tiep) — chi dung Direct
-[2026-12-13 01:22:02] proxy dual write EPIPE x3 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:22:04] item KHONG ReadyToPlay sau 10s (q=1 itag=136 hls=NO, lien tiep 3) — coi nhu loi, chuyen duong
-[2026-12-13 01:22:04] crumb: handover bat dau — fallback q=1 itag=136 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:22:04] playback FAILED/STALL q=1 itag=136 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:22:04] playback FAILED/STALL q=1: bo qua buoc direct + itag doi (khong ReadyToPlay 3 lan lien tiep)
-[2026-12-13 01:22:04] build q=2 dual videoItag=134 audio=a140 via PROXY c=VISIONOS
-[2026-12-13 01:22:04] proxy HLS write EPIPE x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:22:13] proxy dual write EPIPE x6 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:22:14] item KHONG ReadyToPlay sau 10s (q=2 itag=134 hls=NO, lien tiep 4) — coi nhu loi, chuyen duong
-[2026-12-13 01:22:14] crumb: handover bat dau — fallback q=2 itag=134 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:22:14] playback FAILED/STALL q=2 itag=134 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:22:14] playback FAILED/STALL q=2: bo qua buoc direct + itag doi (khong ReadyToPlay 4 lan lien tiep)
-[2026-12-13 01:22:27] proxy dual write EPIPE x4 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:22:33] fetchStreams ACiw0Whxcz0: LUOT 1/8 VISIONOS (VD=CgtLUFJ5ZXZo, daDangNhap=NO, pot=-)
-[2026-12-13 01:22:33] fetchWatchdog reset luot 1 (da cho 0s, cua so moi 120s, cap 150s)
-[2026-12-13 01:22:34] sponsorblock: video khong co doan bo qua
-[2026-12-13 01:22:43] hlsManifestUrl CAP NHAT cho ACiw0Whxcz0 (duong cuoi D6)
-[2026-12-13 01:22:43] streams: chon audio '' (trackId , cach dau-tien, vung vi)
-[2026-12-13 01:22:43] audio tracks: 2 ban — chon Bản âm thanh 139 (itag 139) | Bản âm thanh 139(139), Bản âm thanh 140(140)
-[2026-12-13 01:22:43] fetchStreams ACiw0Whxcz0: VISIONOS khong co progressive — lay them itag 18 tu ANDROID
-[2026-12-13 01:22:43] ready: video tracks=1 audio tracks=0 videoSize=640x360 (q=2 itag=134 hls=NO)
-[2026-12-13 01:22:50] dislikes LOI: The request timed out.
-[2026-12-13 01:22:51] watchNext ACiw0Whxcz0: 12 goi y, 0 chuong
-[2026-12-13 01:22:51] related: 12 video (OK)
-[2026-12-13 01:22:54] proxy dual write EPIPE x2 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:22:58] fetchStreams ACiw0Whxcz0: ANDROID cung khong tra progressive — stream VISIONOS khong co luoi cuoi 18
-[2026-12-13 01:22:58] fetchStreams ACiw0Whxcz0 c=VISIONOS keys=(
-    a140,
-    "a140-index",
-    "a140-init",
-    audioItag,
-    audioTracks,
-    captionTracks,
-    v133,
-    "v133-index",
-    "v133-init",
-    v134,
-    "v134-index",
-    "v134-init",
-    v135,
-    "v135-index",
-    "v135-init",
-    v136,
-    "v136-index",
-    "v136-init",
-    v137,
-    "v137-index",
-    "v137-init",
-    v160,
-    "v160-index",
-    "v160-init"
-) duration=5381
-[2026-12-13 01:22:58] chat luong mac dinh: Tự động -> q=0 auto=YES
-[2026-12-13 01:22:58] build q=0 HLS remux itag=137 audio=a140 c=VISIONOS (thu duong TS truoc)
-[2026-12-13 01:22:59] watch panels: 0 chuong, 8 binh luan (co ma dang)
-[2026-12-13 01:23:00] thumb disk cache: da tia ve 200 file
-[2026-12-13 01:23:01] first frame at 0.3s (q=2 itag=134 hls=NO)
-[2026-12-13 01:23:01] thumb disk cache: da tia ve 200 file
-[2026-12-13 01:23:02] thumb disk cache: da tia ve 200 file
-[2026-12-13 01:23:02] thumb: thanh cong 180, that bai 0 (tong 180)
-[2026-12-13 01:23:05] hls open OK session=32 video segs=992 audio segs=539 duration=5381.2s vTimescale=15360 aTimescale=44100
-[2026-12-13 01:23:05] HLS open OK q=0 playlist=http://127.0.0.1:18090/32/p.m3u8
-[2026-12-13 01:23:05] crumb: handover xong — HLS session 32 q=0 at 0.0s
-[2026-12-13 01:23:05] thumb disk cache: da tia ve 200 file
-[2026-12-13 01:23:06] sabr TVHTML5 /player khong co SABR URL (playability UNPLAYABLE) — thu ANDROID
-[2026-12-13 01:23:08] sabr mo session ANDROID SABR OK (du phong)
-[2026-12-13 01:23:12] sabr PO token: Create tra HTTP 403 (key co the bi khoa)
-[2026-12-13 01:23:12] sabr PO token: challenge khong giai duoc
-[2026-12-13 01:23:12] sabr PO token: khong san sang (qua 70s hoac BotGuard loi) — thu SABR khong token
-[2026-12-13 01:23:12] SABR gan vao HLS session 32 (itag 137)
-[2026-12-13 01:23:15] sabr SABR URL: https://rr7---sn-8pxuuxa-q5qee.googlevideo.com/videoplayback?expire=1797175385&ei=-WMea_WtK9aApN8Py9OF4QI&ip=2402%3A800%...
-[2026-12-13 01:23:15] item KHONG ReadyToPlay sau 10s (q=0 itag=137 hls=YES, lien tiep 1) — coi nhu loi, chuyen duong
-[2026-12-13 01:23:15] crumb: handover bat dau — fallback q=0 itag=137 hls=YES err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:23:15] playback FAILED/STALL q=0 itag=137 hls=YES via DIRECT err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:23:15] build q=0 dual videoItag=137 audio=a140 via PROXY c=VISIONOS
-[2026-12-13 01:23:20] sabr SABR cookie moi: 34 byte (backoff 0ms)
-[2026-12-13 01:23:25] item KHONG ReadyToPlay sau 10s (q=0 itag=137 hls=NO, lien tiep 2) — coi nhu loi, chuyen duong
-[2026-12-13 01:23:25] crumb: handover bat dau — fallback q=0 itag=137 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:23:25] playback FAILED/STALL q=0 itag=137 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:23:25] playback FAILED/STALL q=0: bo qua buoc direct + itag doi (khong ReadyToPlay 2 lan lien tiep)
-[2026-12-13 01:23:25] build q=1 dual videoItag=136 audio=a140 via PROXY c=VISIONOS
-[2026-12-13 01:23:27] sabr SABR cookie moi: 34 byte (backoff 0ms)
-[2026-12-13 01:23:27] sabr SABR segment 9984ms: server tra segment khac startMs (lay segment phu hop nhat)
-[2026-12-13 01:23:27] hls audio 1 SABR loi — thu Direct
-[2026-12-13 01:23:28] proxy dual write EPIPE x2 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:23:28] proxy HLS write EPIPE x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:23:35] item KHONG ReadyToPlay sau 10s (q=1 itag=136 hls=NO, lien tiep 3) — coi nhu loi, chuyen duong
-[2026-12-13 01:23:35] crumb: handover bat dau — fallback q=1 itag=136 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:23:35] playback FAILED/STALL q=1 itag=136 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:23:35] playback FAILED/STALL q=1: bo qua buoc direct + itag doi (khong ReadyToPlay 3 lan lien tiep)
-[2026-12-13 01:23:36] build q=2 dual videoItag=134 audio=a140 via PROXY c=VISIONOS
-[2026-12-13 01:23:38] proxy dual write EPIPE x6 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:23:46] item KHONG ReadyToPlay sau 10s (q=2 itag=134 hls=NO, lien tiep 4) — coi nhu loi, chuyen duong
-[2026-12-13 01:23:46] crumb: handover bat dau — fallback q=2 itag=134 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:23:46] playback FAILED/STALL q=2 itag=134 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:23:46] playback FAILED/STALL q=2: bo qua buoc direct + itag doi (khong ReadyToPlay 4 lan lien tiep)
-[2026-12-13 01:23:56] proxy dual write EPIPE x4 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:24:10] proxy dual write EPIPE x4 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:24:23] proxy dual write EPIPE x2 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:24:39] proxy dual write EPIPE x2 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:24:39] player: bam Thu lai — chay lai fetchStreams
-[2026-12-13 01:24:39] fetchStreams ACiw0Whxcz0: LUOT 1/8 VISIONOS (VD=CgtLUFJ5ZXZo, daDangNhap=NO, pot=-)
-[2026-12-13 01:24:39] fetchWatchdog reset luot 1 (da cho 0s, cua so moi 120s, cap 150s)
-[2026-12-13 01:24:40] hlsManifestUrl CAP NHAT cho ACiw0Whxcz0 (duong cuoi D6)
-[2026-12-13 01:24:40] streams: chon audio '' (trackId , cach dau-tien, vung vi)
-[2026-12-13 01:24:40] audio tracks: 2 ban — chon Bản âm thanh 139 (itag 139) | Bản âm thanh 139(139), Bản âm thanh 140(140)
-[2026-12-13 01:24:40] fetchStreams ACiw0Whxcz0: VISIONOS khong co progressive — lay them itag 18 tu ANDROID
-[2026-12-13 01:24:40] fetchStreams ACiw0Whxcz0: ANDROID cung khong tra progressive — stream VISIONOS khong co luoi cuoi 18
-[2026-12-13 01:24:40] fetchStreams ACiw0Whxcz0 c=VISIONOS keys=(
-    a140,
-    "a140-index",
-    "a140-init",
-    audioItag,
-    audioTracks,
-    captionTracks,
-    v133,
-    "v133-index",
-    "v133-init",
-    v134,
-    "v134-index",
-    "v134-init",
-    v135,
-    "v135-index",
-    "v135-init",
-    v136,
-    "v136-index",
-    "v136-init",
-    v137,
-    "v137-index",
-    "v137-init",
-    v160,
-    "v160-index",
-    "v160-init"
-) duration=5381
-[2026-12-13 01:24:40] chat luong mac dinh: Tự động -> q=0 auto=YES
-[2026-12-13 01:24:40] build q=0 HLS remux itag=137 audio=a140 c=VISIONOS (thu duong TS truoc)
-[2026-12-13 01:24:42] hls open OK session=33 video segs=992 audio segs=539 duration=5381.2s vTimescale=15360 aTimescale=44100
-[2026-12-13 01:24:42] HLS open OK q=0 playlist=http://127.0.0.1:18090/33/p.m3u8
-[2026-12-13 01:24:42] crumb: handover xong — HLS session 33 q=0 at 0.0s
-[2026-12-13 01:24:43] sabr TVHTML5 /player khong co SABR URL (playability UNPLAYABLE) — thu ANDROID
-[2026-12-13 01:24:44] sabr mo session ANDROID SABR OK (du phong)
-[2026-12-13 01:24:45] sabr PO token: Create tra HTTP 403 (key co the bi khoa)
-[2026-12-13 01:24:45] sabr PO token: challenge khong giai duoc
-[2026-12-13 01:24:45] sabr PO token: khong san sang (qua 70s hoac BotGuard loi) — thu SABR khong token
-[2026-12-13 01:24:45] SABR gan vao HLS session 33 (itag 137)
-[2026-12-13 01:24:49] sabr SABR URL: https://rr7---sn-8pxuuxa-q5qee.googlevideo.com/videoplayback?expire=1797175480&ei=WGQea6KbG5O39fwPjYHEwAg&ip=2402%3A800%...
-[2026-12-13 01:24:52] sabr SABR cookie moi: 34 byte (backoff 0ms)
-[2026-12-13 01:24:52] sabr SABR segment 5000ms: server tra segment khac startMs (lay segment phu hop nhat)
-[2026-12-13 01:24:52] hls segment 1 video qua SABR (2782364 byte)
-[2026-12-13 01:24:52] item KHONG ReadyToPlay sau 10s (q=0 itag=137 hls=YES, lien tiep 1) — coi nhu loi, chuyen duong
-[2026-12-13 01:24:52] crumb: handover bat dau — fallback q=0 itag=137 hls=YES err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:24:52] playback FAILED/STALL q=0 itag=137 hls=YES via DIRECT err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:24:52] build q=0 dual videoItag=137 audio=a140 via PROXY c=VISIONOS
-[2026-12-13 01:24:57] sabr SABR cookie moi: 34 byte (backoff 0ms)
-[2026-12-13 01:24:57] sabr SABR segment 9984ms: server tra segment khac startMs (lay segment phu hop nhat)
-[2026-12-13 01:24:57] hls audio 1 SABR loi — thu Direct
-[2026-12-13 01:24:58] proxy dual write EPIPE x3 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:24:58] proxy HLS write EPIPE x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:25:02] item KHONG ReadyToPlay sau 10s (q=0 itag=137 hls=NO, lien tiep 2) — coi nhu loi, chuyen duong
-[2026-12-13 01:25:02] crumb: handover bat dau — fallback q=0 itag=137 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:25:02] playback FAILED/STALL q=0 itag=137 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:25:02] playback FAILED/STALL q=0: bo qua buoc direct + itag doi (khong ReadyToPlay 2 lan lien tiep)
-[2026-12-13 01:25:04] build q=1 dual videoItag=136 audio=a140 via PROXY c=VISIONOS
-[2026-12-13 01:25:10] proxy dual write EPIPE x11 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:25:14] item KHONG ReadyToPlay sau 10s (q=1 itag=136 hls=NO, lien tiep 3) — coi nhu loi, chuyen duong
-[2026-12-13 01:25:14] crumb: handover bat dau — fallback q=1 itag=136 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:25:14] playback FAILED/STALL q=1 itag=136 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:25:14] playback FAILED/STALL q=1: bo qua buoc direct + itag doi (khong ReadyToPlay 3 lan lien tiep)
-[2026-12-13 01:25:15] build q=2 dual videoItag=134 audio=a140 via PROXY c=VISIONOS
-[2026-12-13 01:25:24] proxy dual write EPIPE x5 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:25:25] item KHONG ReadyToPlay sau 10s (q=2 itag=134 hls=NO, lien tiep 4) — coi nhu loi, chuyen duong
-[2026-12-13 01:25:25] crumb: handover bat dau — fallback q=2 itag=134 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:25:25] playback FAILED/STALL q=2 itag=134 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:25:25] playback FAILED/STALL q=2: bo qua buoc direct + itag doi (khong ReadyToPlay 4 lan lien tiep)
-[2026-12-13 01:25:34] player: bam Thu lai — chay lai fetchStreams
-[2026-12-13 01:25:34] fetchStreams ACiw0Whxcz0: LUOT 1/8 VISIONOS (VD=CgtLUFJ5ZXZo, daDangNhap=NO, pot=-)
-[2026-12-13 01:25:34] fetchWatchdog reset luot 1 (da cho 0s, cua so moi 120s, cap 150s)
-[2026-12-13 01:25:35] hlsManifestUrl CAP NHAT cho ACiw0Whxcz0 (duong cuoi D6)
-[2026-12-13 01:25:35] streams: chon audio '' (trackId , cach dau-tien, vung vi)
-[2026-12-13 01:25:35] audio tracks: 2 ban — chon Bản âm thanh 139 (itag 139) | Bản âm thanh 139(139), Bản âm thanh 140(140)
-[2026-12-13 01:25:35] fetchStreams ACiw0Whxcz0: VISIONOS khong co progressive — lay them itag 18 tu ANDROID
-[2026-12-13 01:25:35] fetchStreams ACiw0Whxcz0: ANDROID cung khong tra progressive — stream VISIONOS khong co luoi cuoi 18
-[2026-12-13 01:25:35] fetchStreams ACiw0Whxcz0 c=VISIONOS keys=(
-    a140,
-    "a140-index",
-    "a140-init",
-    audioItag,
-    audioTracks,
-    captionTracks,
-    v133,
-    "v133-index",
-    "v133-init",
-    v134,
-    "v134-index",
-    "v134-init",
-    v135,
-    "v135-index",
+x",
     "v135-init",
     v136,
     "v136-index",
@@ -4849,3 +4642,244 @@ doi (khong ReadyToPlay 2 lan lien tiep)
 [2026-12-13 14:41:36] hls SABR tat trong session 5 (loi 3 segment lien tiep) — chi dung Direct
 [2026-12-13 14:42:35] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
 [2026-12-13 14:42:35] vao nen — background task bat dau (phat am thanh tiep tuc)
+[2026-12-13 14:42:35] vao nen v1.17.29: video rate=1.00 audio rate=-1.00 userPaused=NO hls=YES pip=khong (phat nen BAT — khong pause)
+[2026-12-13 14:42:36] nen+1s player: video rate=1.00 audio rate=-1.00 pip=TAT audioSession=song
+[2026-12-13 14:42:38] nen+3s: state=1 bgConLai=-1s
+[2026-12-13 14:42:38] nen+3s player: video rate=1.00 audio rate=-1.00 pip=TAT audioSession=song
+[2026-12-13 14:42:39] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPad3-3/T1797199665.txt","sha":"f1ed58f1145309db58b831be8672526d7787d010"}
+[2026-12-13 14:42:45] hls NEN: yeu cau segment 44 session 5
+[2026-12-13 14:42:45] nen+10s: state=1 bgConLai=-1s
+[2026-12-13 14:42:45] nen+10s player: video rate=1.00 audio rate=-1.00 pip=TAT audioSession=song
+[2026-12-13 14:42:45] hls NEN: tra segment 44 (1084760 byte)
+[2026-12-13 14:42:45] hls NEN: yeu cau segment 45 session 5
+[2026-12-13 14:42:46] hls NEN: tra segment 45 (1754040 byte)
+[2026-12-13 14:42:56] hls NEN: yeu cau segment 46 session 5
+[2026-12-13 14:42:57] hls NEN: tra segment 46 (1033248 byte)
+[2026-12-13 14:42:57] hls NEN: yeu cau segment 47 session 5
+[2026-12-13 14:42:57] hls NEN: tra segment 47 (1696512 byte)
+[2026-12-13 14:43:07] hls NEN: yeu cau segment 48 session 5
+[2026-12-13 14:43:08] hls NEN: tra segment 48 (719476 byte)
+[2026-12-13 14:43:08] hls NEN: yeu cau segment 49 session 5
+[2026-12-13 14:43:08] hls NEN: tra segment 49 (803512 byte)
+[2026-12-13 14:43:08] hls NEN: yeu cau segment 50 session 5
+[2026-12-13 14:43:09] hls NEN: tra segment 50 (1319572 byte)
+[2026-12-13 14:43:19] hls NEN: yeu cau segment 51 session 5
+[2026-12-13 14:43:19] hls NEN: tra segment 51 (1419400 byte)
+[2026-12-13 14:43:29] hls NEN: yeu cau segment 52 session 5
+[2026-12-13 14:43:29] hls NEN: tra segment 52 (1297576 byte)
+[2026-12-13 14:43:30] hls NEN: yeu cau segment 53 session 5
+[2026-12-13 14:43:31] hls NEN: tra segment 53 (1706476 byte)
+[2026-12-13 14:43:41] hls NEN: yeu cau segment 54 session 5
+[2026-12-13 14:43:41] hls NEN: tra segment 54 (1229332 byte)
+[2026-12-13 14:43:51] hls NEN: yeu cau segment 55 session 5
+[2026-12-13 14:43:52] hls NEN: tra segment 55 (1164472 byte)
+[2026-12-13 14:43:52] hls NEN: yeu cau segment 56 session 5
+[2026-12-13 14:43:53] hls NEN: tra segment 56 (3250708 byte)
+[2026-12-13 14:44:03] hls NEN: yeu cau segment 57 session 5
+[2026-12-13 14:44:04] hls NEN: tra segment 57 (1932452 byte)
+[2026-12-13 14:44:14] hls NEN: yeu cau segment 58 session 5
+[2026-12-13 14:44:15] hls NEN: tra segment 58 (2011412 byte)
+[2026-12-13 14:44:25] hls NEN: yeu cau segment 59 session 5
+[2026-12-13 14:44:26] hls NEN: tra segment 59 (3933148 byte)
+[2026-12-13 14:44:36] hls NEN: yeu cau segment 60 session 5
+[2026-12-13 14:44:37] hls NEN: tra segment 60 (3086584 byte)
+[2026-12-13 14:44:57] hls NEN: yeu cau segment 61 session 5
+[2026-12-13 14:44:58] hls NEN: tra segment 61 (1113148 byte)
+[2026-12-13 14:45:08] hls NEN: yeu cau segment 62 session 5
+[2026-12-13 14:45:08] hls NEN: tra segment 62 (437476 byte)
+[2026-12-13 14:45:08] hls NEN: yeu cau segment 63 session 5
+[2026-12-13 14:45:09] hls NEN: tra segment 63 (700488 byte)
+[2026-12-13 14:45:09] hls NEN: yeu cau segment 64 session 5
+[2026-12-13 14:45:09] hls NEN: tra segment 64 (1143604 byte)
+[2026-12-13 14:45:20] hls NEN: yeu cau segment 65 session 5
+[2026-12-13 14:45:20] hls NEN: tra segment 65 (1291372 byte)
+[2026-12-13 14:45:20] hls NEN: yeu cau segment 66 session 5
+[2026-12-13 14:45:20] hls NEN: tra segment 66 (990196 byte)
+[2026-12-13 14:45:30] hls NEN: yeu cau segment 67 session 5
+[2026-12-13 14:45:30] hls NEN: tra segment 67 (1225384 byte)
+[2026-12-13 14:45:31] hls NEN: yeu cau segment 68 session 5
+[2026-12-13 14:45:31] hls NEN: tra segment 68 (1247380 byte)
+[2026-12-13 14:45:41] hls NEN: yeu cau segment 69 session 5
+[2026-12-13 14:45:42] hls NEN: tra segment 69 (1477680 byte)
+[2026-12-13 14:45:42] hls NEN: yeu cau segment 70 session 5
+[2026-12-13 14:45:42] hls NEN: tra segment 70 (751624 byte)
+[2026-12-13 14:45:52] hls NEN: yeu cau segment 71 session 5
+[2026-12-13 14:45:52] hls NEN: tra segment 71 (892248 byte)
+[2026-12-13 14:45:52] hls NEN: yeu cau segment 72 session 5
+[2026-12-13 14:45:54] hls NEN: tra segment 72 (1732984 byte)
+[2026-12-13 14:46:04] hls NEN: yeu cau segment 73 session 5
+[2026-12-13 14:46:04] hls NEN: tra segment 73 (703120 byte)
+[2026-12-13 14:46:14] hls NEN: yeu cau segment 74 session 5
+[2026-12-13 14:46:14] hls NEN: tra segment 74 (1215420 byte)
+[2026-12-13 14:46:14] hls NEN: yeu cau segment 75 session 5
+[2026-12-13 14:46:16] hls NEN: tra segment 75 (1317504 byte)
+[2026-12-13 14:46:26] hls NEN: yeu cau segment 76 session 5
+[2026-12-13 14:46:26] hls NEN: tra segment 76 (758204 byte)
+[2026-12-13 14:46:26] hls NEN: yeu cau segment 77 session 5
+[2026-12-13 14:46:27] hls NEN: tra segment 77 (1905380 byte)
+[2026-12-13 14:46:37] hls NEN: yeu cau segment 78 session 5
+[2026-12-13 14:46:38] hls NEN: tra segment 78 (1972872 byte)
+[2026-12-13 14:46:38] hls NEN: yeu cau segment 79 session 5
+[2026-12-13 14:46:38] hls NEN: tra segment 79 (1539532 byte)
+[2026-12-13 14:46:49] hls NEN: yeu cau segment 80 session 5
+[2026-12-13 14:46:49] hls NEN: tra segment 80 (2012352 byte)
+[2026-12-13 14:46:59] hls NEN: yeu cau segment 81 session 5
+[2026-12-13 14:47:00] hls NEN: tra segment 81 (1001664 byte)
+[2026-12-13 14:47:00] hls NEN: yeu cau segment 82 session 5
+[2026-12-13 14:47:00] hls NEN: tra segment 82 (1580140 byte)
+[2026-12-13 14:47:10] hls NEN: yeu cau segment 83 session 5
+[2026-12-13 14:47:11] hls NEN: tra segment 83 (2219152 byte)
+[2026-12-13 14:47:11] hls NEN: yeu cau segment 84 session 5
+[2026-12-13 14:47:12] hls NEN: tra segment 84 (2091500 byte)
+[2026-12-13 14:47:22] hls NEN: yeu cau segment 85 session 5
+[2026-12-13 14:47:23] hls NEN: tra segment 85 (2290216 byte)
+[2026-12-13 14:47:33] hls NEN: yeu cau segment 86 session 5
+[2026-12-13 14:47:33] hls NEN: tra segment 86 (1618868 byte)
+[2026-12-13 14:47:33] hls NEN: yeu cau segment 87 session 5
+[2026-12-13 14:47:34] hls NEN: tra segment 87 (2125904 byte)
+[2026-12-13 14:47:34] hls NEN: yeu cau segment 88 session 5
+[2026-12-13 14:47:34] hls NEN: tra segment 88 (1265804 byte)
+[2026-12-13 14:47:44] hls NEN: yeu cau segment 89 session 5
+[2026-12-13 14:47:45] hls NEN: tra segment 89 (1030052 byte)
+[2026-12-13 14:47:45] hls NEN: yeu cau segment 90 session 5
+[2026-12-13 14:47:46] hls NEN: tra segment 90 (1201696 byte)
+[2026-12-13 14:47:46] hls NEN: yeu cau segment 91 session 5
+[2026-12-13 14:47:47] hls NEN: tra segment 91 (1231212 byte)
+[2026-12-13 14:47:47] hls NEN: yeu cau segment 92 session 5
+[2026-12-13 14:47:47] hls NEN: tra segment 92 (742036 byte)
+[2026-12-13 14:47:47] hls NEN: yeu cau segment 93 session 5
+[2026-12-13 14:47:48] hls NEN: tra segment 93 (898828 byte)
+[2026-12-13 14:47:48] hls NEN: yeu cau segment 94 session 5
+[2026-12-13 14:47:49] hls NEN: tra segment 94 (1335552 byte)
+[2026-12-13 14:47:59] hls NEN: yeu cau segment 95 session 5
+[2026-12-13 14:48:00] hls NEN: tra segment 95 (1107884 byte)
+[2026-12-13 14:48:10] hls NEN: yeu cau segment 96 session 5
+[2026-12-13 14:48:10] hls NEN: tra segment 96 (1277272 byte)
+[2026-12-13 14:48:10] hls NEN: yeu cau segment 97 session 5
+[2026-12-13 14:48:11] hls NEN: tra segment 97 (1245312 byte)
+[2026-12-13 14:48:21] hls NEN: yeu cau segment 98 session 5
+[2026-12-13 14:48:21] hls NEN: tra segment 98 (958800 byte)
+[2026-12-13 14:48:21] hls NEN: yeu cau segment 99 session 5
+[2026-12-13 14:48:22] hls NEN: tra segment 99 (605548 byte)
+[2026-12-13 14:48:22] hls NEN: yeu cau segment 100 session 5
+[2026-12-13 14:48:23] hls NEN: tra segment 100 (1232152 byte)
+[2026-12-13 14:48:33] hls NEN: yeu cau segment 101 session 5
+[2026-12-13 14:48:33] hls NEN: tra segment 101 (948084 byte)
+[2026-12-13 14:48:34] hls NEN: yeu cau segment 102 session 5
+[2026-12-13 14:48:34] hls NEN: tra segment 102 (577912 byte)
+[2026-12-13 14:48:34] hls NEN: yeu cau segment 103 session 5
+[2026-12-13 14:48:35] hls NEN: tra segment 103 (1476740 byte)
+[2026-12-13 14:48:45] hls NEN: yeu cau segment 104 session 5
+[2026-12-13 14:48:46] hls NEN: tra segment 104 (1674704 byte)
+[2026-12-13 14:48:56] hls NEN: yeu cau segment 105 session 5
+[2026-12-13 14:48:56] hls NEN: tra segment 105 (1162592 byte)
+[2026-12-13 14:48:56] hls NEN: yeu cau segment 106 session 5
+[2026-12-13 14:48:57] hls NEN: tra segment 106 (1240612 byte)
+[2026-12-13 14:48:57] hls NEN: yeu cau segment 107 session 5
+[2026-12-13 14:48:57] hls NEN: tra segment 107 (1563784 byte)
+[2026-12-13 14:49:07] hls NEN: yeu cau segment 108 session 5
+[2026-12-13 14:49:08] hls NEN: tra segment 108 (1310172 byte)
+[2026-12-13 14:49:18] hls NEN: yeu cau segment 109 session 5
+[2026-12-13 14:49:19] hls NEN: tra segment 109 (2014608 byte)
+[2026-12-13 14:49:19] hls NEN: yeu cau segment 110 session 5
+[2026-12-13 14:49:19] hls NEN: tra segment 110 (819680 byte)
+[2026-12-13 14:49:19] hls NEN: yeu cau segment 111 session 5
+[2026-12-13 14:49:20] hls NEN: tra segment 111 (1747648 byte)
+[2026-12-13 14:49:30] hls NEN: yeu cau segment 112 session 5
+[2026-12-13 14:49:31] hls NEN: tra segment 112 (1887144 byte)
+[2026-12-13 14:49:31] hls NEN: yeu cau segment 113 session 5
+[2026-12-13 14:49:31] hls NEN: tra segment 113 (805016 byte)
+[2026-12-13 14:49:41] hls NEN: yeu cau segment 114 session 5
+[2026-12-13 14:49:41] hls NEN: tra segment 114 (1060132 byte)
+[2026-12-13 14:49:42] hls NEN: yeu cau segment 115 session 5
+[2026-12-13 14:49:42] hls NEN: tra segment 115 (1223128 byte)
+[2026-12-13 14:49:42] hls NEN: yeu cau segment 116 session 5
+[2026-12-13 14:49:43] hls NEN: tra segment 116 (1319008 byte)
+[2026-12-13 14:49:53] hls NEN: yeu cau segment 117 session 5
+[2026-12-13 14:49:53] hls NEN: tra segment 117 (1453428 byte)
+[2026-12-13 14:49:53] hls NEN: yeu cau segment 118 session 5
+[2026-12-13 14:50:06] back: thu nho mini player — Không Môn Đăng Hộ Đối Nguyễn Vĩ (AI Cover hot tiktok) | Những Bản Ballad Nhẹ Nhàng Thư Giãn 2026
+[2026-12-13 14:50:06] mini player: hien the mini — Không Môn Đăng Hộ Đối Nguyễn Vĩ (AI Cover hot tiktok) | Những Bản Ballad Nhẹ Nhàng Thư Giãn 2026
+[2026-12-13 14:50:12] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:13] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:14] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:15] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:24] mini player: da dung
+[2026-12-13 14:50:24] fetchStreams 4oEfTymBnbI: LUOT 1/8 VISIONOS (VD=Cgs1SlE1Vmdw, daDangNhap=NO, pot=-)
+[2026-12-13 14:50:24] fetchWatchdog reset luot 1 (da cho 0s, cua so moi 120s, cap 150s)
+[2026-12-13 14:50:24] sponsorblock: video khong co doan bo qua
+[2026-12-13 14:50:24] dislikes: 181
+[2026-12-13 14:50:24] hlsManifestUrl CAP NHAT cho 4oEfTymBnbI (duong cuoi D6)
+[2026-12-13 14:50:24] streams: chon audio '' (trackId , cach dau-tien, vung vi)
+[2026-12-13 14:50:24] audio tracks: 2 ban — chon Bản âm thanh 139 (itag 139) | Bản âm thanh 139(139), Bản âm thanh 140(140)
+[2026-12-13 14:50:24] fetchStreams 4oEfTymBnbI: VISIONOS khong co progressive — lay them itag 18 tu ANDROID
+[2026-12-13 14:50:25] fetchStreams 4oEfTymBnbI: ANDROID cung khong tra progressive — stream VISIONOS khong co luoi cuoi 18
+[2026-12-13 14:50:25] fetchStreams 4oEfTymBnbI c=VISIONOS keys=(
+    a140,
+    "a140-index",
+    "a140-init",
+    audioItag,
+    audioTracks,
+    captionTracks,
+    v133,
+    "v133-index",
+    "v133-init",
+    v134,
+    "v134-index",
+    "v134-init",
+    v135,
+    "v135-index",
+    "v135-init",
+    v136,
+    "v136-index",
+    "v136-init",
+    v137,
+    "v137-index",
+    "v137-init",
+    v160,
+    "v160-index",
+    "v160-init"
+) duration=5086
+[2026-12-13 14:50:25] chat luong mac dinh: Tự động -> q=0 auto=YES
+[2026-12-13 14:50:25] build q=0 HLS remux itag=137 audio=a140 c=VISIONOS (thu duong TS truoc)
+[2026-12-13 14:50:27] watchNext 4oEfTymBnbI: 12 goi y, 10 chuong
+[2026-12-13 14:50:27] hls open OK session=6 video segs=858 audio segs=510 duration=5085.8s vTimescale=15360 aTimescale=44100
+[2026-12-13 14:50:28] related: 12 video (OK)
+[2026-12-13 14:50:28] HLS open OK q=0 playlist=http://127.0.0.1:18090/6/p.m3u8
+[2026-12-13 14:50:28] crumb: handover xong — HLS session 6 q=0 at 0.0s
+[2026-12-13 14:50:28] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:28] sabr TVHTML5 /player khong co SABR URL (playability UNPLAYABLE) — thu ANDROID
+[2026-12-13 14:50:29] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:29] sabr mo session ANDROID SABR OK (du phong)
+[2026-12-13 14:50:30] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:30] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:30] watch panels: 10 chuong, 20 binh luan (co ma dang)
+[2026-12-13 14:50:31] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:31] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:31] thumb: thanh cong 120, that bai 0 (tong 120)
+[2026-12-13 14:50:31] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:31] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:31] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:32] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:32] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:32] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:33] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:33] sabr PO token: Create tra HTTP 403 (key co the bi khoa)
+[2026-12-13 14:50:33] sabr PO token: challenge khong giai duoc
+[2026-12-13 14:50:33] sabr PO token: khong san sang (qua 70s hoac BotGuard loi) — thu SABR khong token
+[2026-12-13 14:50:33] SABR gan vao HLS session 6 (itag 137)
+[2026-12-13 14:50:33] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:33] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:33] thumb disk cache: da tia ve 200 file
+[2026-12-13 14:50:33] sabr SABR URL: https://rr3---sn-8pxuuxa-j5il.googlevideo.com/videoplayback?expire=1797223828&ei=NCEfa9XAGJTa3LUP6vCWqQ0&ip=171.250.167....
+[2026-12-13 14:50:33] sabr SABR redirect toi https://rr7---sn-8pxuuxa-nbosz.googlevideo.com/videoplayback?expire=1797223828&ei=NCEfa9XAGJTa3LUP6vCWqQ0&ip=171.250.167.93&id=o-AFrKwQD41tDuljCrC7ryS3aEgZDlLX3hyNZUI3zyfAsU&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=225&pcm2=no&spc=nfZ8ZoIifn4s-pAU4yyskDh1Tyh6rIymLOko-gN-ZzGXd3y8l_ORpa4LzA&svpuc=1&sabr=1&rqh=1&epbp=1&keepalive=yes&fexp=51565116,52338434,52409619&c=ANDROID&sparams=expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cspc%2Csvpuc%2Csabr%2Crqh&sig=AE0s2JYwRQIhANoliCetMkszl_E2lsmPOK1ctyfzlCyxOA0V7o7U-bJEAiBINJll7c5d4e41Lf70zNF32fKZuzD8h23Zk_doyL48og%3D%3D&alr=yes&cpn=5NbyMV-22mFawLJ7&cver=20.10.38&redirect_counter=1&rm=sn-8pxuuxa-j5il7s&rrc=79&cms_redirect=yes&cmsv=e&met=1797202233,&mh=xl&mm=29&mn=sn-8pxuuxa-nbosz&ms=rdu&mt=1797201945&mv=m&mvi=7&pl=23&rms=rdu,aub&lsparams=cps,met,mh,mm,mn,ms,mv,mvi,pl,rms&lsig=APaTxxMwRQIhAMrzgjSMI-C75SJM_PsuOl7LFYfu_GLKoTW1a3KUOLgXAiB39cCtERDewCR4otUUU1KuMsIvI8x5Ac2jnXg6AFPnNQ%3D%3D
+[2026-12-13 14:50:34] sabr SABR cookie moi: 34 byte (backoff 0ms)
+[2026-12-13 14:50:34] hls audio 0 SABR loi — thu Direct
+[2026-12-13 14:50:35] sabr SABR cookie moi: 34 byte (backoff 0ms)
+[2026-12-13 14:50:35] sabr SABR segment 9984ms: server tra segment khac startMs (lay segment phu hop nhat)
+[2026-12-13 14:50:35] hls audio 1 SABR loi — thu Direct
+[2026-12-13 14:50:35] hls SABR tat trong session 6 (loi 2 segment lien tiep) — chi dung Direct
+[2026-12-13 14:50:36] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=0 itag=137 hls=YES)
+[2026-12-13 14:50:36] first frame at 0.1s (q=0 itag=137 hls=YES)
+[2026-12-13 14:50:57] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
+[2026-12-13 14:50:57] vao nen — background task bat dau (phat am thanh tiep tuc)
