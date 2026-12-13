@@ -1176,3 +1176,77 @@
 [2026-12-13 10:04:08] resign active: bat PiP som (truoc khi vao nen)
 [2026-12-13 10:04:09] app vao nen v1.17.40: phatNen=BAT (bg task chua co)
 [2026-12-13 10:04:09] vao nen — background task bat dau (phat am thanh tiep tuc)
+[2026-12-13 10:04:09] vao nen v1.17.40: video rate=0.00 audio rate=1.00 userPaused=NO hls=NO pip=khong (phat nen BAT — khong pause)
+[2026-12-13 10:04:11] nen+1s player: video rate=0.00 audio rate=1.00 pip=BAT audioSession=song
+[2026-12-13 10:04:12] nen+3s: state=2 bgConLai=-1s
+[2026-12-13 10:04:12] nen+3s player: video rate=1.00 audio rate=1.00 pip=BAT audioSession=song
+[2026-12-13 10:04:12] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPad4-5/T1797130675.txt","sha":"a2306c9322e9cd48f267cd3961c966cbb0a0decd"}
+[2026-12-13 10:04:15] gian doan am thanh BAT DAU - video rate=-1.00 (cho het gian doan)
+[2026-12-13 10:04:15] gian doan am thanh BAT DAU - video rate=-1.00 (cho het gian doan)
+[2026-12-13 10:04:18] gian doan am thanh BAT DAU - video rate=1.00 (cho het gian doan)
+[2026-12-13 10:04:22] nen+10s: state=2 bgConLai=171s
+[2026-12-13 10:04:23] nen+10s player: video rate=1.00 audio rate=1.00 pip=BAT audioSession=song
+[2026-12-13 10:04:24] nen: audio dung trong luc video stall — mo lai ngay
+[2026-12-13 10:04:27] playback STALL >12s at 58.4s (q=2 itag=134 hls=NO guard=NO) — kich hoat fallback
+[2026-12-13 10:04:27] crumb: handover bat dau — fallback q=2 itag=134 hls=NO err=Video bị kẹt, không tải được dữ liệu.
+[2026-12-13 10:04:27] playback FAILED/STALL q=2 itag=134 hls=NO via PROXY err=TubePro code=20 desc=Video bị kẹt, không tải được dữ liệu. underlying=(null)
+[2026-12-13 10:04:27] build q=2 HLS remux itag=135 audio=a140 c=ANDROID (thu duong TS truoc)
+[2026-12-13 10:04:29] hls open OK session=14 video segs=626 audio segs=339 duration=3381.5s vTimescale=24000 aTimescale=44100
+[2026-12-13 10:04:29] HLS open OK q=2 playlist=http://127.0.0.1:18090/14/p.m3u8
+[2026-12-13 10:04:29] crumb: handover xong — HLS session 14 q=2 at 58.4s
+[2026-12-13 10:04:29] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 58.4s)
+[2026-12-13 10:04:29] hls NEN: yeu cau segment 0 session 14
+[2026-12-13 10:04:30] sabr mo session ANDROID SABR OK
+[2026-12-13 10:04:30] sabr PO token: co (server, cache)
+[2026-12-13 10:04:30] SABR gan vao HLS session 14 (itag 135)
+[2026-12-13 10:04:30] sabr SABR URL: https://rr1---sn-8qj-2iie.googlevideo.com/videoplayback?expire=1797152669&ei=PQsea93VLNf5pt8PsqSfyQs&ip=2001%3Aee0%3A528...
+[2026-12-13 10:04:30] sabr SABR cookie moi: 50 byte (backoff 0ms)
+[2026-12-13 10:04:30] sabr SABR segment xin 0ms pot=co tra v@0+5880 a@0+9984 err=-
+[2026-12-13 10:04:30] hls NEN: tra segment 0 (1023284 byte)
+[2026-12-13 10:04:30] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=2 itag=135 hls=YES)
+[2026-12-13 10:04:30] hls NEN: yeu cau segment 1 session 14
+[2026-12-13 10:04:30] hls segment 1 video qua SABR (683812 byte)
+[2026-12-13 10:04:30] hls NEN: yeu cau segment 10 session 14
+[2026-12-13 10:04:31] sabr SABR cookie moi: 50 byte (backoff 0ms)
+[2026-12-13 10:04:31] sabr SABR segment 9984ms: server tra segment khac startMs (v@12554+6339 a@9984+9984)
+[2026-12-13 10:04:31] sabr SABR segment xin 9984ms pot=co tra v@12554+6339 a@9984+9984 err=-
+[2026-12-13 10:04:31] hls NEN: tra segment 1 (877208 byte)
+[2026-12-13 10:04:31] proxy HLS write client-ngat (errno=41) x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-13 10:04:31] sabr SABR cookie moi: 50 byte (backoff 0ms)
+[2026-12-13 10:04:31] sabr SABR segment 54095ms: server tra segment khac startMs (v@54095+7007 a@49922+9984)
+[2026-12-13 10:04:31] sabr SABR segment xin 54095ms pot=co tra v@54095+7007 a@49922+9984 err=-
+[2026-12-13 10:04:31] hls segment 10 video qua SABR (184338 byte)
+[2026-12-13 10:04:31] sabr SABR cookie moi: 50 byte (backoff 2000ms)
+[2026-12-13 10:04:31] sabr SABR segment xin 59907ms pot=co tra v@59907+0 a@59907+0 err=-
+[2026-12-13 10:04:31] hls audio 6 SABR loi — thu Direct
+[2026-12-13 10:04:31] hls fetch HTTP 403 range 974286-1135863 rr1---sn-8qj-2iie.googlevideo.com itag=140 ip=2001:ee0:528a:d970:c49f:... exp=1797152532
+[2026-12-13 10:04:32] hls 403 — dang lay link /player moi cho vDhO--L2jlw
+[2026-12-13 10:04:32] fetchStreams vDhO--L2jlw: LUOT 1/8 ANDROID (VD=CgtvYmhjd3Rr, daDangNhap=YES, pot=-)
+[2026-12-13 10:04:32] fetchStreams vDhO--L2jlw: LUOT 1/8 ANDROID formats=[] hlsManifest=khong
+[2026-12-13 10:04:32] streams: chon audio '' (trackId , cach vung-140, vung vi)
+[2026-12-13 10:04:32] audio tracks: 6 ban — chon Bản âm thanh 140 (itag 140) | Bản âm thanh 139(139), Bản âm thanh 139(139), Bản âm thanh 140(140), Bản âm thanh 140(140), Bản âm thanh 599(599), Bản âm thanh 599(599)
+[2026-12-13 10:04:32] fetchStreams vDhO--L2jlw: THANH CONG o LUOT 1/8 ANDROID (sau 1 luot)
+[2026-12-13 10:04:32] hls refreshed video URL itag=135 ip=2001%3Aee0%3A528a%3Ad970%3Ac49f%3A1078%3Ac50e%3Aad77
+[2026-12-13 10:04:32] hls refreshed audio URL a140
+[2026-12-13 10:04:33] hls fetch HTTP 403 range 974286-1135863 rr1---sn-8qj-2iie.googlevideo.com itag=140 ip=2001:ee0:528a:d970:c49f:... exp=1797152672
+[2026-12-13 10:04:33] hls 403 — thu host du phong rr1---sn-ojnpo5-55.googlevideo.com itag=140 ip=2001:ee0:528a:d970:c49f:... exp=1797152672
+[2026-12-13 10:04:33] hls fetch HTTP 403 range 974286-1135863 rr1---sn-ojnpo5-55.googlevideo.com itag=140 ip=2001:ee0:528a:d970:c49f:... exp=1797152672
+[2026-12-13 10:04:33] hls 403 — bo qua buoc WARP (ham chua len; khong cho bat tay giua luc phat)
+[2026-12-13 10:04:33] hls audio 403 het thang phuc hoi fragment 974286-1135863 — bo chunk, KHONG giet session
+[2026-12-13 10:04:33] hls audio 6 tai loi (HTTP 403) — bo chunk, giu segment
+[2026-12-13 10:04:33] hls NEN: tra segment 10 (347800 byte)
+[2026-12-13 10:04:33] first frame at 54.1s (q=2 itag=135 hls=YES)
+[2026-12-13 10:04:33] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=2 itag=135 hls=YES)
+[2026-12-13 10:04:33] hls NEN: yeu cau segment 11 session 14
+[2026-12-13 10:04:33] sabr SABR cookie moi: 50 byte (backoff 2000ms)
+[2026-12-13 10:04:33] sabr SABR segment xin 61102ms pot=co tra v@61102+0 a@61102+0 err=-
+[2026-12-13 10:04:33] hls segment 11 video SABR loi — thu Direct
+[2026-12-13 10:04:33] hls fetch HTTP 403 range 4553022-4653714 rr1---sn-8qj-2iie.googlevideo.com itag=135 ip=2001:ee0:528a:d970:c49f:... exp=1797152672
+[2026-12-13 10:04:34] hls 403 WALL fragment 4553022-4653714 (lien tiep 1 grace=NO) — rr1---sn-8qj-2iie.googlevideo.com itag=135 ip=2001:ee0:528a:d970:c49f:... exp=1797152672
+[2026-12-13 10:04:34] hls session 14 DEAD (403 wall) — khong tai them fragment
+[2026-12-13 10:04:34] hls session dead (YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn...) — kich hoat fallback (q=2 itag=135)
+[2026-12-13 10:04:34] crumb: handover bat dau — fallback q=2 itag=135 hls=YES err=YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn...
+[2026-12-13 10:04:34] playback FAILED/STALL q=2 itag=135 hls=YES via DIRECT err=TubePro code=21 desc=YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn... underlying=(null)
+[2026-12-13 10:04:34] build q=2 dual videoItag=135 audio=a140 via PROXY c=ANDROID
+[2026-12-13 10:04:35] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 55.2s)
+[2026-12-13 10:04:36] proxy dual write client-ngat (errno=32) x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
