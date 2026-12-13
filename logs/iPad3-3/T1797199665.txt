@@ -1,311 +1,4 @@
-x",
-    "v135-init",
-    v136,
-    "v136-index",
-    "v136-init",
-    v137,
-    "v137-index",
-    "v137-init",
-    v160,
-    "v160-index",
-    "v160-init"
-) duration=5381
-[2026-12-13 01:25:35] chat luong mac dinh: Tự động -> q=0 auto=YES
-[2026-12-13 01:25:35] build q=0 HLS remux itag=137 audio=a140 c=VISIONOS (thu duong TS truoc)
-[2026-12-13 01:25:35] proxy dual write EPIPE x4 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:25:37] hls open OK session=34 video segs=992 audio segs=539 duration=5381.2s vTimescale=15360 aTimescale=44100
-[2026-12-13 01:25:37] HLS open OK q=0 playlist=http://127.0.0.1:18090/34/p.m3u8
-[2026-12-13 01:25:37] crumb: handover xong — HLS session 34 q=0 at 0.0s
-[2026-12-13 01:25:38] sabr TVHTML5 /player khong co SABR URL (playability UNPLAYABLE) — thu ANDROID
-[2026-12-13 01:25:38] sabr mo session ANDROID SABR OK (du phong)
-[2026-12-13 01:25:41] sabr PO token: Create tra HTTP 403 (key co the bi khoa)
-[2026-12-13 01:25:41] sabr PO token: challenge khong giai duoc
-[2026-12-13 01:25:41] sabr PO token: khong san sang (qua 70s hoac BotGuard loi) — thu SABR khong token
-[2026-12-13 01:25:41] SABR gan vao HLS session 34 (itag 137)
-[2026-12-13 01:25:41] sabr SABR URL: https://rr7---sn-8pxuuxa-q5qee.googlevideo.com/videoplayback?expire=1797175535&ei=j2Qea9SgGuXGssUP5cOV-AU&ip=2402%3A800%...
-[2026-12-13 01:25:46] sabr SABR cookie moi: 34 byte (backoff 0ms)
-[2026-12-13 01:25:46] sabr SABR segment 5000ms: server tra segment khac startMs (lay segment phu hop nhat)
-[2026-12-13 01:25:46] hls segment 1 video qua SABR (2782364 byte)
-[2026-12-13 01:25:47] item KHONG ReadyToPlay sau 10s (q=0 itag=137 hls=YES, lien tiep 1) — coi nhu loi, chuyen duong
-[2026-12-13 01:25:47] crumb: handover bat dau — fallback q=0 itag=137 hls=YES err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:25:47] playback FAILED/STALL q=0 itag=137 hls=YES via DIRECT err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:25:47] build q=0 dual videoItag=137 audio=a140 via PROXY c=VISIONOS
-[2026-12-13 01:25:50] sabr SABR cookie moi: 34 byte (backoff 0ms)
-[2026-12-13 01:25:50] sabr SABR segment 5000ms: server tra segment khac startMs (lay segment phu hop nhat)
-[2026-12-13 01:25:50] hls segment 1 video qua SABR (2782364 byte)
-[2026-12-13 01:25:56] sabr SABR cookie moi: 34 byte (backoff 0ms)
-[2026-12-13 01:25:56] hls audio 0 SABR loi — thu Direct
-[2026-12-13 01:25:56] sabr SABR segment 9984ms: server tra segment khac startMs (lay segment phu hop nhat)
-[2026-12-13 01:25:56] hls audio 1 SABR loi — thu Direct
-[2026-12-13 01:25:56] hls SABR tat trong session 34 (loi 2 segment lien tiep) — chi dung Direct
-[2026-12-13 01:25:57] proxy dual write EPIPE x2 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:25:57] item KHONG ReadyToPlay sau 10s (q=0 itag=137 hls=NO, lien tiep 2) — coi nhu loi, chuyen duong
-[2026-12-13 01:25:57] crumb: handover bat dau — fallback q=0 itag=137 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:25:57] playback FAILED/STALL q=0 itag=137 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:25:57] playback FAILED/STALL q=0: bo qua buoc direct + itag doi (khong ReadyToPlay 2 lan lien tiep)
-[2026-12-13 01:25:57] build q=1 dual videoItag=136 audio=a140 via PROXY c=VISIONOS
-[2026-12-13 01:26:00] proxy HLS write EPIPE x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:26:07] proxy dual write EPIPE x2 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:26:12] item KHONG ReadyToPlay sau 10s (q=1 itag=136 hls=NO, lien tiep 3) — coi nhu loi, chuyen duong
-[2026-12-13 01:26:12] crumb: handover bat dau — fallback q=1 itag=136 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:26:12] playback FAILED/STALL q=1 itag=136 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:26:12] playback FAILED/STALL q=1: bo qua buoc direct + itag doi (khong ReadyToPlay 3 lan lien tiep)
-[2026-12-13 01:26:12] build q=2 dual videoItag=134 audio=a140 via PROXY c=VISIONOS
-[2026-12-13 01:26:15] crumb: handover bat dau — fallback q=2 itag=134 hls=NO err=Cannot Complete Action
-[2026-12-13 01:26:15] playback FAILED/STALL q=2 itag=134 hls=NO via PROXY err=AVFoundationErrorDomain code=-11819 desc=Cannot Complete Action underlying=(null)
-[2026-12-13 01:26:15] build q=2 dual videoItag=134 audio=a140 via DIRECT c=VISIONOS
-[2026-12-13 01:26:15] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 384.2s)
-[2026-12-13 01:26:15] crumb: handover bat dau — fallback q=2 itag=134 hls=NO err=Cannot Complete Action
-[2026-12-13 01:26:15] playback FAILED/STALL q=2 itag=134 hls=NO via PROXY err=AVFoundationErrorDomain code=-11819 desc=Cannot Complete Action underlying=(null)
-[2026-12-13 01:26:15] build q=2 dual videoItag=134 audio=a140 via DIRECT c=VISIONOS
-[2026-12-13 01:26:16] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 71.2s)
-[2026-12-13 01:26:18] proxy dual write EPIPE x5 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:26:25] item KHONG ReadyToPlay sau 10s (q=2 itag=134 hls=NO, lien tiep 4) — coi nhu loi, chuyen duong
-[2026-12-13 01:26:25] crumb: handover bat dau — fallback q=2 itag=134 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:26:25] playback FAILED/STALL q=2 itag=134 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:26:25] playback FAILED/STALL q=2: bo qua buoc direct + itag doi (khong ReadyToPlay 4 lan lien tiep)
-[2026-12-13 01:26:25] item KHONG ReadyToPlay sau 10s (q=2 itag=134 hls=NO, lien tiep 1) — coi nhu loi, chuyen duong
-[2026-12-13 01:26:25] crumb: handover bat dau — fallback q=2 itag=134 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:26:25] playback FAILED/STALL q=2 itag=134 hls=NO via DIRECT err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:26:27] build q=2 dual videoItag=135 audio=a140 via DIRECT c=VISIONOS
-[2026-12-13 01:26:29] item KHONG ReadyToPlay sau 10s (q=2 itag=134 hls=NO, lien tiep 1) — coi nhu loi, chuyen duong
-[2026-12-13 01:26:29] crumb: handover bat dau — fallback q=2 itag=134 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:26:29] playback FAILED/STALL q=2 itag=134 hls=NO via DIRECT err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:26:30] build q=2 dual videoItag=135 audio=a140 via DIRECT c=VISIONOS
-[2026-12-13 01:26:33] player: bam Thu lai — chay lai fetchStreams
-[2026-12-13 01:26:33] fetchStreams ACiw0Whxcz0: LUOT 1/8 VISIONOS (VD=CgtLUFJ5ZXZo, daDangNhap=NO, pot=-)
-[2026-12-13 01:26:33] fetchWatchdog reset luot 1 (da cho 0s, cua so moi 120s, cap 150s)
-[2026-12-13 01:26:34] hlsManifestUrl CAP NHAT cho ACiw0Whxcz0 (duong cuoi D6)
-[2026-12-13 01:26:34] streams: chon audio '' (trackId , cach dau-tien, vung vi)
-[2026-12-13 01:26:34] audio tracks: 2 ban — chon Bản âm thanh 139 (itag 139) | Bản âm thanh 139(139), Bản âm thanh 140(140)
-[2026-12-13 01:26:34] fetchStreams ACiw0Whxcz0: VISIONOS khong co progressive — lay them itag 18 tu ANDROID
-[2026-12-13 01:26:34] fetchStreams ACiw0Whxcz0: ANDROID cung khong tra progressive — stream VISIONOS khong co luoi cuoi 18
-[2026-12-13 01:26:34] fetchStreams ACiw0Whxcz0 c=VISIONOS keys=(
-    a140,
-    "a140-index",
-    "a140-init",
-    audioItag,
-    audioTracks,
-    captionTracks,
-    v133,
-    "v133-index",
-    "v133-init",
-    v134,
-    "v134-index",
-    "v134-init",
-    v135,
-    "v135-index",
-    "v135-init",
-    v136,
-    "v136-index",
-    "v136-init",
-    v137,
-    "v137-index",
-    "v137-init",
-    v160,
-    "v160-index",
-    "v160-init"
-) duration=5381
-[2026-12-13 01:26:34] chat luong mac dinh: Tự động -> q=0 auto=YES
-[2026-12-13 01:26:34] build q=0 HLS remux itag=137 audio=a140 c=VISIONOS (thu duong TS truoc)
-[2026-12-13 01:26:35] hls open OK session=35 video segs=992 audio segs=539 duration=5381.2s vTimescale=15360 aTimescale=44100
-[2026-12-13 01:26:35] HLS open OK q=0 playlist=http://127.0.0.1:18090/35/p.m3u8
-[2026-12-13 01:26:35] crumb: handover xong — HLS session 35 q=0 at 0.0s
-[2026-12-13 01:26:36] sabr TVHTML5 /player khong co SABR URL (playability UNPLAYABLE) — thu ANDROID
-[2026-12-13 01:26:37] item KHONG ReadyToPlay sau 10s (q=2 itag=135 hls=NO, lien tiep 2) — coi nhu loi, chuyen duong
-[2026-12-13 01:26:37] crumb: handover bat dau — fallback q=2 itag=135 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:26:37] playback FAILED/STALL q=2 itag=135 hls=NO via DIRECT err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:26:37] playback FAILED/STALL q=2: bo qua buoc direct + itag doi (khong ReadyToPlay 2 lan lien tiep)
-[2026-12-13 01:26:38] sabr mo session ANDROID SABR OK (du phong)
-[2026-12-13 01:26:40] item KHONG ReadyToPlay sau 10s (q=2 itag=135 hls=NO, lien tiep 2) — coi nhu loi, chuyen duong
-[2026-12-13 01:26:40] crumb: handover bat dau — fallback q=2 itag=135 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:26:40] playback FAILED/STALL q=2 itag=135 hls=NO via DIRECT err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:26:40] playback FAILED/STALL q=2: bo qua buoc direct + itag doi (khong ReadyToPlay 2 lan lien tiep)
-[2026-12-13 01:26:45] sabr PO token: Create tra HTTP 403 (key co the bi khoa)
-[2026-12-13 01:26:45] sabr PO token: challenge khong giai duoc
-[2026-12-13 01:26:45] sabr PO token: khong san sang (qua 70s hoac BotGuard loi) — thu SABR khong token
-[2026-12-13 01:26:45] SABR gan vao HLS session 35 (itag 137)
-[2026-12-13 01:26:45] sabr SABR URL: https://rr7---sn-8pxuuxa-q5qee.googlevideo.com/videoplayback?expire=1797175593&ei=yWQea9TRGvL_4-EPq43M4QY&ip=2402%3A800%...
-[2026-12-13 01:26:45] item KHONG ReadyToPlay sau 10s (q=0 itag=137 hls=YES, lien tiep 1) — coi nhu loi, chuyen duong
-[2026-12-13 01:26:45] crumb: handover bat dau — fallback q=0 itag=137 hls=YES err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:26:45] playback FAILED/STALL q=0 itag=137 hls=YES via DIRECT err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:26:45] build q=0 dual videoItag=137 audio=a140 via PROXY c=VISIONOS
-[2026-12-13 01:26:55] item KHONG ReadyToPlay sau 10s (q=0 itag=137 hls=NO, lien tiep 2) — coi nhu loi, chuyen duong
-[2026-12-13 01:26:55] crumb: handover bat dau — fallback q=0 itag=137 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-13 01:26:55] playback FAILED/STALL q=0 itag=137 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-13 01:26:55] playback FAILED/STALL q=0: bo qua buoc direct + itag doi (khong ReadyToPlay 2 lan lien tiep)
-[2026-12-13 01:26:56] build q=1 dual videoItag=136 audio=a140 via PROXY c=VISIONOS
-[2026-12-13 01:26:56] back: thu nho mini player — TIỀN VÀ CUỘC ĐỜI | Tuyển Tập Blues Rock Nhạc Đời – Tiền Bạc Và Nhân Tình
-[2026-12-13 01:26:56] mini player: hien the mini — TIỀN VÀ CUỘC ĐỜI | Tuyển Tập Blues Rock Nhạc Đời – Tiền Bạc Và Nhân Tình
-[2026-12-13 01:26:58] sabr SABR cookie moi: 34 byte (backoff 0ms)
-[2026-12-13 01:26:59] proxy dual write EPIPE x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:27:03] ready: video tracks=1 audio tracks=0 videoSize=854x480 (q=2 itag=135 hls=NO)
-[2026-12-13 01:27:04] mini player: nhan lai ACiw0Whxcz0 (hls NO)
-[2026-12-13 01:27:04] related: 12 video (OK)
-[2026-12-13 01:27:06] first frame at 1.3s (q=2 itag=135 hls=NO)
-[2026-12-13 01:27:12] sponsorblock sponsor.ajay.app loi (The request timed out.) — thu sponsorblock.tv
-[2026-12-13 01:27:12] ready: video tracks=1 audio tracks=0 videoSize=1280x720 (q=1 itag=136 hls=NO)
-[2026-12-13 01:27:12] sabr SABR cookie moi: 34 byte (backoff 0ms)
-[2026-12-13 01:27:12] sabr SABR segment 9984ms: server tra segment khac startMs (lay segment phu hop nhat)
-[2026-12-13 01:27:12] hls audio 1 SABR loi — thu Direct
-[2026-12-13 01:27:13] proxy dual write EPIPE x3 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:27:14] proxy HLS write EPIPE x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:27:14] sponsorblock: khong lay duoc doan (A server with the specified hostname could not be found.) — phat binh thuong
-[2026-12-13 01:27:15] dislikes: 8
-[2026-12-13 01:27:16] playback STALL >12s at 0.0s (q=1 itag=136 hls=NO) — kich hoat fallback
-[2026-12-13 01:27:16] crumb: handover bat dau — fallback q=1 itag=136 hls=NO err=Video bị kẹt, không tải được dữ liệu.
-[2026-12-13 01:27:16] playback FAILED/STALL q=1 itag=136 hls=NO via DIRECT err=TubePro code=20 desc=Video bị kẹt, không tải được dữ liệu. underlying=(null)
-[2026-12-13 01:27:18] build q=2 HLS remux itag=134 audio=a140 c=VISIONOS (thu duong TS truoc)
-[2026-12-13 01:27:24] watch panels LOI: The request timed out.
-[2026-12-13 01:27:25] proxy dual write EPIPE x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-13 01:27:25] sabr SABR cookie moi: 34 byte (backoff 0ms)
-[2026-12-13 01:27:25] sabr SABR segment 9984ms: server tra segment khac startMs (lay segment phu hop nhat)
-[2026-12-13 01:27:25] hls audio 1 SABR loi — thu Direct
-[2026-12-13 01:27:25] hls SABR tat trong session 35 (loi 2 segment lien tiep) — chi dung Direct
-[2026-12-13 01:27:27] hls open OK session=36 video segs=992 audio segs=539 duration=5381.2s vTimescale=15360 aTimescale=44100
-[2026-12-13 01:27:27] HLS open OK q=2 playlist=http://127.0.0.1:18090/36/p.m3u8
-[2026-12-13 01:27:27] crumb: handover xong — HLS session 36 q=2 at 0.0s
-[2026-12-13 01:27:27] sabr TVHTML5 /player khong co SABR URL (playability UNPLAYABLE) — thu ANDROID
-[2026-12-13 01:27:28] sabr mo session ANDROID SABR OK (du phong)
-[2026-12-13 01:27:30] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=2 itag=134 hls=YES)
-[2026-12-13 01:27:30] first frame at 0.1s (q=2 itag=134 hls=YES)
-[2026-12-13 01:27:33] sabr PO token: Create tra HTTP 403 (key co the bi khoa)
-[2026-12-13 01:27:33] sabr PO token: challenge khong giai duoc
-[2026-12-13 01:27:33] sabr PO token: khong san sang (qua 70s hoac BotGuard loi) — thu SABR khong token
-[2026-12-13 01:27:33] SABR gan vao HLS session 36 (itag 134)
-[2026-12-13 01:27:34] sabr SABR URL: https://rr2---sn-8pxuuxa-j5ie.googlevideo.com/videoplayback?expire=1797175645&ei=_WQea4eQFaSRssUPuJeQ4Qs&ip=171.250.167....
-[2026-12-13 01:27:35] sabr SABR error part: sabr.no_audio_selected
-[2026-12-13 01:27:35] hls audio 1 SABR loi — thu Direct
-[2026-12-13 01:27:48] sabr SABR cookie moi: 34 byte (backoff 0ms)
-[2026-12-13 01:27:48] hls audio 1 SABR loi — thu Direct
-[2026-12-13 01:27:48] hls SABR tat trong session 36 (loi 2 segment lien tiep) — chi dung Direct
-[2026-12-13 01:27:53] sabr SABR cookie moi: 34 byte (backoff 0ms)
-[2026-12-13 01:27:53] hls audio 2 SABR loi — thu Direct
-[2026-12-13 01:27:53] hls SABR tat trong session 36 (loi 3 segment lien tiep) — chi dung Direct
-[2026-12-13 01:31:55] ready: video tracks=1 audio tracks=0 videoSize=854x480 (q=2 itag=135 hls=NO)
-[2026-12-13 01:32:01] first frame at 0.3s (q=2 itag=135 hls=NO)
-[2026-12-13 01:41:26] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
-[2026-12-13 01:41:26] vao nen — background task bat dau (phat am thanh tiep tuc)
-[2026-12-13 01:41:26] vao nen v1.17.29: video rate=0.00 audio rate=1.00 userPaused=NO hls=NO pip=khong (phat nen BAT — khong pause)
-[2026-12-13 01:41:27] vao nen v1.17.29: video rate=0.00 audio rate=1.00 userPaused=NO hls=NO pip=khong (phat nen BAT — khong pause)
-[2026-12-13 01:41:27] vao nen v1.17.29: video rate=1.00 audio rate=-1.00 userPaused=NO hls=YES pip=khong (phat nen BAT — khong pause)
-[2026-12-13 01:41:27] nen+1s player: video rate=1.00 audio rate=1.00 pip=TAT audioSession=song
-[2026-12-13 01:41:28] nen+1s player: video rate=1.00 audio rate=1.00 pip=TAT audioSession=song
-[2026-12-13 01:41:28] nen+1s player: video rate=1.00 audio rate=-1.00 pip=TAT audioSession=song
-[2026-12-13 01:41:29] nen+3s: state=1 bgConLai=-1s
-[2026-12-13 01:41:29] hls NEN: yeu cau segment 283 session 36
-[2026-12-13 01:41:30] nen+3s player: video rate=1.00 audio rate=1.00 pip=TAT audioSession=song
-[2026-12-13 01:41:30] hls NEN: tra segment 283 (307380 byte)
-[2026-12-13 01:41:30] nen+3s player: video rate=1.00 audio rate=1.00 pip=TAT audioSession=song
-[2026-12-13 01:41:30] nen+3s player: video rate=1.00 audio rate=-1.00 pip=TAT audioSession=song
-[2026-12-13 01:41:30] hls NEN: yeu cau segment 284 session 36
-[2026-12-13 01:41:30] hls NEN: tra segment 284 (308132 byte)
-[2026-12-13 01:41:36] nen+10s: state=1 bgConLai=-1s
-[2026-12-13 01:41:36] nen+10s player: video rate=1.00 audio rate=1.00 pip=TAT audioSession=song
-[2026-12-13 01:41:37] nen+10s player: video rate=1.00 audio rate=1.00 pip=TAT audioSession=song
-[2026-12-13 01:41:37] nen+10s player: video rate=1.00 audio rate=-1.00 pip=TAT audioSession=song
-[2026-12-13 01:41:41] hls NEN: yeu cau segment 285 session 36
-[2026-12-13 01:41:41] hls NEN: tra segment 285 (233496 byte)
-[2026-12-13 01:41:41] hls NEN: yeu cau segment 286 session 36
-[2026-12-13 01:41:41] hls NEN: tra segment 286 (360396 byte)
-[2026-12-13 01:41:51] hls NEN: yeu cau segment 287 session 36
-[2026-12-13 01:41:52] hls NEN: tra segment 287 (247408 byte)
-[2026-12-13 01:41:52] hls NEN: yeu cau segment 288 session 36
-[2026-12-13 01:41:52] hls NEN: tra segment 288 (378444 byte)
-[2026-12-13 01:41:53] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPad3-3/T1797137067.txt","sha":"59bb0726adf7ae67197cb061f31c3f80fba11f22"}
-[2026-12-13 01:42:03] hls NEN: yeu cau segment 289 session 36
-[2026-12-13 01:42:03] hls NEN: tra segment 289 (284632 byte)
-[2026-12-13 01:42:03] hls NEN: yeu cau segment 290 session 36
-[2026-12-13 01:42:04] hls NEN: tra segment 290 (213192 byte)
-[2026-12-13 01:42:14] hls NEN: yeu cau segment 291 session 36
-[2026-12-13 01:42:14] hls NEN: tra segment 291 (193640 byte)
-[2026-12-13 01:42:14] hls NEN: yeu cau segment 292 session 36
-[2026-12-13 01:42:15] hls NEN: tra segment 292 (287452 byte)
-[2026-12-13 01:42:15] hls NEN: yeu cau segment 293 session 36
-[2026-12-13 01:42:17] hls NEN: tra segment 293 (364720 byte)
-[2026-12-13 01:42:27] hls NEN: yeu cau segment 294 session 36
-[2026-12-13 01:42:27] hls NEN: tra segment 294 (333324 byte)
-[2026-12-13 01:42:27] hls NEN: yeu cau segment 295 session 36
-[2026-12-13 01:42:28] hls NEN: tra segment 295 (371864 byte)
-[2026-12-13 01:42:38] hls NEN: yeu cau segment 296 session 36
-[2026-12-13 01:42:38] hls NEN: tra segment 296 (246844 byte)
-[2026-12-13 01:42:38] hls NEN: yeu cau segment 297 session 36
-[2026-12-13 01:42:39] hls NEN: tra segment 297 (376940 byte)
-[2026-12-13 01:42:49] hls NEN: yeu cau segment 298 session 36
-[2026-12-13 01:42:49] hls NEN: tra segment 298 (233872 byte)
-[2026-12-13 01:42:50] hls NEN: yeu cau segment 299 session 36
-[2026-12-13 01:42:50] hls NEN: tra segment 299 (260380 byte)
-[2026-12-13 01:43:00] hls NEN: yeu cau segment 300 session 36
-[2026-12-13 01:43:00] hls NEN: tra segment 300 (342160 byte)
-[2026-12-13 01:43:01] hls NEN: yeu cau segment 301 session 36
-[2026-12-13 01:43:01] hls NEN: tra segment 301 (256432 byte)
-[2026-12-13 01:43:11] hls NEN: yeu cau segment 302 session 36
-[2026-12-13 01:43:11] hls NEN: tra segment 302 (205108 byte)
-[2026-12-13 01:43:11] hls NEN: yeu cau segment 303 session 36
-[2026-12-13 01:43:12] hls NEN: tra segment 303 (258688 byte)
-[2026-12-13 01:43:12] hls NEN: yeu cau segment 304 session 36
-[2026-12-13 01:43:13] hls NEN: tra segment 304 (360772 byte)
-[2026-12-13 01:43:24] hls NEN: yeu cau segment 305 session 36
-[2026-12-13 01:43:24] hls NEN: tra segment 305 (263764 byte)
-[2026-12-13 01:43:24] hls NEN: yeu cau segment 306 session 36
-[2026-12-13 01:43:25] hls NEN: tra segment 306 (292904 byte)
-[2026-12-13 01:43:35] hls NEN: yeu cau segment 307 session 36
-[2026-12-13 01:43:35] hls NEN: tra segment 307 (325804 byte)
-[2026-12-13 01:43:35] hls NEN: yeu cau segment 308 session 36
-[2026-12-13 01:43:36] hls NEN: tra segment 308 (231052 byte)
-[2026-12-13 01:43:46] hls NEN: yeu cau segment 309 session 36
-[2026-12-13 01:43:46] hls NEN: tra segment 309 (360960 byte)
-[2026-12-13 01:43:46] hls NEN: yeu cau segment 310 session 36
-[2026-12-13 01:43:47] hls NEN: tra segment 310 (253800 byte)
-[2026-12-13 01:43:57] hls NEN: yeu cau segment 311 session 36
-[2026-12-13 01:43:57] hls NEN: tra segment 311 (373556 byte)
-[2026-12-13 01:43:57] hls NEN: yeu cau segment 312 session 36
-[2026-12-13 01:43:58] hls NEN: tra segment 312 (284820 byte)
-[2026-12-13 01:44:08] hls NEN: yeu cau segment 313 session 36
-[2026-12-13 01:44:08] hls NEN: tra segment 313 (270344 byte)
-[2026-12-13 01:44:08] hls NEN: yeu cau segment 314 session 36
-[2026-12-13 01:44:09] hls NEN: tra segment 314 (287076 byte)
-[2026-12-13 01:44:19] hls NEN: yeu cau segment 315 session 36
-[2026-12-13 01:44:19] hls NEN: tra segment 315 (171832 byte)
-[2026-12-13 01:44:19] hls NEN: yeu cau segment 316 session 36
-[2026-12-13 01:44:20] hls NEN: tra segment 316 (329564 byte)
-[2026-12-13 01:44:20] hls NEN: yeu cau segment 317 session 36
-[2026-12-13 01:44:21] hls NEN: tra segment 317 (329564 byte)
-[2026-12-13 01:44:32] hls NEN: yeu cau segment 318 session 36
-[2026-12-13 01:44:32] hls NEN: tra segment 318 (372428 byte)
-[2026-12-13 01:44:42] hls NEN: yeu cau segment 319 session 36
-[2026-12-13 01:44:42] hls NEN: tra segment 319 (318472 byte)
-[2026-12-13 01:44:42] hls NEN: yeu cau segment 320 session 36
-[2026-12-13 01:44:42] hls NEN: tra segment 320 (307004 byte)
-[2026-12-13 01:44:52] hls NEN: yeu cau segment 321 session 36
-[2026-12-13 01:44:52] hls NEN: tra segment 321 (379948 byte)
-[2026-12-13 01:44:52] hls NEN: yeu cau segment 322 session 36
-[2026-12-13 01:44:54] hls NEN: tra segment 322 (321292 byte)
-[2026-12-13 01:45:04] hls NEN: yeu cau segment 323 session 36
-[2026-12-13 01:45:04] hls NEN: tra segment 323 (248536 byte)
-[2026-12-13 01:45:04] hls NEN: yeu cau segment 324 session 36
-[2026-12-13 01:45:05] hls NEN: tra segment 324 (384084 byte)
-[2026-12-13 01:45:16] hls NEN: yeu cau segment 325 session 36
-[2026-12-13 01:45:16] hls NEN: tra segment 325 (282752 byte)
-[2026-12-13 01:45:16] hls NEN: yeu cau segment 326 session 36
-[2026-12-13 01:45:17] hls NEN: tra segment 326 (377316 byte)
-[2026-12-13 01:45:27] hls NEN: yeu cau segment 327 session 36
-[2026-12-13 01:45:27] hls NEN: tra segment 327 (174088 byte)
-[2026-12-13 01:45:27] hls NEN: yeu cau segment 328 session 36
-[2026-12-13 01:45:27] hls NEN: tra segment 328 (306628 byte)
-[2026-12-13 01:45:38] hls NEN: yeu cau segment 329 session 36
-[2026-12-13 01:45:38] hls NEN: tra segment 329 (306064 byte)
-[2026-12-13 01:45:38] hls NEN: yeu cau segment 330 session 36
-[2026-12-13 01:45:39] hls NEN: tra segment 330 (281436 byte)
-[2026-12-13 01:45:49] hls NEN: yeu cau segment 331 session 36
-[2026-12-13 01:45:49] hls NEN: tra segment 331 (309448 byte)
-[2026-12-13 01:45:49] hls NEN: yeu cau segment 332 session 36
-[2026-12-13 01:45:50] hls NEN: tra segment 332 (245904 byte)
-[2026-12-13 01:45:50] hls NEN: yeu cau segment 333 session 36
-[2026-12-13 01:45:51] hls NEN: tra segment 333 (385776 byte)
-[2026-12-13 01:46:02] hls NEN: yeu cau segment 334 session 36
-[2026-12-13 01:46:02] hls NEN: tra segment 334 (211500 byte)
-[2026-12-13 01:46:02] hls NEN: yeu cau segment 335 session 36
+eu cau segment 335 session 36
 [2026-12-13 01:46:03] hls NEN: tra segment 335 (375248 byte)
 [2026-12-13 01:46:13] hls NEN: yeu cau segment 336 session 36
 [2026-12-13 01:46:13] hls NEN: tra segment 336 (366600 byte)
@@ -4883,3 +4576,390 @@ x",
 [2026-12-13 14:50:36] first frame at 0.1s (q=0 itag=137 hls=YES)
 [2026-12-13 14:50:57] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
 [2026-12-13 14:50:57] vao nen — background task bat dau (phat am thanh tiep tuc)
+[2026-12-13 14:50:58] vao nen v1.17.29: video rate=1.00 audio rate=-1.00 userPaused=NO hls=YES pip=khong (phat nen BAT — khong pause)
+[2026-12-13 14:50:58] hls NEN: tra segment 14 (1181204 byte)
+[2026-12-13 14:50:58] hls NEN: yeu cau segment 15 session 6
+[2026-12-13 14:50:59] nen+1s player: video rate=1.00 audio rate=-1.00 pip=TAT audioSession=song
+[2026-12-13 14:51:00] hls NEN: tra segment 15 (1749340 byte)
+[2026-12-13 14:51:00] hls NEN: yeu cau segment 16 session 6
+[2026-12-13 14:51:01] nen+3s: state=1 bgConLai=-1s
+[2026-12-13 14:51:01] nen+3s player: video rate=1.00 audio rate=-1.00 pip=TAT audioSession=song
+[2026-12-13 14:51:01] hls NEN: tra segment 16 (1777540 byte)
+[2026-12-13 14:51:01] hls NEN: yeu cau segment 17 session 6
+[2026-12-13 14:51:02] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPad3-3/T1797199665.txt","sha":"4f802538daed6d4028a54a60aa81ebc1e326274d"}
+[2026-12-13 14:51:03] hls NEN: tra segment 17 (2143200 byte)
+[2026-12-13 14:51:03] hls NEN: yeu cau segment 18 session 6
+[2026-12-13 14:51:04] hls NEN: tra segment 18 (2187004 byte)
+[2026-12-13 14:51:04] hls NEN: yeu cau segment 19 session 6
+[2026-12-13 14:51:05] hls NEN: tra segment 19 (2155420 byte)
+[2026-12-13 14:51:05] hls NEN: yeu cau segment 20 session 6
+[2026-12-13 14:51:07] hls NEN: tra segment 20 (2628804 byte)
+[2026-12-13 14:51:07] hls NEN: yeu cau segment 21 session 6
+[2026-12-13 14:51:08] hls NEN: tra segment 21 (1686736 byte)
+[2026-12-13 14:51:08] nen+10s: state=1 bgConLai=-1s
+[2026-12-13 14:51:08] nen+10s player: video rate=1.00 audio rate=-1.00 pip=TAT audioSession=song
+[2026-12-13 14:51:08] hls NEN: yeu cau segment 22 session 6
+[2026-12-13 14:51:08] hls NEN: tra segment 22 (989256 byte)
+[2026-12-13 14:51:09] hls NEN: yeu cau segment 23 session 6
+[2026-12-13 14:51:10] hls NEN: tra segment 23 (2488368 byte)
+[2026-12-13 14:51:10] hls NEN: yeu cau segment 24 session 6
+[2026-12-13 14:51:12] hls NEN: tra segment 24 (1994492 byte)
+[2026-12-13 14:51:12] hls NEN: yeu cau segment 25 session 6
+[2026-12-13 14:51:13] hls NEN: tra segment 25 (1636916 byte)
+[2026-12-13 14:51:23] hls NEN: yeu cau segment 26 session 6
+[2026-12-13 14:51:23] hls NEN: tra segment 26 (1417520 byte)
+[2026-12-13 14:51:23] hls NEN: yeu cau segment 27 session 6
+[2026-12-13 14:51:24] hls NEN: tra segment 27 (1712868 byte)
+[2026-12-13 14:51:34] hls NEN: yeu cau segment 28 session 6
+[2026-12-13 14:51:34] hls NEN: tra segment 28 (956732 byte)
+[2026-12-13 14:51:34] hls NEN: yeu cau segment 29 session 6
+[2026-12-13 14:51:35] hls NEN: tra segment 29 (1307164 byte)
+[2026-12-13 14:51:35] hls NEN: yeu cau segment 30 session 6
+[2026-12-13 14:51:36] hls NEN: tra segment 30 (2337404 byte)
+[2026-12-13 14:51:46] hls NEN: yeu cau segment 31 session 6
+[2026-12-13 14:51:46] hls NEN: tra segment 31 (1936776 byte)
+[2026-12-13 14:51:56] hls NEN: yeu cau segment 32 session 6
+[2026-12-13 14:51:56] hls NEN: tra segment 32 (1838452 byte)
+[2026-12-13 14:51:56] hls NEN: yeu cau segment 33 session 6
+[2026-12-13 14:51:58] hls NEN: tra segment 33 (2305632 byte)
+[2026-12-13 14:52:08] hls NEN: yeu cau segment 34 session 6
+[2026-12-13 14:52:09] hls NEN: tra segment 34 (1715500 byte)
+[2026-12-13 14:52:19] hls NEN: yeu cau segment 35 session 6
+[2026-12-13 14:52:19] hls NEN: tra segment 35 (1795588 byte)
+[2026-12-13 14:52:19] hls NEN: yeu cau segment 36 session 6
+[2026-12-13 14:52:20] hls NEN: tra segment 36 (1290244 byte)
+[2026-12-13 14:52:30] hls NEN: yeu cau segment 37 session 6
+[2026-12-13 14:52:30] hls NEN: tra segment 37 (2102780 byte)
+[2026-12-13 14:52:30] hls NEN: yeu cau segment 38 session 6
+[2026-12-13 14:52:32] hls NEN: tra segment 38 (2023256 byte)
+[2026-12-13 14:52:42] hls NEN: yeu cau segment 39 session 6
+[2026-12-13 14:52:42] hls NEN: tra segment 39 (2195840 byte)
+[2026-12-13 14:52:42] hls NEN: yeu cau segment 40 session 6
+[2026-12-13 14:52:44] hls NEN: tra segment 40 (2639332 byte)
+[2026-12-13 14:52:54] hls NEN: yeu cau segment 41 session 6
+[2026-12-13 14:52:54] hls NEN: tra segment 41 (1374468 byte)
+[2026-12-13 14:52:54] hls NEN: yeu cau segment 42 session 6
+[2026-12-13 14:52:56] hls NEN: tra segment 42 (1596684 byte)
+[2026-12-13 14:53:06] hls NEN: yeu cau segment 43 session 6
+[2026-12-13 14:53:06] hls NEN: tra segment 43 (2253744 byte)
+[2026-12-13 14:53:06] hls NEN: yeu cau segment 44 session 6
+[2026-12-13 14:53:07] hls NEN: tra segment 44 (1889400 byte)
+[2026-12-13 14:53:17] hls NEN: yeu cau segment 45 session 6
+[2026-12-13 14:53:17] hls NEN: tra segment 45 (1627516 byte)
+[2026-12-13 14:53:17] hls NEN: yeu cau segment 46 session 6
+[2026-12-13 14:53:18] hls NEN: tra segment 46 (1396652 byte)
+[2026-12-13 14:53:28] hls NEN: yeu cau segment 47 session 6
+[2026-12-13 14:53:29] hls NEN: tra segment 47 (1720952 byte)
+[2026-12-13 14:53:29] hls NEN: yeu cau segment 48 session 6
+[2026-12-13 14:53:30] hls NEN: tra segment 48 (950716 byte)
+[2026-12-13 14:53:30] hls NEN: yeu cau segment 49 session 6
+[2026-12-13 14:53:31] hls NEN: tra segment 49 (1299456 byte)
+[2026-12-13 14:53:41] hls NEN: yeu cau segment 50 session 6
+[2026-12-13 14:53:41] hls NEN: tra segment 50 (2297736 byte)
+[2026-12-13 14:53:41] hls NEN: yeu cau segment 51 session 6
+[2026-12-13 14:53:42] hls NEN: tra segment 51 (1717568 byte)
+[2026-12-13 14:53:52] hls NEN: yeu cau segment 52 session 6
+[2026-12-13 14:53:52] hls NEN: tra segment 52 (2124588 byte)
+[2026-12-13 14:54:02] hls NEN: yeu cau segment 53 session 6
+[2026-12-13 14:54:02] hls NEN: tra segment 53 (2319732 byte)
+[2026-12-13 14:54:12] hls NEN: yeu cau segment 54 session 6
+[2026-12-13 14:54:12] hls NEN: tra segment 54 (918568 byte)
+[2026-12-13 14:54:12] hls NEN: yeu cau segment 55 session 6
+[2026-12-13 14:54:14] hls NEN: tra segment 55 (2056532 byte)
+[2026-12-13 14:54:14] hls NEN: yeu cau segment 56 session 6
+[2026-12-13 14:54:15] hls NEN: tra segment 56 (1698016 byte)
+[2026-12-13 14:54:25] hls NEN: yeu cau segment 57 session 6
+[2026-12-13 14:54:25] hls NEN: tra segment 57 (2156360 byte)
+[2026-12-13 14:54:35] hls NEN: yeu cau segment 58 session 6
+[2026-12-13 14:54:35] hls NEN: tra segment 58 (2071008 byte)
+[2026-12-13 14:54:35] hls NEN: yeu cau segment 59 session 6
+[2026-12-13 14:54:37] hls NEN: tra segment 59 (2248292 byte)
+[2026-12-13 14:54:47] hls NEN: yeu cau segment 60 session 6
+[2026-12-13 14:54:47] hls NEN: tra segment 60 (2635572 byte)
+[2026-12-13 14:54:57] hls NEN: yeu cau segment 61 session 6
+[2026-12-13 14:54:57] hls NEN: tra segment 61 (1690120 byte)
+[2026-12-13 14:54:57] hls NEN: yeu cau segment 62 session 6
+[2026-12-13 14:54:58] hls NEN: tra segment 62 (1621312 byte)
+[2026-12-13 14:55:08] hls NEN: yeu cau segment 63 session 6
+[2026-12-13 14:55:09] hls NEN: tra segment 63 (1940160 byte)
+[2026-12-13 14:55:09] hls NEN: yeu cau segment 64 session 6
+[2026-12-13 14:55:10] hls NEN: tra segment 64 (1887144 byte)
+[2026-12-13 14:55:21] hls NEN: yeu cau segment 65 session 6
+[2026-12-13 14:55:21] hls NEN: tra segment 65 (1612664 byte)
+[2026-12-13 14:55:21] hls NEN: yeu cau segment 66 session 6
+[2026-12-13 14:55:21] hls NEN: tra segment 66 (970456 byte)
+[2026-12-13 14:55:21] hls NEN: yeu cau segment 67 session 6
+[2026-12-13 14:55:22] hls NEN: tra segment 67 (1699332 byte)
+[2026-12-13 14:55:32] hls NEN: yeu cau segment 68 session 6
+[2026-12-13 14:55:32] hls NEN: tra segment 68 (1470536 byte)
+[2026-12-13 14:55:32] hls NEN: yeu cau segment 69 session 6
+[2026-12-13 14:55:33] hls NEN: tra segment 69 (1146048 byte)
+[2026-12-13 14:55:34] hls NEN: yeu cau segment 70 session 6
+[2026-12-13 14:55:35] hls NEN: tra segment 70 (2332892 byte)
+[2026-12-13 14:55:45] hls NEN: yeu cau segment 71 session 6
+[2026-12-13 14:55:46] hls NEN: tra segment 71 (1944860 byte)
+[2026-12-13 14:55:56] hls NEN: yeu cau segment 72 session 6
+[2026-12-13 14:55:56] hls NEN: tra segment 72 (1822660 byte)
+[2026-12-13 14:55:56] hls NEN: yeu cau segment 73 session 6
+[2026-12-13 14:55:58] hls NEN: tra segment 73 (2318228 byte)
+[2026-12-13 14:56:08] hls NEN: yeu cau segment 74 session 6
+[2026-12-13 14:56:08] hls NEN: tra segment 74 (1210908 byte)
+[2026-12-13 14:56:08] hls NEN: yeu cau segment 75 session 6
+[2026-12-13 14:56:09] hls NEN: tra segment 75 (1499676 byte)
+[2026-12-13 14:56:19] hls NEN: yeu cau segment 76 session 6
+[2026-12-13 14:56:19] hls NEN: tra segment 76 (1970428 byte)
+[2026-12-13 14:56:19] hls NEN: yeu cau segment 77 session 6
+[2026-12-13 14:56:21] hls NEN: tra segment 77 (2145832 byte)
+[2026-12-13 14:56:31] hls NEN: yeu cau segment 78 session 6
+[2026-12-13 14:56:31] hls NEN: tra segment 78 (2063300 byte)
+[2026-12-13 14:56:31] hls NEN: yeu cau segment 79 session 6
+[2026-12-13 14:56:32] hls NEN: tra segment 79 (2251300 byte)
+[2026-12-13 14:56:42] hls NEN: yeu cau segment 80 session 6
+[2026-12-13 14:56:42] hls NEN: tra segment 80 (2633880 byte)
+[2026-12-13 14:56:53] hls NEN: yeu cau segment 81 session 6
+[2026-12-13 14:56:53] hls NEN: tra segment 81 (1999004 byte)
+[2026-12-13 14:57:03] hls NEN: yeu cau segment 82 session 6
+[2026-12-13 14:57:03] hls NEN: tra segment 82 (1601948 byte)
+[2026-12-13 14:57:03] hls NEN: yeu cau segment 83 session 6
+[2026-12-13 14:57:04] hls NEN: tra segment 83 (1611724 byte)
+[2026-12-13 14:57:04] hls NEN: yeu cau segment 84 session 6
+[2026-12-13 14:57:05] hls NEN: tra segment 84 (1887144 byte)
+[2026-12-13 14:57:15] hls NEN: yeu cau segment 85 session 6
+[2026-12-13 14:57:15] hls NEN: tra segment 85 (1629020 byte)
+[2026-12-13 14:57:15] hls NEN: yeu cau segment 86 session 6
+[2026-12-13 14:57:16] hls NEN: tra segment 86 (1412632 byte)
+[2026-12-13 14:57:26] hls NEN: yeu cau segment 87 session 6
+[2026-12-13 14:57:26] hls NEN: tra segment 87 (1722456 byte)
+[2026-12-13 14:57:26] hls NEN: yeu cau segment 88 session 6
+[2026-12-13 14:57:27] hls NEN: tra segment 88 (932668 byte)
+[2026-12-13 14:57:27] hls NEN: yeu cau segment 89 session 6
+[2026-12-13 14:57:28] hls NEN: tra segment 89 (1325776 byte)
+[2026-12-13 14:57:38] hls NEN: yeu cau segment 90 session 6
+[2026-12-13 14:57:38] hls NEN: tra segment 90 (2320672 byte)
+[2026-12-13 14:57:38] hls NEN: yeu cau segment 91 session 6
+[2026-12-13 14:57:40] hls NEN: tra segment 91 (2001072 byte)
+[2026-12-13 14:57:50] hls NEN: yeu cau segment 92 session 6
+[2026-12-13 14:57:50] hls NEN: tra segment 92 (1797280 byte)
+[2026-12-13 14:58:00] hls NEN: yeu cau segment 93 session 6
+[2026-12-13 14:58:00] hls NEN: tra segment 93 (2321800 byte)
+[2026-12-13 14:58:10] hls NEN: yeu cau segment 94 session 6
+[2026-12-13 14:58:10] hls NEN: tra segment 94 (1222188 byte)
+[2026-12-13 14:58:10] hls NEN: yeu cau segment 95 session 6
+[2026-12-13 14:58:12] hls NEN: tra segment 95 (1778104 byte)
+[2026-12-13 14:58:12] hls NEN: yeu cau segment 96 session 6
+[2026-12-13 14:58:12] hls NEN: tra segment 96 (1696136 byte)
+[2026-12-13 14:58:22] hls NEN: yeu cau segment 97 session 6
+[2026-12-13 14:58:22] hls NEN: tra segment 97 (2156172 byte)
+[2026-12-13 14:58:33] hls NEN: yeu cau segment 98 session 6
+[2026-12-13 14:58:33] hls NEN: tra segment 98 (2220468 byte)
+[2026-12-13 14:58:33] hls NEN: yeu cau segment 99 session 6
+[2026-12-13 14:58:34] hls NEN: tra segment 99 (2101088 byte)
+[2026-12-13 14:58:44] hls NEN: yeu cau segment 100 session 6
+[2026-12-13 14:58:44] hls NEN: tra segment 100 (2638016 byte)
+[2026-12-13 14:58:54] hls NEN: yeu cau segment 101 session 6
+[2026-12-13 14:58:54] hls NEN: tra segment 101 (1824540 byte)
+[2026-12-13 14:58:54] hls NEN: yeu cau segment 102 session 6
+[2026-12-13 14:58:55] hls NEN: tra segment 102 (1171992 byte)
+[2026-12-13 14:59:05] hls NEN: yeu cau segment 103 session 6
+[2026-12-13 14:59:05] hls NEN: tra segment 103 (2242464 byte)
+[2026-12-13 14:59:06] hls NEN: yeu cau segment 104 session 6
+[2026-12-13 14:59:07] hls NEN: tra segment 104 (1881504 byte)
+[2026-12-13 14:59:17] hls NEN: yeu cau segment 105 session 6
+[2026-12-13 14:59:18] hls NEN: tra segment 105 (1610032 byte)
+[2026-12-13 14:59:18] hls NEN: yeu cau segment 106 session 6
+[2026-12-13 14:59:19] hls NEN: tra segment 106 (1421280 byte)
+[2026-12-13 14:59:19] hls NEN: yeu cau segment 107 session 6
+[2026-12-13 14:59:20] hls NEN: tra segment 107 (1723208 byte)
+[2026-12-13 14:59:30] hls NEN: yeu cau segment 108 session 6
+[2026-12-13 14:59:30] hls NEN: tra segment 108 (1119352 byte)
+[2026-12-13 14:59:30] hls NEN: yeu cau segment 109 session 6
+[2026-12-13 14:59:31] hls NEN: tra segment 109 (1142852 byte)
+[2026-12-13 14:59:31] hls NEN: yeu cau segment 110 session 6
+[2026-12-13 14:59:33] hls NEN: tra segment 110 (2332140 byte)
+[2026-12-13 14:59:43] hls NEN: yeu cau segment 111 session 6
+[2026-12-13 14:59:43] hls NEN: tra segment 111 (1686924 byte)
+[2026-12-13 14:59:53] hls NEN: yeu cau segment 112 session 6
+[2026-12-13 14:59:53] hls NEN: tra segment 112 (2076460 byte)
+[2026-12-13 14:59:53] hls NEN: yeu cau segment 113 session 6
+[2026-12-13 14:59:54] hls NEN: tra segment 113 (2299052 byte)
+[2026-12-13 15:00:04] hls NEN: yeu cau segment 114 session 6
+[2026-12-13 15:00:04] hls NEN: tra segment 114 (1758552 byte)
+[2026-12-13 15:00:14] hls NEN: yeu cau segment 115 session 6
+[2026-12-13 15:00:14] hls NEN: tra segment 115 (1816080 byte)
+[2026-12-13 15:00:15] hls NEN: yeu cau segment 116 session 6
+[2026-12-13 15:00:15] hls NEN: tra segment 116 (1094912 byte)
+[2026-12-13 15:00:25] hls NEN: yeu cau segment 117 session 6
+[2026-12-13 15:00:25] hls NEN: tra segment 117 (2150344 byte)
+[2026-12-13 15:00:26] hls NEN: yeu cau segment 118 session 6
+[2026-12-13 15:00:27] hls NEN: tra segment 118 (2072136 byte)
+[2026-12-13 15:00:37] hls NEN: yeu cau segment 119 session 6
+[2026-12-13 15:00:37] hls NEN: tra segment 119 (2249984 byte)
+[2026-12-13 15:00:37] hls NEN: yeu cau segment 120 session 6
+[2026-12-13 15:00:39] hls NEN: tra segment 120 (2621096 byte)
+[2026-12-13 15:00:49] hls NEN: yeu cau segment 121 session 6
+[2026-12-13 15:00:49] hls NEN: tra segment 121 (1102808 byte)
+[2026-12-13 15:00:49] hls NEN: yeu cau segment 122 session 6
+[2026-12-13 15:00:50] hls NEN: tra segment 122 (2241336 byte)
+[2026-12-13 15:01:00] hls NEN: yeu cau segment 123 session 6
+[2026-12-13 15:01:01] hls NEN: tra segment 123 (1888648 byte)
+[2026-12-13 15:01:11] hls NEN: yeu cau segment 124 session 6
+[2026-12-13 15:01:11] hls NEN: tra segment 124 (1890904 byte)
+[2026-12-13 15:01:11] hls NEN: yeu cau segment 125 session 6
+[2026-12-13 15:01:12] hls NEN: tra segment 125 (1652520 byte)
+[2026-12-13 15:01:12] hls NEN: yeu cau segment 126 session 6
+[2026-12-13 15:01:13] hls NEN: tra segment 126 (1369204 byte)
+[2026-12-13 15:01:23] hls NEN: yeu cau segment 127 session 6
+[2026-12-13 15:01:23] hls NEN: tra segment 127 (1719260 byte)
+[2026-12-13 15:01:23] hls NEN: yeu cau segment 128 session 6
+[2026-12-13 15:01:24] hls NEN: tra segment 128 (931916 byte)
+[2026-12-13 15:01:24] hls NEN: yeu cau segment 129 session 6
+[2026-12-13 15:01:25] hls NEN: tra segment 129 (1334800 byte)
+[2026-12-13 15:01:35] hls NEN: yeu cau segment 130 session 6
+[2026-12-13 15:01:35] hls NEN: tra segment 130 (2351128 byte)
+[2026-12-13 15:01:45] hls NEN: yeu cau segment 131 session 6
+[2026-12-13 15:01:45] hls NEN: tra segment 131 (1982084 byte)
+[2026-12-13 15:01:45] hls NEN: yeu cau segment 132 session 6
+[2026-12-13 15:01:47] hls NEN: tra segment 132 (1777728 byte)
+[2026-12-13 15:01:57] hls NEN: yeu cau segment 133 session 6
+[2026-12-13 15:01:57] hls NEN: tra segment 133 (2340788 byte)
+[2026-12-13 15:02:07] hls NEN: yeu cau segment 134 session 6
+[2026-12-13 15:02:07] hls NEN: tra segment 134 (1765320 byte)
+[2026-12-13 15:02:07] hls NEN: yeu cau segment 135 session 6
+[2026-12-13 15:02:08] hls NEN: tra segment 135 (1782992 byte)
+[2026-12-13 15:02:18] hls NEN: yeu cau segment 136 session 6
+[2026-12-13 15:02:18] hls NEN: tra segment 136 (1129880 byte)
+[2026-12-13 15:02:18] hls NEN: yeu cau segment 137 session 6
+[2026-12-13 15:02:19] hls NEN: tra segment 137 (2136244 byte)
+[2026-12-13 15:02:30] hls NEN: yeu cau segment 138 session 6
+[2026-12-13 15:02:31] hls NEN: tra segment 138 (2076272 byte)
+[2026-12-13 15:02:31] hls NEN: yeu cau segment 139 session 6
+[2026-12-13 15:02:32] hls NEN: tra segment 139 (2255248 byte)
+[2026-12-13 15:02:42] hls NEN: yeu cau segment 140 session 6
+[2026-12-13 15:02:42] hls NEN: tra segment 140 (2636324 byte)
+[2026-12-13 15:02:52] hls NEN: yeu cau segment 141 session 6
+[2026-12-13 15:02:52] hls NEN: tra segment 141 (1419776 byte)
+[2026-12-13 15:02:52] hls NEN: yeu cau segment 142 session 6
+[2026-12-13 15:02:54] hls NEN: tra segment 142 (1624508 byte)
+[2026-12-13 15:03:04] hls NEN: yeu cau segment 143 session 6
+[2026-12-13 15:03:04] hls NEN: tra segment 143 (2194148 byte)
+[2026-12-13 15:03:04] hls NEN: yeu cau segment 144 session 6
+[2026-12-13 15:03:05] hls NEN: tra segment 144 (1893160 byte)
+[2026-12-13 15:03:15] hls NEN: yeu cau segment 145 session 6
+[2026-12-13 15:03:15] hls NEN: tra segment 145 (1411504 byte)
+[2026-12-13 15:03:16] hls NEN: yeu cau segment 146 session 6
+[2026-12-13 15:03:17] hls NEN: tra segment 146 (1575816 byte)
+[2026-12-13 15:03:17] hls NEN: yeu cau segment 147 session 6
+[2026-12-13 15:03:18] hls NEN: tra segment 147 (1721140 byte)
+[2026-12-13 15:03:28] hls NEN: yeu cau segment 148 session 6
+[2026-12-13 15:03:28] hls NEN: tra segment 148 (899204 byte)
+[2026-12-13 15:03:28] hls NEN: yeu cau segment 149 session 6
+[2026-12-13 15:03:29] hls NEN: tra segment 149 (1371272 byte)
+[2026-12-13 15:03:29] hls NEN: yeu cau segment 150 session 6
+[2026-12-13 15:03:31] hls NEN: tra segment 150 (2327440 byte)
+[2026-12-13 15:03:41] hls NEN: yeu cau segment 151 session 6
+[2026-12-13 15:03:41] hls NEN: tra segment 151 (1978324 byte)
+[2026-12-13 15:03:51] hls NEN: yeu cau segment 152 session 6
+[2026-12-13 15:03:51] hls NEN: tra segment 152 (1780548 byte)
+[2026-12-13 15:03:51] hls NEN: yeu cau segment 153 session 6
+[2026-12-13 15:03:53] hls NEN: tra segment 153 (2310708 byte)
+[2026-12-13 15:04:03] hls NEN: yeu cau segment 154 session 6
+[2026-12-13 15:04:03] hls NEN: tra segment 154 (972712 byte)
+[2026-12-13 15:04:03] hls NEN: yeu cau segment 155 session 6
+[2026-12-13 15:04:04] hls NEN: tra segment 155 (1810440 byte)
+[2026-12-13 15:04:14] hls NEN: yeu cau segment 156 session 6
+[2026-12-13 15:04:14] hls NEN: tra segment 156 (1870036 byte)
+[2026-12-13 15:04:14] hls NEN: yeu cau segment 157 session 6
+[2026-12-13 15:04:16] hls NEN: tra segment 157 (2166324 byte)
+[2026-12-13 15:04:26] hls NEN: yeu cau segment 158 session 6
+[2026-12-13 15:04:26] hls NEN: tra segment 158 (2115376 byte)
+[2026-12-13 15:04:36] hls NEN: yeu cau segment 159 session 6
+[2026-12-13 15:04:36] hls NEN: tra segment 159 (2193020 byte)
+[2026-12-13 15:04:36] hls NEN: yeu cau segment 160 session 6
+[2026-12-13 15:04:38] hls NEN: tra segment 160 (2625420 byte)
+[2026-12-13 15:04:48] hls NEN: yeu cau segment 161 session 6
+[2026-12-13 15:04:48] hls NEN: tra segment 161 (1685796 byte)
+[2026-12-13 15:04:58] hls NEN: yeu cau segment 162 session 6
+[2026-12-13 15:04:58] hls NEN: tra segment 162 (1688052 byte)
+[2026-12-13 15:04:58] hls NEN: yeu cau segment 163 session 6
+[2026-12-13 15:04:59] hls NEN: tra segment 163 (1869848 byte)
+[2026-12-13 15:04:59] hls NEN: yeu cau segment 164 session 6
+[2026-12-13 15:05:01] hls NEN: tra segment 164 (1892784 byte)
+[2026-12-13 15:05:11] hls NEN: yeu cau segment 165 session 6
+[2026-12-13 15:05:11] hls NEN: tra segment 165 (1663048 byte)
+[2026-12-13 15:05:11] hls NEN: yeu cau segment 166 session 6
+[2026-12-13 15:05:12] hls NEN: tra segment 166 (1390636 byte)
+[2026-12-13 15:05:22] hls NEN: yeu cau segment 167 session 6
+[2026-12-13 15:05:23] hls NEN: tra segment 167 (1720200 byte)
+[2026-12-13 15:05:23] hls NEN: yeu cau segment 168 session 6
+[2026-12-13 15:05:24] hls NEN: tra segment 168 (1152816 byte)
+[2026-12-13 15:05:24] hls NEN: yeu cau segment 169 session 6
+[2026-12-13 15:05:25] hls NEN: tra segment 169 (1100928 byte)
+[2026-12-13 15:05:35] hls NEN: yeu cau segment 170 session 6
+[2026-12-13 15:05:35] hls NEN: tra segment 170 (2343608 byte)
+[2026-12-13 15:05:35] hls NEN: yeu cau segment 171 session 6
+[2026-12-13 15:05:36] hls NEN: tra segment 171 (1671132 byte)
+[2026-12-13 15:05:46] hls NEN: yeu cau segment 172 session 6
+[2026-12-13 15:05:47] hls NEN: tra segment 172 (1087016 byte)
+[2026-12-13 15:05:47] hls NEN: yeu cau segment 173 session 6
+[2026-12-13 15:05:48] hls NEN: tra segment 173 (1140972 byte)
+[2026-12-13 15:05:58] hls NEN: yeu cau segment 174 session 6
+[2026-12-13 15:05:59] hls NEN: tra segment 174 (2310520 byte)
+[2026-12-13 15:05:59] hls NEN: yeu cau segment 175 session 6
+[2026-12-13 15:06:00] hls NEN: tra segment 175 (1673952 byte)
+[2026-12-13 15:06:10] hls NEN: yeu cau segment 176 session 6
+[2026-12-13 15:06:10] hls NEN: tra segment 176 (1076676 byte)
+[2026-12-13 15:06:10] hls NEN: yeu cau segment 177 session 6
+[2026-12-13 15:06:12] hls NEN: tra segment 177 (1935460 byte)
+[2026-12-13 15:06:22] hls NEN: yeu cau segment 178 session 6
+[2026-12-13 15:06:22] hls NEN: tra segment 178 (2145832 byte)
+[2026-12-13 15:06:22] hls NEN: yeu cau segment 179 session 6
+[2026-12-13 15:06:23] hls NEN: tra segment 179 (2121956 byte)
+[2026-12-13 15:06:34] hls NEN: yeu cau segment 180 session 6
+[2026-12-13 15:06:34] hls NEN: tra segment 180 (2214076 byte)
+[2026-12-13 15:06:44] hls NEN: yeu cau segment 181 session 6
+[2026-12-13 15:06:44] hls NEN: tra segment 181 (2628240 byte)
+[2026-12-13 15:06:44] hls NEN: yeu cau segment 182 session 6
+[2026-12-13 15:06:45] hls NEN: tra segment 182 (2059352 byte)
+[2026-12-13 15:06:55] hls NEN: yeu cau segment 183 session 6
+[2026-12-13 15:06:56] hls NEN: tra segment 183 (1622064 byte)
+[2026-12-13 15:06:56] hls NEN: yeu cau segment 184 session 6
+[2026-12-13 15:06:57] hls NEN: tra segment 184 (1572056 byte)
+[2026-12-13 15:07:07] hls NEN: yeu cau segment 185 session 6
+[2026-12-13 15:07:08] hls NEN: tra segment 185 (1870976 byte)
+[2026-12-13 15:07:08] hls NEN: yeu cau segment 186 session 6
+[2026-12-13 15:07:09] hls NEN: tra segment 186 (1700648 byte)
+[2026-12-13 15:07:19] hls NEN: yeu cau segment 187 session 6
+[2026-12-13 15:07:19] hls NEN: tra segment 187 (1375032 byte)
+[2026-12-13 15:07:19] hls NEN: yeu cau segment 188 session 6
+[2026-12-13 15:07:21] hls NEN: tra segment 188 (1724148 byte)
+[2026-12-13 15:07:21] hls NEN: yeu cau segment 189 session 6
+[2026-12-13 15:07:22] hls NEN: tra segment 189 (1162592 byte)
+[2026-12-13 15:07:22] hls NEN: yeu cau segment 190 session 6
+[2026-12-13 15:07:22] hls NEN: tra segment 190 (1086828 byte)
+[2026-12-13 15:07:33] hls NEN: yeu cau segment 191 session 6
+[2026-12-13 15:07:33] hls NEN: tra segment 191 (2334772 byte)
+[2026-12-13 15:07:43] hls NEN: yeu cau segment 192 session 6
+[2026-12-13 15:07:43] hls NEN: tra segment 192 (1963096 byte)
+[2026-12-13 15:07:44] hls NEN: yeu cau segment 193 session 6
+[2026-12-13 15:07:45] hls NEN: tra segment 193 (1779796 byte)
+[2026-12-13 15:07:55] hls NEN: yeu cau segment 194 session 6
+[2026-12-13 15:07:55] hls NEN: tra segment 194 (2303000 byte)
+[2026-12-13 15:08:05] hls NEN: yeu cau segment 195 session 6
+[2026-12-13 15:08:05] hls NEN: tra segment 195 (1714936 byte)
+[2026-12-13 15:08:05] hls NEN: yeu cau segment 196 session 6
+[2026-12-13 15:08:06] hls NEN: tra segment 196 (1031744 byte)
+[2026-12-13 15:08:06] hls NEN: yeu cau segment 197 session 6
+[2026-12-13 15:08:07] hls NEN: tra segment 197 (1878308 byte)
+[2026-12-13 15:08:18] hls NEN: yeu cau segment 198 session 6
+[2026-12-13 15:08:18] hls NEN: tra segment 198 (2043560 byte)
+[2026-12-13 15:08:19] hls NEN: yeu cau segment 199 session 6
+[2026-12-13 15:08:20] hls NEN: tra segment 199 (2198284 byte)
+[2026-12-13 15:08:30] hls NEN: yeu cau segment 200 session 6
+[2026-12-13 15:08:31] hls NEN: tra segment 200 (2237952 byte)
+[2026-12-13 15:08:41] hls NEN: yeu cau segment 201 session 6
+[2026-12-13 15:08:41] hls NEN: tra segment 201 (2607936 byte)
+[2026-12-13 15:08:41] hls NEN: yeu cau segment 202 session 6
+[2026-12-13 15:08:44] hls NEN: tra segment 202 (2079280 byte)
+[2026-12-13 15:09:09] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
+[2026-12-13 15:09:09] vao nen — background task bat dau (phat am thanh tiep tuc)
+[2026-12-13 15:09:09] vao nen v1.17.29: video rate=0.00 audio rate=-1.00 userPaused=YES hls=YES pip=khong (phat nen BAT — khong pause)
