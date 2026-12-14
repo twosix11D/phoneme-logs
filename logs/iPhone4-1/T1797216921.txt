@@ -201,3 +201,110 @@
 [2026-12-14 09:57:51] hls NEN: tra segment 29 (3259544 byte)
 [2026-12-14 10:00:46] background task het han — dung tai nen
 [2026-12-14 10:00:46] background task re-arm lan 1 (phat nen van BAT)
+[2026-12-14 10:42:16] app vao nen v1.17.42: phatNen=BAT (bg task chua co)
+[2026-12-14 10:42:16] vao nen — background task bat dau (phat am thanh tiep tuc)
+[2026-12-14 10:42:17] become active: gan lai video layer
+[2026-12-14 10:42:17] donate-popup: chua toi moc 5 tieng — khong hien
+[2026-12-14 10:42:19] nen+3s: state=0 bgConLai=-1s
+[2026-12-14 10:42:20] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone4-1/T1797216921.txt","sha":"cf5f73813d62df355caefc92c24566c3195647ae"}
+[2026-12-14 10:42:21] playback STALL >12s at 34.3s (q=0 itag=298 hls=YES guard=NO) — retry cung duong
+[2026-12-14 10:42:21] playback FAILED/STALL 1-DUONG q=0 itag=298 client=ANDROID err=TubePro/20 Video bị kẹt, không tải được dữ liệu. retry=2/3 tai 34.3s
+[2026-12-14 10:42:21] 1-DUONG retry 3/3 cung q=0 tai 34.3s — khong ha nac, khong doi duong
+[2026-12-14 10:42:21] build q=0 1-DUONG HLS itag=298 client=ANDROID
+[2026-12-14 10:42:21] build q=0 HLS remux itag=298 audio=a140 c=VISIONOS (thu duong TS truoc)
+[2026-12-14 10:42:21] hls open OK session=4 video segs=207 audio segs=112 duration=1112.0s vTimescale=15360 aTimescale=44100
+[2026-12-14 10:42:21] HLS open OK q=0 playlist=http://127.0.0.1:18090/4/p.m3u8
+[2026-12-14 10:42:21] crumb: handover xong — HLS session 4 q=0 at 34.3s
+[2026-12-14 10:42:21] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 34.3s)
+[2026-12-14 10:42:21] hls seek note session 4 target 34.3s seg 8 gen 1 — warm dich+dich+1
+[2026-12-14 10:42:21] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 34.3s)
+[2026-12-14 10:42:21] seek grace: tiep tuc dich 34.3s sau rebuild/fallback (q=0 hls=YES retry=0)
+[2026-12-14 10:42:21] playback FAILED/STALL 1-DUONG q=0 itag=298 client=ANDROID err=NSURLErrorDomain/-1004 Could not connect to the server. retry=3/3 tai 34.3s
+[2026-12-14 10:42:21] 1-DUONG het 3 retry q=0 itag=298 — bao loi + Thu lai, khong cascade
+[2026-12-14 10:42:23] sabr mo session ANDROID SABR OK
+[2026-12-14 10:42:23] sabr PO token: chua co — cho mint toi da 25s truoc segment dau
+[2026-12-14 10:42:25] pot VD: mint MOI thanh cong (dai 708 ky tu, cache 30 phut)
+[2026-12-14 10:42:25] sabr PO token: co (server, mint xong, cho du) — segment dau co token
+[2026-12-14 10:42:25] SABR gan vao HLS session 4 (itag 298)
+[2026-12-14 10:42:26] player: bam Thu lai — chay lai fetchStreams (forceRefresh)
+[2026-12-14 10:42:26] fetchStreams UnNllqoWlVI: LUOT 1/8 VISIONOS (VD=CgtwemFRRS1I, daDangNhap=NO, pot=-)
+[2026-12-14 10:42:26] fetchWatchdog reset luot 1 (da cho 0s, cua so moi 120s, cap 150s)
+[2026-12-14 10:42:26] nen+10s: state=0 bgConLai=-1s
+[2026-12-14 10:42:27] hlsManifestUrl CAP NHAT cho UnNllqoWlVI (duong cuoi D6)
+[2026-12-14 10:42:27] fetchStreams UnNllqoWlVI: LUOT 1/8 VISIONOS formats=[] hlsManifest=CO
+[2026-12-14 10:42:27] streams: chon audio '' (trackId , cach vung-140, vung vi)
+[2026-12-14 10:42:27] audio tracks: 4 ban — chon Bản âm thanh 140 (itag 140) | Bản âm thanh 139(139), Bản âm thanh 139(139), Bản âm thanh 140(140), Bản âm thanh 140(140)
+[2026-12-14 10:42:27] fetchStreams UnNllqoWlVI: giu vodHlsFallback lam nac cuoi
+[2026-12-14 10:42:27] fetchStreams UnNllqoWlVI: THANH CONG o LUOT 1/8 VISIONOS (sau 1 luot)
+[2026-12-14 10:42:27] fetchStreams UnNllqoWlVI c=VISIONOS keys=(
+    a140,
+    "a140-index",
+    "a140-init",
+    audioItag,
+    audioTracks,
+    captionTracks,
+    streamClient,
+    v133,
+    "v133-index",
+    "v133-init",
+    v134,
+    "v134-index",
+    "v134-init",
+    v135,
+    "v135-index",
+    "v135-init",
+    v160,
+    "v160-index",
+    "v160-init",
+    v298,
+    "v298-index",
+    "v298-init",
+    v299,
+    "v299-index",
+    "v299-init",
+    vodHlsFallback
+) duration=1112
+[2026-12-14 10:42:27] chat luong mac dinh: Tự động -> q=0 auto=YES
+[2026-12-14 10:42:27] build q=0 1-DUONG HLS itag=298 client=VISIONOS
+[2026-12-14 10:42:27] build q=0 HLS remux itag=298 audio=a140 c=VISIONOS (thu duong TS truoc)
+[2026-12-14 10:42:27] hls open OK session=5 video segs=207 audio segs=112 duration=1112.0s vTimescale=15360 aTimescale=44100
+[2026-12-14 10:42:27] HLS open OK q=0 playlist=http://127.0.0.1:18090/5/p.m3u8
+[2026-12-14 10:42:27] SABR: stream client VISIONOS — 1 duong HLS range thang, khong gan SABR ANDROID
+[2026-12-14 10:42:27] crumb: handover xong — HLS session 5 q=0 at 0.0s
+[2026-12-14 10:42:27] playback FAILED/STALL 1-DUONG q=0 itag=298 client=VISIONOS err=NSURLErrorDomain/-1004 Could not connect to the server. retry=0/3 tai 0.0s
+[2026-12-14 10:42:27] 1-DUONG retry 1/3 cung q=0 tai 0.0s — khong ha nac, khong doi duong
+[2026-12-14 10:42:27] build q=0 1-DUONG HLS itag=298 client=VISIONOS
+[2026-12-14 10:42:27] build q=0 HLS remux itag=298 audio=a140 c=VISIONOS (thu duong TS truoc)
+[2026-12-14 10:42:27] hls open OK session=6 video segs=207 audio segs=112 duration=1112.0s vTimescale=15360 aTimescale=44100
+[2026-12-14 10:42:27] HLS open OK q=0 playlist=http://127.0.0.1:18090/6/p.m3u8
+[2026-12-14 10:42:27] SABR: stream client VISIONOS — 1 duong HLS range thang, khong gan SABR ANDROID
+[2026-12-14 10:42:27] crumb: handover xong — HLS session 6 q=0 at 0.0s
+[2026-12-14 10:42:27] hls seek note session 6 target 0.0s seg 0 gen 1 — warm dich+dich+1
+[2026-12-14 10:42:27] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 0.0s)
+[2026-12-14 10:42:27] seek grace: tiep tuc dich 0.0s sau rebuild/fallback (q=0 hls=YES retry=0)
+[2026-12-14 10:42:28] playback FAILED/STALL 1-DUONG q=0 itag=298 client=VISIONOS err=NSURLErrorDomain/-1004 Could not connect to the server. retry=1/3 tai 0.0s
+[2026-12-14 10:42:28] 1-DUONG retry 2/3 cung q=0 tai 0.0s — khong ha nac, khong doi duong
+[2026-12-14 10:42:28] build q=0 1-DUONG HLS itag=298 client=VISIONOS
+[2026-12-14 10:42:28] build q=0 HLS remux itag=298 audio=a140 c=VISIONOS (thu duong TS truoc)
+[2026-12-14 10:42:30] hls open OK session=7 video segs=207 audio segs=112 duration=1112.0s vTimescale=15360 aTimescale=44100
+[2026-12-14 10:42:30] HLS open OK q=0 playlist=http://127.0.0.1:18090/7/p.m3u8
+[2026-12-14 10:42:30] SABR: stream client VISIONOS — 1 duong HLS range thang, khong gan SABR ANDROID
+[2026-12-14 10:42:30] crumb: handover xong — HLS session 7 q=0 at 0.0s
+[2026-12-14 10:42:30] hls seek note session 7 target 0.0s seg 0 gen 1 — warm dich+dich+1
+[2026-12-14 10:42:30] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 0.0s)
+[2026-12-14 10:42:30] seek grace: tiep tuc dich 0.0s sau rebuild/fallback (q=0 hls=YES retry=0)
+[2026-12-14 10:42:30] playback FAILED/STALL 1-DUONG q=0 itag=298 client=VISIONOS err=NSURLErrorDomain/-1004 Could not connect to the server. retry=2/3 tai 0.0s
+[2026-12-14 10:42:30] 1-DUONG retry 3/3 cung q=0 tai 0.0s — khong ha nac, khong doi duong
+[2026-12-14 10:42:30] build q=0 1-DUONG HLS itag=298 client=VISIONOS
+[2026-12-14 10:42:30] build q=0 HLS remux itag=298 audio=a140 c=VISIONOS (thu duong TS truoc)
+[2026-12-14 10:42:32] hls open OK session=8 video segs=207 audio segs=112 duration=1112.0s vTimescale=15360 aTimescale=44100
+[2026-12-14 10:42:32] HLS open OK q=0 playlist=http://127.0.0.1:18090/8/p.m3u8
+[2026-12-14 10:42:32] SABR: stream client VISIONOS — 1 duong HLS range thang, khong gan SABR ANDROID
+[2026-12-14 10:42:32] crumb: handover xong — HLS session 8 q=0 at 0.0s
+[2026-12-14 10:42:32] hls seek note session 8 target 0.0s seg 0 gen 1 — warm dich+dich+1
+[2026-12-14 10:42:32] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 0.0s)
+[2026-12-14 10:42:32] seek grace: tiep tuc dich 0.0s sau rebuild/fallback (q=0 hls=YES retry=0)
+[2026-12-14 10:42:32] playback FAILED/STALL 1-DUONG q=0 itag=298 client=VISIONOS err=NSURLErrorDomain/-1004 Could not connect to the server. retry=3/3 tai 0.0s
+[2026-12-14 10:42:32] 1-DUONG het 3 retry q=0 itag=298 — bao loi + Thu lai, khong cascade
+[2026-12-14 10:42:38] back: thu nho mini player — Gửi Quốc Cho Quế Ghép Đẻ Và Chuẩn Bị Ra Sông Ở Tra Câu Đêm / HIỆP CUỘI TV
+[2026-12-14 10:42:38] mini player: hien the mini — Gửi Quốc Cho Quế Ghép Đẻ Và Chuẩn Bị Ra Sông Ở Tra Câu Đêm / HIỆP CUỘI TV
