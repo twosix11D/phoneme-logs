@@ -499,3 +499,837 @@
 [2026-12-14 01:09:13] VOIP-SOCKET prune: 0 socket chet (adopted=1)
 [2026-12-14 01:09:13] AUDIO-BG: khong bat (congTac=BAT, dangGoi=khong, dangPhat=co)
 [2026-12-14 01:09:13] App xuong nen — gui log
+[2026-12-14 01:09:15] LP: poll #9 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-14 01:09:16] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPad4-2/Z***9106.txt","sha":"14328e92bf02121e6fc0a8b76fff883251fb55a1"}
+[2026-12-14 01:09:30] LP: poll #10 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-14 01:09:33] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-14 01:09:33] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-14 01:09:42] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 248.7s)
+[2026-12-14 01:09:42] WS: mat ket noi sau khi noi (doc SSL loi sau khi noi) — xoay sang URL tiep theo, giu cuoc goi
+[2026-12-14 01:09:42] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:42] WS: mat ket noi — dang noi lai shard khac, giu cuoc goi (polling tam chay)
+[2026-12-14 01:09:42] VOIP-SOCKET drop fd=13 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:42] WS: doc SSL loi sau khi noi — het luot 1, sang luot 2
+[2026-12-14 01:09:42] WS: thu URL 1/7 (vong 1/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws12-msg.chat.zalo.me:443 (path /?t=***2209&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:42] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-14 01:09:42] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.3s)
+[2026-12-14 01:09:42] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:42] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:42] WS: gui handshake: GET /?t=***2209&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:42] POLL: dang tra ve keys=lastActionId,clearUnreadsReact,more,clearUnreads,pageMsgs,groupMsgs,lastActionIdOther,msgs
+[2026-12-14 01:09:42] POLL: poll thay 1 tin (gop co loc trung theo cliMsgId/msgId)
+[2026-12-14 01:09:42] VOIP-SOCKET DATA fd=12 (appState=nen)
+[2026-12-14 01:09:42] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-14 01:09:42] WS: listener da mo
+[2026-12-14 01:09:42] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-14 01:09:42] WS: da ket noi, key=co, khoa AUTHEN=[error_message,data,key,error_code,encrypt], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-14 01:09:42] WS: AUTHEN da giai ma, encrypt=2, khoa=[error_code,error_message,data], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-14 01:09:42] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-14 01:09:42] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-14 01:09:42] WS: AUTHEN data trong: lop=dict, khoa=[qCmds,ctrl_qCmds,bk_cmds]
+[2026-12-14 01:09:42] WS: AUTHEN data khoa=[error_code,error_message,data]
+[2026-12-14 01:09:42] WS: ping moi 15000 ms
+[2026-12-14 01:09:42] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-14 01:09:42] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-14 01:09:42] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-14 01:09:42] WS: recv v=1 cmd=610 subCmd=1
+[2026-12-14 01:09:42] WS: cmd 610 subCmd 1 keys=error_message,data,error_code,encrypt dataKeys=lastActionId,reacts,more,clearUnreads,queueStatus,reactGroups,controls
+[2026-12-14 01:09:42] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-14 01:09:42] WS: pull offline cmd 603 subCmd 1 tra ve 0 control (cursor=(khong co), more=0)
+[2026-12-14 01:09:42] WS: recv v=1 cmd=611 subCmd=1
+[2026-12-14 01:09:42] WS: cmd 611 subCmd 1 keys=error_message,data,error_code,encrypt dataKeys=lastActionId,reacts,more,clearUnreads,queueStatus,reactGroups,controls
+[2026-12-14 01:09:45] WS: recv v=1 cmd=3000 subCmd=0
+[2026-12-14 01:09:45] WS: phien web khac da mo (cmd 3000) — listener bi da ra
+[2026-12-14 01:09:45] WS: CANH BAO — phien web khac (Zalo Web/PC) dang mo, listener bi da
+[2026-12-14 01:09:50] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 8.1s)
+[2026-12-14 01:09:50] WS: mat ket noi sau khi noi (doc SSL loi sau khi noi) — xoay sang URL tiep theo, giu cuoc goi
+[2026-12-14 01:09:50] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:50] WS: mat ket noi — dang noi lai shard khac, giu cuoc goi (polling tam chay)
+[2026-12-14 01:09:50] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-14 01:09:50] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:50] WS: doc SSL loi sau khi noi — sang URL 2/7 (luot 2)
+[2026-12-14 01:09:50] WS: thu URL 2/7 (vong 1/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws4-msg.chat.zalo.me:443 (path /?t=***0311&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:50] POLL: get-last-msgs LOI (1): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:09:50] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.2s)
+[2026-12-14 01:09:50] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:50] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:50] WS: gui handshake: GET /?t=***0311&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:50] VOIP-SOCKET DATA fd=12 (appState=nen)
+[2026-12-14 01:09:50] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.3s)
+[2026-12-14 01:09:50] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:50] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:50] WS: doc SSL loi truoc handshake — sang URL 3/7 (luot 2)
+[2026-12-14 01:09:50] WS: thu URL 3/7 (vong 1/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws2-msg.chat.zalo.me:443 (path /?t=***0580&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:50] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.2s)
+[2026-12-14 01:09:50] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:50] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:50] WS: gui handshake: GET /?t=***0580&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:50] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:50] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:50] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:50] WS: doc SSL loi truoc handshake — sang URL 4/7 (luot 2)
+[2026-12-14 01:09:50] WS: thu URL 4/7 (vong 1/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws5-msg.chat.zalo.me:443 (path /?t=***0836&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:51] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.2s)
+[2026-12-14 01:09:51] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:51] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:51] WS: gui handshake: GET /?t=***0836&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:51] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:51] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:51] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:51] WS: doc SSL loi truoc handshake — sang URL 5/7 (luot 2)
+[2026-12-14 01:09:51] WS: thu URL 5/7 (vong 1/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws8-msg.chat.zalo.me:443 (path /?t=***1098&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:51] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:09:51] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:51] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:51] WS: gui handshake: GET /?t=***1098&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:51] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:51] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:51] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:51] WS: doc SSL loi truoc handshake — sang URL 6/7 (luot 2)
+[2026-12-14 01:09:51] WS: thu URL 6/7 (vong 1/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws1-msg.chat.zalo.me:443 (path /?t=***1299&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:51] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.2s)
+[2026-12-14 01:09:51] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:51] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:51] WS: gui handshake: GET /?t=***1299&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:51] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:51] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:51] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:51] WS: doc SSL loi truoc handshake — sang URL 7/7 (luot 2)
+[2026-12-14 01:09:51] WS: thu URL 7/7 (vong 1/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***1556&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:51] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.2s)
+[2026-12-14 01:09:51] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:51] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:51] WS: gui handshake: GET /?t=***1556&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:51] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:51] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:51] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:51] WS: doc SSL loi truoc handshake — het vong 1/3, cho 2s roi thu lai vong 2/3 (bo header toi gian)
+[2026-12-14 01:09:53] WS: thu URL 1/7 (vong 2/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws12-msg.chat.zalo.me:443 (path /?t=***3823&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:53] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:09:53] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:53] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:53] WS: gui handshake: GET /?t=***3823&zpw_ver=695&zpw_type=30 (bo header toi gian, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:54] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:54] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:54] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:54] WS: doc SSL loi truoc handshake — sang URL 2/7
+[2026-12-14 01:09:54] WS: thu URL 2/7 (vong 2/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws4-msg.chat.zalo.me:443 (path /?t=***4053&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:54] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:09:54] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:54] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:54] WS: gui handshake: GET /?t=***4053&zpw_ver=695&zpw_type=30 (bo header toi gian, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:54] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:54] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:54] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:54] WS: doc SSL loi truoc handshake — sang URL 3/7
+[2026-12-14 01:09:54] WS: thu URL 3/7 (vong 2/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws2-msg.chat.zalo.me:443 (path /?t=***4252&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:54] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:09:54] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:54] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:54] WS: gui handshake: GET /?t=***4252&zpw_ver=695&zpw_type=30 (bo header toi gian, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:54] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:54] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:54] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:54] WS: doc SSL loi truoc handshake — sang URL 4/7
+[2026-12-14 01:09:54] WS: thu URL 4/7 (vong 2/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws5-msg.chat.zalo.me:443 (path /?t=***4454&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:54] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:09:54] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:54] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:54] WS: gui handshake: GET /?t=***4454&zpw_ver=695&zpw_type=30 (bo header toi gian, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:54] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:54] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:54] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:54] WS: doc SSL loi truoc handshake — sang URL 5/7
+[2026-12-14 01:09:54] WS: thu URL 5/7 (vong 2/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws8-msg.chat.zalo.me:443 (path /?t=***4643&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:54] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:09:54] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:54] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:54] WS: gui handshake: GET /?t=***4643&zpw_ver=695&zpw_type=30 (bo header toi gian, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:54] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:54] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:54] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:54] WS: doc SSL loi truoc handshake — sang URL 6/7
+[2026-12-14 01:09:54] WS: thu URL 6/7 (vong 2/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws1-msg.chat.zalo.me:443 (path /?t=***4851&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:54] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:09:54] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:54] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:55] WS: gui handshake: GET /?t=***4851&zpw_ver=695&zpw_type=30 (bo header toi gian, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:55] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:55] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:55] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:55] WS: doc SSL loi truoc handshake — sang URL 7/7
+[2026-12-14 01:09:55] WS: thu URL 7/7 (vong 2/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***5068&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:55] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:09:55] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:55] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:55] WS: gui handshake: GET /?t=***5068&zpw_ver=695&zpw_type=30 (bo header toi gian, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:55] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:55] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:55] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:55] WS: doc SSL loi truoc handshake — het luot 1, sang luot 2
+[2026-12-14 01:09:55] WS: thu URL 1/7 (vong 2/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws12-msg.chat.zalo.me:443 (path /?t=***5268&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:55] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.2s)
+[2026-12-14 01:09:55] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:55] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:55] WS: gui handshake: GET /?t=***5268&zpw_ver=695&zpw_type=30 (bo header toi gian, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:55] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:55] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:55] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:55] WS: doc SSL loi truoc handshake — sang URL 2/7 (luot 2)
+[2026-12-14 01:09:55] WS: thu URL 2/7 (vong 2/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws4-msg.chat.zalo.me:443 (path /?t=***5519&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:55] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:09:55] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:55] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:55] WS: gui handshake: GET /?t=***5519&zpw_ver=695&zpw_type=30 (bo header toi gian, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:55] VOIP-SOCKET DATA fd=12 (appState=nen)
+[2026-12-14 01:09:55] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:55] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:55] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:55] WS: doc SSL loi truoc handshake — sang URL 3/7 (luot 2)
+[2026-12-14 01:09:55] WS: thu URL 3/7 (vong 2/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws2-msg.chat.zalo.me:443 (path /?t=***5730&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:55] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:09:55] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:55] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:55] WS: gui handshake: GET /?t=***5730&zpw_ver=695&zpw_type=30 (bo header toi gian, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:55] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:55] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:55] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:55] WS: doc SSL loi truoc handshake — sang URL 4/7 (luot 2)
+[2026-12-14 01:09:55] WS: thu URL 4/7 (vong 2/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws5-msg.chat.zalo.me:443 (path /?t=***5929&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:56] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:09:56] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:56] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:56] WS: gui handshake: GET /?t=***5929&zpw_ver=695&zpw_type=30 (bo header toi gian, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:56] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:56] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:56] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:56] WS: doc SSL loi truoc handshake — sang URL 5/7 (luot 2)
+[2026-12-14 01:09:56] WS: thu URL 5/7 (vong 2/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws8-msg.chat.zalo.me:443 (path /?t=***6130&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:56] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:09:56] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:56] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:56] WS: gui handshake: GET /?t=***6130&zpw_ver=695&zpw_type=30 (bo header toi gian, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:56] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:56] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:56] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:56] WS: doc SSL loi truoc handshake — sang URL 6/7 (luot 2)
+[2026-12-14 01:09:56] WS: thu URL 6/7 (vong 2/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws1-msg.chat.zalo.me:443 (path /?t=***6317&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:56] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:09:56] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:56] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:56] WS: gui handshake: GET /?t=***6317&zpw_ver=695&zpw_type=30 (bo header toi gian, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:56] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:56] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:56] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:56] WS: doc SSL loi truoc handshake — sang URL 7/7 (luot 2)
+[2026-12-14 01:09:56] WS: thu URL 7/7 (vong 2/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***6520&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:09:56] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:09:56] WS: socket VoIP da gan co (fd=12)
+[2026-12-14 01:09:56] VOIP-SOCKET adopt fd=12 (stream giu mo, adopted=1)
+[2026-12-14 01:09:56] WS: gui handshake: GET /?t=***6520&zpw_ver=695&zpw_type=30 (bo header toi gian, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:09:56] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:09:56] LP: giu vong lp_control chay qua xoay WS (dang poll #11) — chi dung khi stop/logout
+[2026-12-14 01:09:56] VOIP-SOCKET drop fd=12 (rc=0, adopted con lai=0)
+[2026-12-14 01:09:56] WS: doc SSL loi truoc handshake — het vong 2/3, cho 4s roi thu lai vong 3/3 (bo header ctdozlite)
+[2026-12-14 01:09:57] LP: poll #11 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-14 01:09:57] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:10:00] POLL: get-last-msgs LOI (2): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:10:00] WS: thu URL 1/7 (vong 3/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws12-msg.chat.zalo.me:443 (path /?t=***0734&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:10:00] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:10:00] WS: socket VoIP da gan co (fd=11)
+[2026-12-14 01:10:00] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-14 01:10:00] WS: gui handshake: GET /?t=***0734&zpw_ver=695&zpw_type=30 (bo header ctdozlite, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:10:00] VOIP-SOCKET DATA fd=11 (appState=nen)
+[2026-12-14 01:10:00] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:10:00] LP: giu vong lp_control chay qua xoay WS (dang poll #12) — chi dung khi stop/logout
+[2026-12-14 01:10:00] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-14 01:10:00] WS: doc SSL loi truoc handshake — sang URL 2/7
+[2026-12-14 01:10:00] WS: thu URL 2/7 (vong 3/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws4-msg.chat.zalo.me:443 (path /?t=***0951&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:10:01] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:10:01] WS: socket VoIP da gan co (fd=11)
+[2026-12-14 01:10:01] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-14 01:10:01] WS: gui handshake: GET /?t=***0951&zpw_ver=695&zpw_type=30 (bo header ctdozlite, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:10:01] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:10:01] LP: giu vong lp_control chay qua xoay WS (dang poll #12) — chi dung khi stop/logout
+[2026-12-14 01:10:01] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-14 01:10:01] WS: doc SSL loi truoc handshake — sang URL 3/7
+[2026-12-14 01:10:01] WS: thu URL 3/7 (vong 3/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws2-msg.chat.zalo.me:443 (path /?t=***1167&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:10:01] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:10:01] WS: socket VoIP da gan co (fd=11)
+[2026-12-14 01:10:01] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-14 01:10:01] WS: gui handshake: GET /?t=***1167&zpw_ver=695&zpw_type=30 (bo header ctdozlite, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:10:01] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:10:01] LP: giu vong lp_control chay qua xoay WS (dang poll #12) — chi dung khi stop/logout
+[2026-12-14 01:10:01] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-14 01:10:01] WS: doc SSL loi truoc handshake — sang URL 4/7
+[2026-12-14 01:10:01] WS: thu URL 4/7 (vong 3/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws5-msg.chat.zalo.me:443 (path /?t=***1371&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:10:01] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:10:01] WS: socket VoIP da gan co (fd=11)
+[2026-12-14 01:10:01] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-14 01:10:01] WS: gui handshake: GET /?t=***1371&zpw_ver=695&zpw_type=30 (bo header ctdozlite, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:10:01] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:10:01] LP: giu vong lp_control chay qua xoay WS (dang poll #12) — chi dung khi stop/logout
+[2026-12-14 01:10:01] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-14 01:10:01] WS: doc SSL loi truoc handshake — sang URL 5/7
+[2026-12-14 01:10:01] WS: thu URL 5/7 (vong 3/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws8-msg.chat.zalo.me:443 (path /?t=***1571&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:10:01] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:10:01] WS: socket VoIP da gan co (fd=11)
+[2026-12-14 01:10:01] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-14 01:10:01] WS: gui handshake: GET /?t=***1571&zpw_ver=695&zpw_type=30 (bo header ctdozlite, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:10:01] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:10:01] LP: giu vong lp_control chay qua xoay WS (dang poll #12) — chi dung khi stop/logout
+[2026-12-14 01:10:01] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-14 01:10:01] WS: doc SSL loi truoc handshake — sang URL 6/7
+[2026-12-14 01:10:01] WS: thu URL 6/7 (vong 3/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws1-msg.chat.zalo.me:443 (path /?t=***1796&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:10:01] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:10:01] WS: socket VoIP da gan co (fd=11)
+[2026-12-14 01:10:01] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-14 01:10:01] WS: gui handshake: GET /?t=***1796&zpw_ver=695&zpw_type=30 (bo header ctdozlite, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:10:01] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:10:01] LP: giu vong lp_control chay qua xoay WS (dang poll #12) — chi dung khi stop/logout
+[2026-12-14 01:10:01] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-14 01:10:01] WS: doc SSL loi truoc handshake — sang URL 7/7
+[2026-12-14 01:10:01] WS: thu URL 7/7 (vong 3/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***1985&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:10:02] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:10:02] WS: socket VoIP da gan co (fd=11)
+[2026-12-14 01:10:02] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-14 01:10:02] WS: gui handshake: GET /?t=***1985&zpw_ver=695&zpw_type=30 (bo header ctdozlite, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:10:02] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:10:02] LP: giu vong lp_control chay qua xoay WS (dang poll #12) — chi dung khi stop/logout
+[2026-12-14 01:10:02] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-14 01:10:02] WS: doc SSL loi truoc handshake — het luot 1, sang luot 2
+[2026-12-14 01:10:02] WS: thu URL 1/7 (vong 3/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws12-msg.chat.zalo.me:443 (path /?t=***2176&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:10:02] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:10:02] WS: socket VoIP da gan co (fd=11)
+[2026-12-14 01:10:02] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-14 01:10:02] WS: gui handshake: GET /?t=***2176&zpw_ver=695&zpw_type=30 (bo header ctdozlite, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:10:02] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:10:02] LP: giu vong lp_control chay qua xoay WS (dang poll #12) — chi dung khi stop/logout
+[2026-12-14 01:10:02] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-14 01:10:02] WS: doc SSL loi truoc handshake — sang URL 2/7 (luot 2)
+[2026-12-14 01:10:02] WS: thu URL 2/7 (vong 3/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws4-msg.chat.zalo.me:443 (path /?t=***2385&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:10:02] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:10:02] WS: socket VoIP da gan co (fd=11)
+[2026-12-14 01:10:02] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-14 01:10:02] WS: gui handshake: GET /?t=***2385&zpw_ver=695&zpw_type=30 (bo header ctdozlite, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:10:02] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:10:02] LP: giu vong lp_control chay qua xoay WS (dang poll #12) — chi dung khi stop/logout
+[2026-12-14 01:10:02] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-14 01:10:02] WS: doc SSL loi truoc handshake — sang URL 3/7 (luot 2)
+[2026-12-14 01:10:02] WS: thu URL 3/7 (vong 3/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws2-msg.chat.zalo.me:443 (path /?t=***2586&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:10:02] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:10:02] WS: socket VoIP da gan co (fd=11)
+[2026-12-14 01:10:02] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-14 01:10:02] WS: gui handshake: GET /?t=***2586&zpw_ver=695&zpw_type=30 (bo header ctdozlite, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:10:02] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:10:02] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:10:02] LP: giu vong lp_control chay qua xoay WS (dang poll #13) — chi dung khi stop/logout
+[2026-12-14 01:10:02] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-14 01:10:02] WS: doc SSL loi truoc handshake — sang URL 4/7 (luot 2)
+[2026-12-14 01:10:02] WS: thu URL 4/7 (vong 3/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws5-msg.chat.zalo.me:443 (path /?t=***2785&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:10:02] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:10:02] WS: socket VoIP da gan co (fd=11)
+[2026-12-14 01:10:02] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-14 01:10:02] WS: gui handshake: GET /?t=***2785&zpw_ver=695&zpw_type=30 (bo header ctdozlite, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:10:02] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:10:02] LP: giu vong lp_control chay qua xoay WS (dang poll #13) — chi dung khi stop/logout
+[2026-12-14 01:10:02] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-14 01:10:02] WS: doc SSL loi truoc handshake — sang URL 5/7 (luot 2)
+[2026-12-14 01:10:02] WS: thu URL 5/7 (vong 3/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws8-msg.chat.zalo.me:443 (path /?t=***2974&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:10:03] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:10:03] WS: socket VoIP da gan co (fd=11)
+[2026-12-14 01:10:03] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-14 01:10:03] WS: gui handshake: GET /?t=***2974&zpw_ver=695&zpw_type=30 (bo header ctdozlite, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:10:03] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:10:03] LP: giu vong lp_control chay qua xoay WS (dang poll #13) — chi dung khi stop/logout
+[2026-12-14 01:10:03] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-14 01:10:03] WS: doc SSL loi truoc handshake — sang URL 6/7 (luot 2)
+[2026-12-14 01:10:03] WS: thu URL 6/7 (vong 3/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws1-msg.chat.zalo.me:443 (path /?t=***3169&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:10:03] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:10:03] WS: socket VoIP da gan co (fd=11)
+[2026-12-14 01:10:03] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-14 01:10:03] WS: gui handshake: GET /?t=***3169&zpw_ver=695&zpw_type=30 (bo header ctdozlite, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:10:03] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:10:03] LP: giu vong lp_control chay qua xoay WS (dang poll #13) — chi dung khi stop/logout
+[2026-12-14 01:10:03] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-14 01:10:03] WS: doc SSL loi truoc handshake — sang URL 7/7 (luot 2)
+[2026-12-14 01:10:03] WS: thu URL 7/7 (vong 3/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***3362&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:10:03] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-14 01:10:03] WS: socket VoIP da gan co (fd=11)
+[2026-12-14 01:10:03] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-14 01:10:03] WS: gui handshake: GET /?t=***3362&zpw_ver=695&zpw_type=30 (bo header ctdozlite, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:10:03] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.2s)
+[2026-12-14 01:10:03] LP: giu vong lp_control chay qua xoay WS (dang poll #13) — chi dung khi stop/logout
+[2026-12-14 01:10:03] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-14 01:10:03] WS: doc SSL loi truoc handshake — het 3 vong (7 URL x 2 luot), dung
+[2026-12-14 01:10:03] WS: loi: Không kết nối được WebSocket sau khi thử hết các địa chỉ.
+[2026-12-14 01:10:08] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:10:10] POLL: get-last-msgs LOI (3): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:10:13] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:10:18] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:10:20] POLL: get-last-msgs LOI (4): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:10:24] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:10:29] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:10:30] POLL: get-last-msgs LOI (5): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:10:35] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:10:40] POLL: get-last-msgs LOI (6): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:10:40] POLL: dung polling sau 6 loi lien tiep
+[2026-12-14 01:10:40] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:10:45] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:10:51] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:10:56] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:11:01] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:11:07] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:11:12] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:11:17] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:11:23] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:11:28] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:11:34] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:11:39] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:11:44] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:11:49] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:11:55] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:12:00] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:12:05] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:12:11] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:12:16] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:12:21] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:12:27] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:12:32] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:12:37] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:12:43] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:12:48] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:12:53] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:12:59] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:13:04] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:13:09] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:13:14] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:13:22] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:13:27] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:13:33] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:13:38] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:13:43] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:13:49] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:13:54] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:13:59] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:14:04] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:14:10] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:14:15] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:14:20] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:14:26] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:14:31] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:14:36] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:14:41] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:14:47] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:14:52] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:14:57] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:15:03] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:15:08] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:15:13] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:15:19] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:15:24] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:15:29] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:15:35] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:15:40] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:15:45] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:15:50] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:15:56] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:16:01] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:16:07] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:16:12] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:16:17] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:16:23] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:16:28] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:16:33] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:16:38] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:16:44] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:16:49] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:16:54] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:17:00] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:17:05] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:17:10] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:17:16] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:17:21] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:17:26] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:17:31] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:17:37] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:17:42] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:17:47] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:17:53] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:17:58] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:18:03] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:18:09] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:18:14] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:18:19] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:18:24] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:18:30] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:18:35] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:18:40] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:18:46] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:18:51] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:18:56] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:19:02] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:19:07] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:19:12] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:19:17] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:19:23] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:19:28] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:19:33] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:19:39] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:19:42] VOIP: keep-alive fired (appState=2, wsConnected=KHONG, voipMarked=KHONG)
+[2026-12-14 01:19:42] VOIP-SOCKET prune: 0 socket chet (adopted=0)
+[2026-12-14 01:19:42] WS: thu URL 7/7 (vong 3/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***2638&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:19:42] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.2s)
+[2026-12-14 01:19:42] WS: socket VoIP da gan co (fd=11)
+[2026-12-14 01:19:42] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-14 01:19:42] WS: gui handshake: GET /?t=***2638&zpw_ver=695&zpw_type=30 (bo header ctdozlite, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:19:42] VOIP-SOCKET DATA fd=11 (appState=nen)
+[2026-12-14 01:19:42] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.3s)
+[2026-12-14 01:19:42] LP: giu vong lp_control chay qua xoay WS (dang poll #121) — chi dung khi stop/logout
+[2026-12-14 01:19:42] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-14 01:19:42] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-14 01:19:42] WS: doc SSL loi truoc handshake — het 3 vong (7 URL x 2 luot), dung
+[2026-12-14 01:19:42] WS: loi: Không kết nối được WebSocket sau khi thử hết các địa chỉ.
+[2026-12-14 01:19:43] POLL: get-last-msgs LOI (1): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:19:44] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:19:50] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:19:53] POLL: get-last-msgs LOI (2): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:19:55] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:20:00] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:20:03] POLL: get-last-msgs LOI (3): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:20:05] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:20:11] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:20:13] POLL: get-last-msgs LOI (4): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:20:16] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:20:21] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:20:23] POLL: get-last-msgs LOI (5): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:20:27] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:20:32] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:20:33] POLL: get-last-msgs LOI (6): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:20:33] POLL: dung polling sau 6 loi lien tiep
+[2026-12-14 01:20:37] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:20:43] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:20:48] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:20:53] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:20:59] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:21:04] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:21:09] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:21:14] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:21:20] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:21:25] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:21:30] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:21:36] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:21:41] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:21:46] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:21:51] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:21:57] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:22:02] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:22:07] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:22:13] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:22:18] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:22:23] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:22:29] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:22:34] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:22:39] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:22:44] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:22:50] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:22:55] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:23:00] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:23:06] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:23:11] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:23:16] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:23:22] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:23:27] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:23:32] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:23:37] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:23:43] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:23:48] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:23:53] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:23:59] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:24:04] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:24:09] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:24:15] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:24:20] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:24:25] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:24:30] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:24:36] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:24:41] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:24:46] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:24:52] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:24:57] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:25:02] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:25:07] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:25:13] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:25:18] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:25:23] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:25:29] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:25:34] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:25:39] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:25:45] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:25:50] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:25:55] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:26:00] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:26:06] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:26:11] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:26:16] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:26:22] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:26:27] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:26:32] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:26:38] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:26:43] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:26:48] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:26:54] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:26:59] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:27:04] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:27:09] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:27:15] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:27:20] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:27:25] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:27:31] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:27:36] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:27:41] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:27:47] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:27:52] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:27:57] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:28:02] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:28:09] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:28:14] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:28:19] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:28:25] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:28:30] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:28:35] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:28:40] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:28:46] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:28:51] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:28:56] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:29:02] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:29:07] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:29:12] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:29:18] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:29:23] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:29:28] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:29:34] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:29:39] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:29:42] VOIP: keep-alive fired (appState=2, wsConnected=KHONG, voipMarked=KHONG)
+[2026-12-14 01:29:42] VOIP-SOCKET prune: 0 socket chet (adopted=0)
+[2026-12-14 01:29:42] WS: thu URL 7/7 (vong 3/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***2657&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:29:44] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 2.1s)
+[2026-12-14 01:29:44] WS: socket VoIP da gan co (fd=11)
+[2026-12-14 01:29:44] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-14 01:29:44] WS: gui handshake: GET /?t=***2657&zpw_ver=695&zpw_type=30 (bo header ctdozlite, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:29:44] VOIP-SOCKET DATA fd=11 (appState=nen)
+[2026-12-14 01:29:44] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:29:44] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 2.1s)
+[2026-12-14 01:29:44] LP: giu vong lp_control chay qua xoay WS (dang poll #235) — chi dung khi stop/logout
+[2026-12-14 01:29:44] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-14 01:29:44] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-14 01:29:44] WS: doc SSL loi truoc handshake — het 3 vong (7 URL x 2 luot), dung
+[2026-12-14 01:29:44] WS: loi: Không kết nối được WebSocket sau khi thử hết các địa chỉ.
+[2026-12-14 01:29:45] POLL: get-last-msgs LOI (1): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:29:50] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:29:54] POLL: get-last-msgs LOI (2): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:29:55] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:30:00] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:30:04] POLL: get-last-msgs LOI (3): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:30:05] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:30:11] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:30:14] POLL: get-last-msgs LOI (4): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:30:16] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:30:21] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:30:24] POLL: get-last-msgs LOI (5): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:30:27] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:30:32] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:30:34] POLL: get-last-msgs LOI (6): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:30:34] POLL: dung polling sau 6 loi lien tiep
+[2026-12-14 01:30:37] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:30:43] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:30:48] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:30:53] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:30:59] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:31:04] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:31:09] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:31:15] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:31:20] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:31:25] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:31:30] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:31:36] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:31:41] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:31:46] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:31:52] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:31:57] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:32:02] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:32:08] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:32:13] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:32:18] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:32:23] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:32:29] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:32:34] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:32:39] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:32:45] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:32:50] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:32:56] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:33:01] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:33:06] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:33:11] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:33:17] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:33:22] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:33:27] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:33:33] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:33:38] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:33:43] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:33:49] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:33:54] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:33:59] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:34:05] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:34:10] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:34:15] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:34:20] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:34:26] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:34:31] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:34:36] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:34:42] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:34:47] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:34:52] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:34:58] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:35:03] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:35:08] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:35:13] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:35:20] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:35:25] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:35:30] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:35:36] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:35:41] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:35:46] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:35:52] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:35:57] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:36:02] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:36:07] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:36:13] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:36:18] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:36:23] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:36:29] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:36:34] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:36:39] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:36:44] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:36:50] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:36:55] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:37:00] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:37:06] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:37:11] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:37:16] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:37:21] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:37:27] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:37:32] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:37:37] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:37:43] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:37:48] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:37:53] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:37:59] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:38:04] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:38:09] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:38:15] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:38:20] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:38:25] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:38:30] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:38:36] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:38:41] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:38:46] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:38:52] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:38:57] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:39:02] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:39:07] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:39:13] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:39:18] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:39:23] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:39:29] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:39:34] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:39:39] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:39:42] VOIP: keep-alive fired (appState=2, wsConnected=KHONG, voipMarked=KHONG)
+[2026-12-14 01:39:42] VOIP-SOCKET prune: 0 socket chet (adopted=0)
+[2026-12-14 01:39:42] WS: thu URL 7/7 (vong 3/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***2659&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-14 01:39:42] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.2s)
+[2026-12-14 01:39:42] WS: socket VoIP da gan co (fd=11)
+[2026-12-14 01:39:42] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-14 01:39:42] WS: gui handshake: GET /?t=***2659&zpw_ver=695&zpw_type=30 (bo header ctdozlite, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-14 01:39:42] VOIP-SOCKET DATA fd=11 (appState=nen)
+[2026-12-14 01:39:42] WS: doc SSL loi/dong: server dong ket noi (EOF) (sau 0.3s)
+[2026-12-14 01:39:42] LP: giu vong lp_control chay qua xoay WS (dang poll #347) — chi dung khi stop/logout
+[2026-12-14 01:39:42] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-14 01:39:42] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-14 01:39:42] WS: doc SSL loi truoc handshake — het 3 vong (7 URL x 2 luot), dung
+[2026-12-14 01:39:42] WS: loi: Không kết nối được WebSocket sau khi thử hết các địa chỉ.
+[2026-12-14 01:39:43] POLL: get-last-msgs LOI (1): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:39:44] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:39:50] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:39:52] POLL: get-last-msgs LOI (2): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:39:55] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:40:00] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:40:03] POLL: get-last-msgs LOI (3): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:40:06] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:40:11] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:40:13] POLL: get-last-msgs LOI (4): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:40:16] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:40:22] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:40:23] POLL: get-last-msgs LOI (5): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:40:27] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:40:32] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:40:32] POLL: get-last-msgs LOI (6): Zalo báo lỗi (mã 600)zpw_sek <cat> thiếu hoặc không đúng: zpw_sek <cat> thiếu hoặc không đúng
+[2026-12-14 01:40:33] POLL: dung polling sau 6 loi lien tiep
+[2026-12-14 01:40:37] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:40:43] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:40:48] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:40:53] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:40:59] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:41:04] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:41:09] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:41:15] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:41:20] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:41:25] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:41:31] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:41:36] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:41:41] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:41:46] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:41:52] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:41:57] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:42:02] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:42:08] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:42:13] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:42:18] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:42:24] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:42:29] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:42:34] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:42:40] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:42:45] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:42:51] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:42:56] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:43:01] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:43:07] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:43:12] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 01:43:17] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:43:23] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:43:28] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:43:33] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:43:39] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:43:44] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:43:50] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:43:55] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:44:00] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:44:06] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:44:11] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:44:16] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:44:22] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:44:27] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:44:33] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:44:39] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:44:47] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:44:52] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:44:58] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:45:03] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:45:08] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:45:14] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:45:19] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:45:24] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:45:30] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:45:35] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:45:40] LP: error_code=600 msg=zpw_sek <cat> thiếu hoặc không đúng — nghi 5s
+[2026-12-14 16:45:44] App thoat — gui log
