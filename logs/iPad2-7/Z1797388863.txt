@@ -6037,3 +6037,95 @@
 [2026-12-16 09:41:05] WS: thu URL 5/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***5856&zpw_ver=695&zpw_type=3...) kieu=30
 [2026-12-16 09:41:06] API: loi moi xong: den 0, da gui 1, goi y 0
 [2026-12-16 09:41:06] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 1.1s)
+[2026-12-16 09:41:06] WS: socket VoIP da gan co (fd=15)
+[2026-12-16 09:41:06] VOIP-SOCKET adopt fd=15 (stream giu mo, adopted=1)
+[2026-12-16 09:41:06] WS: gui handshake: GET /?t=***5856&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,zpsid,zpw_sek])
+[2026-12-16 09:41:07] VOIP-SOCKET DATA fd=15 (appState=mo)
+[2026-12-16 09:41:07] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-16 09:41:07] WS: listener da mo
+[2026-12-16 09:41:07] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-16 09:41:07] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-16 09:41:07] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-16 09:41:07] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-16 09:41:07] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-16 09:41:07] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-16 09:41:07] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-16 09:41:07] WS: ping moi 15000 ms
+[2026-12-16 09:41:07] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 09:41:07] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 09:41:07] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 09:41:07] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 5/7)
+[2026-12-16 09:41:07] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-16 09:41:07] VOIP-SOCKET drop fd=15 (rc=0, adopted con lai=0)
+[2026-12-16 09:41:07] WS: tim home shard VoIP (AUTHEN rong) — sang URL 6/7
+[2026-12-16 09:41:07] WS: thu URL 6/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws1-msg.chat.zalo.me:443 (path /?t=***7113&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-16 09:41:07] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-16 09:41:07] WS: socket VoIP da gan co (fd=15)
+[2026-12-16 09:41:07] VOIP-SOCKET adopt fd=15 (stream giu mo, adopted=1)
+[2026-12-16 09:41:07] WS: gui handshake: GET /?t=***7113&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,zpsid,zpw_sek])
+[2026-12-16 09:41:07] VOIP-SOCKET DATA fd=15 (appState=mo)
+[2026-12-16 09:41:07] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-16 09:41:07] WS: listener da mo
+[2026-12-16 09:41:07] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-16 09:41:07] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-16 09:41:07] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-16 09:41:07] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-16 09:41:07] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-16 09:41:07] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-16 09:41:07] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-16 09:41:07] WS: ping moi 15000 ms
+[2026-12-16 09:41:07] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 09:41:07] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 09:41:07] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 09:41:07] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 6/7)
+[2026-12-16 09:41:07] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-16 09:41:07] VOIP-SOCKET drop fd=15 (rc=0, adopted con lai=0)
+[2026-12-16 09:41:07] WS: tim home shard VoIP (AUTHEN rong) — sang URL 7/7
+[2026-12-16 09:41:07] WS: thu URL 7/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws4-msg.chat.zalo.me:443 (path /?t=***7338&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-16 09:41:07] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-16 09:41:07] WS: socket VoIP da gan co (fd=15)
+[2026-12-16 09:41:07] VOIP-SOCKET adopt fd=15 (stream giu mo, adopted=1)
+[2026-12-16 09:41:07] WS: gui handshake: GET /?t=***7338&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,zpsid,zpw_sek])
+[2026-12-16 09:41:07] VOIP-SOCKET DATA fd=15 (appState=mo)
+[2026-12-16 09:41:07] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-16 09:41:07] WS: listener da mo
+[2026-12-16 09:41:07] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-16 09:41:07] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-16 09:41:07] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-16 09:41:07] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-16 09:41:07] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-16 09:41:07] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-16 09:41:07] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-16 09:41:07] WS: ping moi 15000 ms
+[2026-12-16 09:41:07] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 09:41:07] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 09:41:07] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 09:41:07] WS: het 1 vong tim home shard (7 shard, khong shard nao liet ke 604) — o lai shard hien tai (hanh vi 2.1.7)
+[2026-12-16 09:41:07] WS: recv v=1 cmd=610 subCmd=1
+[2026-12-16 09:41:07] WS: cmd 610 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-16 09:41:07] WS: recv v=1 cmd=611 subCmd=1
+[2026-12-16 09:41:07] WS: cmd 611 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-16 09:41:07] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-16 09:41:07] WS: pull offline cmd 603 subCmd 1 tra ve 6 control (cursor=(khong co), more=0)
+[2026-12-16 09:41:07] WS: control act_type=profile act=update dang=rong keys=act,data,act_type
+[2026-12-16 09:41:07] WS: control act_type=profile act=update dang=rong keys=act_type,act
+[2026-12-16 09:41:07] WS: control act_type=profile act=update dang=rong keys=act_type,act
+[2026-12-16 09:41:07] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-16 09:41:07] WS: control act_type=fr act=req_v2 dang=rong keys=act_type,data,ts,act
+[2026-12-16 09:41:07] WS: control act_type=mute act=set dang=rong keys=data,act_type,act
+[2026-12-16 09:41:16] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPad2-7/Z***8863.txt","sha":"6e3b3f8cebe6650e4e3083bc187db47d04c3dd1e"}
+[2026-12-16 09:41:20] API: thu hoi loi moi data
+[2026-12-16 09:41:20] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-16 09:41:20] LP: poll #2 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-16 09:41:22] LIST: dong 0 ten='Sơn Lê' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 09:41:22] LIST: dong 1 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 09:41:30] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-16 09:41:30] AUDIO-BG: kich hoat audio session loi: The operation couldn’t be completed. (OSStatus error ***1140.) [OSStatus ***1140]
+[2026-12-16 09:41:30] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-16 09:41:30] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=9.9s
+[2026-12-16 09:41:30] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-16 09:41:30] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-16 09:41:30] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-16 09:41:30] AUDIO-BG: kich hoat audio session loi: The operation couldn’t be completed. (OSStatus error ***1140.) [OSStatus ***1140]
+[2026-12-16 09:41:30] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-16 09:41:30] App xuong nen — gui log
