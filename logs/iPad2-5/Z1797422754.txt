@@ -10,3 +10,1440 @@
 [2026-12-16 19:05:55] QR: buoc 1 xong, login version=***1423.
 [2026-12-16 19:05:55] QR: buoc 2 xong (logininfo HTTP 200)
 [2026-12-16 19:05:55] QR: da tao ma, het han sau 60s
+[2026-12-16 19:06:00] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPad2-5/Z***2754.txt","sha":"727a7cd611f428470d42e90f6534f5fc254d761a"}
+[2026-12-16 19:06:14] QR: buoc 4 raw: {"error_code":0,"error_message":"","data":{"avatar":"https://s120-ava-talk.zadn.vn/4/d/0/9/20/120/966da6cb5ee227319e57a3d13a7a27b8.jpg","display_name":"Nguyễn Minh  Cường","chatUid":"***2734...
+[2026-12-16 19:06:14] QR: da quet xong, ten=Nguyễn Minh  Cường
+[2026-12-16 19:06:22] QR: buoc 5 raw: {"error_code":0,"error_message":"","data":{"chatUid":"***3471"}}
+[2026-12-16 19:06:22] QR: buoc 5 khong co url (error_code=0) — dung checkSession mac dinh (nhu zca-js)
+[2026-12-16 19:06:22] QR: xac nhan xong (buoc 5/6)
+[2026-12-16 19:06:23] QR: buoc 6a xong (checkSession HTTP 200)
+[2026-12-16 19:06:23] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,_zlang,zpsid,zpw_sek)
+[2026-12-16 19:06:23] Dang nhap xong: ten=Nguyễn Minh  Cường avatar=co
+[2026-12-16 19:06:23] QR: imei <cat> da tao (uuid-md5)
+[2026-12-16 19:06:23] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,_zlang,zpsid,zpw_sek)
+[2026-12-16 19:06:23] CTX: goi getServerInfo host=https://wpa.chat.zalo.me (sp_mtn=-1 bkt=-1)
+[2026-12-16 19:06:23] CTX: getServerInfo HTTP 200, 63346 byte
+[2026-12-16 19:06:23] LP: host tu getServerInfo: ctrs_new=https://ws1-ctl.chat.zalo.me chts_new=https://lp9-msg.chat.zalo.me (dang dung lp_control=https://ws1-ctl.chat.zalo.me)
+[2026-12-16 19:06:23] CTX: getServerInfo truoc phien xong, dr_config sp_mtn=1 bkt=15
+[2026-12-16 19:06:23] CTX: goi getLoginInfo host=https://wpa.chat.zalo.me (zcid co, enk <cat>, cookie <cat> co, ten: zpw_sek(.chat.zalo.me), __zi(.zalo.me), _zlang(.zalo.me), zpsid(.zalo.me), zpw_sek(.zalo.me))
+[2026-12-16 19:06:23] CTX: getLoginInfo HTTP 200, 36816 byte
+[2026-12-16 19:06:23] LP: host tu getLoginInfo: ctrs_new=https://ws3-ctl.chat.zalo.me chts_new=https://lp3-msg.chat.zalo.me fallback_LP=https://hws.chat.zalo.me
+[2026-12-16 19:06:23] CTX: getLoginInfo xong: uid=***3471 secretKey=co serviceMap=co wsUrls=7
+[2026-12-16 19:06:23] CTX: goi getServerInfo host=https://wpa.chat.zalo.me (sp_mtn=1 bkt=15)
+[2026-12-16 19:06:23] CTX: getServerInfo HTTP 200, 63345 byte
+[2026-12-16 19:06:23] LP: host tu getServerInfo: ctrs_new=https://ws5-ctl.chat.zalo.me chts_new=https://lp4-msg.chat.zalo.me (dang dung lp_control=https://ws5-ctl.chat.zalo.me)
+[2026-12-16 19:06:23] CTX: getServerInfo xong, ping_interval=180000 ms
+[2026-12-16 19:06:23] QR: context xong (secretKey/serviceMap/wsUrls co du)
+[2026-12-16 19:06:23] Dang nhap xong: ten=Nguyễn Minh  Cường — vao man chinh ngay (WS mo sau)
+[2026-12-16 19:06:23] Khoi phuc: da luu phien sau QR (uid=***3471, context du)
+[2026-12-16 19:06:23] MAN CHINH: dang dong man dang nhap
+[2026-12-16 19:06:23] API: tai danh sach ban be + nhom
+[2026-12-16 19:06:23] LP: vong lp_control bat dau (host=https://ws5-ctl.chat.zalo.me, kieu=30, queue=4,5,14,17,18,19,20,603_1,603_0,604_0, timeout=15s, loi nghi 5s)
+[2026-12-16 19:06:23] WS: co 7 wsUrls: 1:ws5-msg.chat.zalo.me, 2:ws2-msg.chat.zalo.me, 3:ws12-msg.chat.zalo.me, 4:ws1-msg.chat.zalo.me, 5:ws4-msg.chat.zalo.me, 6:ws8-msg.chat.zalo.me, 7:ws3-msg.chat.zalo.me
+[2026-12-16 19:06:23] WS: thu URL 1/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws5-msg.chat.zalo.me:443 (path /?t=***3733&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-16 19:06:24] LP: giai ma response data = AES-zpw_enk <cat> dau — dinh dang that cua server)
+[2026-12-16 19:06:24] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.4s)
+[2026-12-16 19:06:24] API: getfriends xong: 215 ban
+[2026-12-16 19:06:24] API: getlg xong: 26 nhom, dang lay ten nhom
+[2026-12-16 19:06:24] WS: socket VoIP da gan co (fd=26)
+[2026-12-16 19:06:24] VOIP-SOCKET adopt fd=26 (stream giu mo, adopted=1)
+[2026-12-16 19:06:24] WS: gui handshake: GET /?t=***3733&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-16 19:06:24] MAN CHINH: da mo (dismiss xong)
+[2026-12-16 19:06:24] API: tai danh sach ban be + nhom
+[2026-12-16 19:06:24] VOIP-SOCKET DATA fd=26 (appState=mo)
+[2026-12-16 19:06:24] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-16 19:06:24] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-16 19:06:24] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-16 19:06:24] API: getmg-v2 xong (ten nhom)
+[2026-12-16 19:06:24] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-16 19:06:24] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-16 19:06:24] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-16 19:06:24] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-16 19:06:24] WS: ping moi 15000 ms
+[2026-12-16 19:06:24] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:24] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:24] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:24] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 1/7)
+[2026-12-16 19:06:24] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-16 19:06:24] VOIP-SOCKET drop fd=26 (rc=0, adopted con lai=0)
+[2026-12-16 19:06:24] WS: tim home shard VoIP (AUTHEN rong) — sang URL 2/7
+[2026-12-16 19:06:24] WS: thu URL 2/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws2-msg.chat.zalo.me:443 (path /?t=***4407&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-16 19:06:24] API: danh sach xong: 241 hoi thoai, 215 ban
+[2026-12-16 19:06:24] API: dong bo xong: 241 hoi thoai (215 co avatar, 0 co tin cuoi), 215 ban
+[2026-12-16 19:06:24] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-16 19:06:24] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-16 19:06:24] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-16 19:06:24] WS: socket VoIP da gan co (fd=26)
+[2026-12-16 19:06:24] VOIP-SOCKET adopt fd=26 (stream giu mo, adopted=1)
+[2026-12-16 19:06:24] WS: gui handshake: GET /?t=***4407&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-16 19:06:24] VOIP-SOCKET DATA fd=26 (appState=mo)
+[2026-12-16 19:06:24] WS: listener da mo
+[2026-12-16 19:06:24] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-16 19:06:24] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-16 19:06:24] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-16 19:06:24] API: getlg xong: 26 nhom, dang lay ten nhom
+[2026-12-16 19:06:24] LP: voip act=end_call ts=***1643 tuoi=1141s params=co uidN=co
+[2026-12-16 19:06:24] LP: voip cancel CU/stale-replay (tuoi=1141s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:24] LP: poll #2 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:24] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-16 19:06:24] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-16 19:06:24] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-16 19:06:24] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-16 19:06:24] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-16 19:06:24] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-16 19:06:24] WS: ping moi 15000 ms
+[2026-12-16 19:06:24] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:24] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:24] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:24] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 2/7)
+[2026-12-16 19:06:24] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-16 19:06:24] VOIP-SOCKET drop fd=26 (rc=0, adopted con lai=0)
+[2026-12-16 19:06:24] WS: tim home shard VoIP (AUTHEN rong) — sang URL 3/7
+[2026-12-16 19:06:24] WS: thu URL 3/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws12-msg.chat.zalo.me:443 (path /?t=***4886&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-16 19:06:24] API: getfriends xong: 215 ban
+[2026-12-16 19:06:24] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-16 19:06:24] WS: socket VoIP da gan co (fd=26)
+[2026-12-16 19:06:24] VOIP-SOCKET adopt fd=26 (stream giu mo, adopted=1)
+[2026-12-16 19:06:24] WS: gui handshake: GET /?t=***4886&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-16 19:06:25] API: danh sach xong: 241 hoi thoai, 215 ban
+[2026-12-16 19:06:25] API: dong bo xong: 241 hoi thoai (215 co avatar, 0 co tin cuoi), 215 ban
+[2026-12-16 19:06:25] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-16 19:06:25] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-16 19:06:25] VOIP-SOCKET DATA fd=26 (appState=mo)
+[2026-12-16 19:06:25] WS: listener da mo
+[2026-12-16 19:06:25] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-16 19:06:25] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-16 19:06:25] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-16 19:06:25] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-16 19:06:25] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-16 19:06:25] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-16 19:06:25] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-16 19:06:25] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-16 19:06:25] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-16 19:06:25] WS: ping moi 15000 ms
+[2026-12-16 19:06:25] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:25] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:25] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:25] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 3/7)
+[2026-12-16 19:06:25] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-16 19:06:25] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-16 19:06:25] API: getmg-v2 xong (ten nhom)
+[2026-12-16 19:06:25] VOIP-SOCKET drop fd=26 (rc=0, adopted con lai=0)
+[2026-12-16 19:06:25] WS: tim home shard VoIP (AUTHEN rong) — sang URL 4/7
+[2026-12-16 19:06:25] WS: thu URL 4/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws1-msg.chat.zalo.me:443 (path /?t=***5161&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-16 19:06:25] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-16 19:06:25] WS: socket VoIP da gan co (fd=26)
+[2026-12-16 19:06:25] VOIP-SOCKET adopt fd=26 (stream giu mo, adopted=1)
+[2026-12-16 19:06:25] API: danh sach xong: 241 hoi thoai, 215 ban
+[2026-12-16 19:06:25] API: dong bo xong: 241 hoi thoai (215 co avatar, 0 co tin cuoi), 215 ban
+[2026-12-16 19:06:25] WS: gui handshake: GET /?t=***5161&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-16 19:06:25] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-16 19:06:25] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-16 19:06:25] WS: listener da mo
+[2026-12-16 19:06:25] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-16 19:06:25] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-16 19:06:25] VOIP-SOCKET DATA fd=26 (appState=mo)
+[2026-12-16 19:06:25] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-16 19:06:25] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-16 19:06:25] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-16 19:06:25] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-16 19:06:25] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-16 19:06:25] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-16 19:06:25] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-16 19:06:25] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-16 19:06:25] WS: ping moi 15000 ms
+[2026-12-16 19:06:25] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:25] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:25] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:25] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 4/7)
+[2026-12-16 19:06:25] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-16 19:06:25] WS: listener da mo
+[2026-12-16 19:06:25] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-16 19:06:25] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-16 19:06:25] POLL: dang tra ve keys=groupMsgs,lastActionIdOther,msgs,pageMsgs,clearUnreads,lastActionId,more,clearUnreadsReact
+[2026-12-16 19:06:25] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-16 19:06:25] VOIP-SOCKET drop fd=26 (rc=0, adopted con lai=0)
+[2026-12-16 19:06:25] WS: tim home shard VoIP (AUTHEN rong) — sang URL 5/7
+[2026-12-16 19:06:25] WS: thu URL 5/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws4-msg.chat.zalo.me:443 (path /?t=***5417&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-16 19:06:25] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-16 19:06:25] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-16 19:06:25] LP: voip act=end_call ts=***1643 tuoi=1142s params=co uidN=co
+[2026-12-16 19:06:25] LP: voip cancel CU/stale-replay (tuoi=1142s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:25] LP: poll #3 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:25] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.5s)
+[2026-12-16 19:06:25] WS: socket VoIP da gan co (fd=26)
+[2026-12-16 19:06:25] VOIP-SOCKET adopt fd=26 (stream giu mo, adopted=1)
+[2026-12-16 19:06:25] WS: gui handshake: GET /?t=***5417&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-16 19:06:25] VOIP-SOCKET DATA fd=26 (appState=mo)
+[2026-12-16 19:06:25] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-16 19:06:25] WS: listener da mo
+[2026-12-16 19:06:25] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-16 19:06:25] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-16 19:06:25] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-16 19:06:25] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-16 19:06:25] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-16 19:06:25] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-16 19:06:25] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-16 19:06:25] WS: ping moi 15000 ms
+[2026-12-16 19:06:25] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:25] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:25] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:25] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 5/7)
+[2026-12-16 19:06:25] LP: giu vong lp_control chay qua xoay WS (dang poll #3) — chi dung khi stop/logout
+[2026-12-16 19:06:25] VOIP-SOCKET drop fd=26 (rc=0, adopted con lai=0)
+[2026-12-16 19:06:25] WS: tim home shard VoIP (AUTHEN rong) — sang URL 6/7
+[2026-12-16 19:06:25] WS: thu URL 6/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws8-msg.chat.zalo.me:443 (path /?t=***5998&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-16 19:06:26] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-16 19:06:26] WS: socket VoIP da gan co (fd=26)
+[2026-12-16 19:06:26] VOIP-SOCKET adopt fd=26 (stream giu mo, adopted=1)
+[2026-12-16 19:06:26] WS: gui handshake: GET /?t=***5998&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-16 19:06:26] VOIP-SOCKET DATA fd=26 (appState=mo)
+[2026-12-16 19:06:26] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-16 19:06:26] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-16 19:06:26] WS: listener da mo
+[2026-12-16 19:06:26] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-16 19:06:26] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-16 19:06:26] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-16 19:06:26] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-16 19:06:26] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-16 19:06:26] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-16 19:06:26] WS: ping moi 15000 ms
+[2026-12-16 19:06:26] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:26] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:26] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:26] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 6/7)
+[2026-12-16 19:06:26] LP: giu vong lp_control chay qua xoay WS (dang poll #3) — chi dung khi stop/logout
+[2026-12-16 19:06:26] VOIP-SOCKET drop fd=26 (rc=0, adopted con lai=0)
+[2026-12-16 19:06:26] WS: tim home shard VoIP (AUTHEN rong) — sang URL 7/7
+[2026-12-16 19:06:26] WS: thu URL 7/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***6195&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-16 19:06:26] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-16 19:06:26] WS: socket VoIP da gan co (fd=26)
+[2026-12-16 19:06:26] VOIP-SOCKET adopt fd=26 (stream giu mo, adopted=1)
+[2026-12-16 19:06:26] WS: gui handshake: GET /?t=***6195&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-16 19:06:26] VOIP-SOCKET DATA fd=26 (appState=mo)
+[2026-12-16 19:06:26] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-16 19:06:26] WS: listener da mo
+[2026-12-16 19:06:26] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-16 19:06:26] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-16 19:06:26] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-16 19:06:26] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-16 19:06:26] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-16 19:06:26] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-16 19:06:26] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-16 19:06:26] WS: ping moi 15000 ms
+[2026-12-16 19:06:26] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:26] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:26] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-16 19:06:26] WS: het 1 vong tim home shard (7 shard, khong shard nao liet ke 604) — o lai shard hien tai (hanh vi 2.1.7)
+[2026-12-16 19:06:26] WS: recv v=1 cmd=610 subCmd=1
+[2026-12-16 19:06:26] WS: cmd 610 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-16 19:06:26] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-16 19:06:26] WS: pull offline cmd 603 subCmd 1 tra ve 0 control (cursor=(khong co), more=0)
+[2026-12-16 19:06:26] WS: recv v=1 cmd=611 subCmd=1
+[2026-12-16 19:06:26] WS: cmd 611 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-16 19:06:26] LP: voip act=end_call ts=***1643 tuoi=1143s params=co uidN=co
+[2026-12-16 19:06:26] LP: voip cancel CU/stale-replay (tuoi=1143s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:26] LP: poll #4 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:27] LP: voip act=end_call ts=***1643 tuoi=1144s params=co uidN=co
+[2026-12-16 19:06:27] LP: voip cancel CU/stale-replay (tuoi=1144s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:27] LP: poll #5 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:28] LP: voip act=end_call ts=***1643 tuoi=1145s params=co uidN=co
+[2026-12-16 19:06:28] LP: voip cancel CU/stale-replay (tuoi=1145s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:28] LP: poll #6 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:29] LP: voip act=end_call ts=***1643 tuoi=1146s params=co uidN=co
+[2026-12-16 19:06:29] LP: voip cancel CU/stale-replay (tuoi=1146s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:29] LP: poll #7 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:29] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-16 19:06:30] LP: voip act=end_call ts=***1643 tuoi=1147s params=co uidN=co
+[2026-12-16 19:06:30] LP: voip cancel CU/stale-replay (tuoi=1147s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:30] LP: poll #8 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:30] LIST: dong 0 ten='Nhóm ***7886' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 1 ten='Nhóm ***7406' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 2 ten='Nhóm ***6867' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 3 ten='Nhóm ***1104' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 4 ten='Nhóm ***3748' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 5 ten='Nhóm ***7020' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 6 ten='Nhóm ***1676' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 7 ten='Nhóm ***7291' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 8 ten='Nhóm ***9147' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 9 ten='Nhóm ***6958' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 10 ten='Nhóm ***8741' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 11 ten='Nhóm ***1181' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 12 ten='Nhóm ***9687' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 13 ten='Nhóm ***3538' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 14 ten='Nhóm ***5404' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 15 ten='Nhóm ***2212' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 16 ten='Nhóm ***5731' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 17 ten='Nhóm ***6130' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 18 ten='Nhóm ***1583' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LP: voip act=end_call ts=***1643 tuoi=1147s params=co uidN=co
+[2026-12-16 19:06:30] LIST: dong 19 ten='Nhóm ***0973' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 20 ten='Nhóm ***7867' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 21 ten='Nhóm ***8151' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 22 ten='Nhóm ***9557' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 23 ten='Nhóm ***9906' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 24 ten='Nhóm ***1647' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 25 ten='Nhóm ***7833' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 26 ten='Ags' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 27 ten='An Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 28 ten='An Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LP: voip cancel CU/stale-replay (tuoi=1147s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:30] LIST: dong 29 ten='Anh Hai Bôglan' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 30 ten='Bạch Đằng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 31 ten='BÉ SÁU' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 32 ten='Cẩm Tú' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 33 ten='Ch Điện Thoại Huỳnh Xuyến' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LP: poll #9 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:30] LIST: dong 34 ten='Chau Quan' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 35 ten='Châu Lệ Hằng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 36 ten='Châu Loan' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 37 ten='Châu Pha' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 38 ten='Chinh Dô' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 39 ten='Chí Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 40 ten='Cô Luyến Mg Tân Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 41 ten='Diem Kieu' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 42 ten='Diem My' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 43 ten='Dieu Mai' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 44 ten='Duy' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 45 ten='Duy' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 46 ten='Duy Anh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 47 ten='Duy Phương' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 48 ten='Duy Thức' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 49 ten='Duyên Ngô' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 50 ten='Genz Production' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 51 ten='Gia Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 52 ten='Giau' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 53 ten='Hai Lúa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 54 ten='Hà Missa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 55 ten='Hằng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 56 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 57 ten='Hoang Mai' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 58 ten='Hoang Viet' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 59 ten='Hoài Linh Võ' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 60 ten='Hoài Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 61 ten='Hồng Thắm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 62 ten='Hương Hương' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 63 ten='Huế Nhi Đặng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 64 ten='Huong Tram' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 65 ten='Huỳnh Hoài' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 66 ten='Huỳnh Hoài' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 67 ten='Huyền Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 68 ten='Hưng Phát' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 69 ten='Huỳnh Minh Tiến' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 70 ten='Huỳnh Thanh Thoảng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 71 ten='Huỳnh Thảo Nguyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:30] LIST: dong 72 ten='Hữu Thắng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 73 ten='Hữu Đen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 74 ten='K' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 75 ten='Khanhtuong' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 76 ten='Khánh Dư' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 77 ten='Khắc Đồng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 78 ten='KHOAN PIN DUY HUYNH' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 79 ten='Kiệt Thư Sinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 80 ten='Kim Hồng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 81 ten='Kim Nguyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 82 ten='Kim Sa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 83 ten='Kim Thoa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 84 ten='Kim Trọng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 85 ten='Kim Yến' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 86 ten='Kimnghia' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 87 ten='Lang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 88 ten='Leminhchau' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 89 ten='Lequangbentre' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 90 ten='Lê Minh Trí' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 91 ten='Lê Thanh Tùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 92 ten='Lê Thi Ngoc Diem' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 93 ten='Lê Văn Nhựt' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 94 ten='Loan' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 95 ten='M DUY V I E T T E L' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 96 ten='Mai Huyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 97 ten='Mai Như' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 98 ten='Me Huynh Hoang Huy' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 99 ten='Minh Cường' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 100 ten='Minh Trí' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 101 ten='Minhnhat' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 102 ten='Minhtinnguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 103 ten='Mộng Trinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 104 ten='Mp' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 105 ten='Mr Tài' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 106 ten='Mỹ Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 107 ten='Ngan Nn' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 108 ten='Ngân Phạm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 109 ten='Nghĩa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 110 ten='Ngoc Lien' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 111 ten='Ngockhuyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 112 ten='Ngô Phước' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 113 ten='Ngọc Diễm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 114 ten='Ngọc Hân' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 115 ten='Ngọc Hiện' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 116 ten='Ngọc Luyến' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 117 ten='Ngọc Luyến Mn Tân Bình Btre' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 118 ten='Ngọc Thi' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 119 ten='Ngọc Trâm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 120 ten='Nguyen Vàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 121 ten='Nguyen Yen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 122 ten='Nguyenduykhang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 123 ten='Nguyenhoang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 124 ten='Nguyễn Ân' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 125 ten='Nguyễn Dương' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 126 ten='Nguyễn Hữu Phước' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 127 ten='Nguyễn Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 128 ten='Nguyễn Minh Duy V I E T T E L Mỏ Cày Bắc' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 129 ten='Nguyễn Nhân' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 130 ten='Nguyễn Nhân' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 131 ten='Nguyễn Phước Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 132 ten='Nguyễn Sơn Ân' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 133 ten='Nguyễn Thanh Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 134 ten='Nguyễn Thanh Sang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 135 ten='Nguyễn Thị Mỹ Nhan' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 136 ten='Nguyễn Thị Thu Hà' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 137 ten='Nguyễn Trình' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 138 ten='Nguyễn Trình' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 139 ten='Nguyễn V Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 140 ten='Nguyễn Văn Lâm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 141 ten='Nhung' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 142 ten='Nhung' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 143 ten='Như Thảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 144 ten='Ong Bắp Cày' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 145 ten='Ông Tư A' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 146 ten='phan phuc' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 147 ten='Phát Lộc Dân Tuyết Phụng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 148 ten='Phát Trần Mobile' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 149 ten='Phạm Vinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 150 ten='Phạm Đình Chinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 151 ten='Phong Gò Công' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 152 ten='Phong Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 153 ten='Phương Ở Đây' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 154 ten='Qc Lập Thành' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 155 ten='Quang Ngự' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 156 ten='Quốc Quyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 157 ten='Quỳnh Như' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 158 ten='Sim Đẹp Vĩnh Long' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 159 ten='Soda Tống' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 160 ten='Tam Le' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 161 ten='Tài' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 162 ten='Tài khoản bị khóa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 163 ten='Tân Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 164 ten='Thanh Phong - Vinfast Tâm Phong' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 165 ten='Thanh Thùy' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 166 ten='Thanh Trà' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 167 ten='Thanhthuy' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 168 ten='Thanhthuy Mnttb' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 169 ten='Thanhtong' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 170 ten='Thao' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 171 ten='Thành' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 172 ten='Thành Công' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 173 ten='Thái Ngọc' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 174 ten='Thạch Cường' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 175 ten='Thiên Quý Lỏm Canva' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 176 ten='Thiện Chinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 177 ten='Thu Chung' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 178 ten='Thu Ngân' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 179 ten='Thu Tâm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 180 ten='Thu Đan' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 181 ten='Thuy Duong Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 182 ten='Thuy Liêu Trương' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 183 ten='Thuy Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 184 ten='Thuy Trang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 185 ten='Thùy Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 186 ten='Thùy Trang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 187 ten='Thủy Tiên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 188 ten='Thư Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 189 ten='Thuỳ Nhiên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 190 ten='Thuỳ Trang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 191 ten='Thuý An' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 192 ten='Thuý Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 193 ten='Thy Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 194 ten='Tống Công Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 195 ten='Tran Ngọc Tien' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 196 ten='Trananh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 197 ten='Tráng Lê' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 198 ten='Trần Ánh Tuyết' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 199 ten='Trần Giàu' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 200 ten='Trần Thị Phương' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 201 ten='Trần Văn Khải bte' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 202 ten='Trần Văn Rưng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 203 ten='Trần Vinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 204 ten='Trinh Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 205 ten='Trong Nghia' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 206 ten='Trọng Nghĩa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 207 ten='Trungnguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 208 ten='Truong Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 209 ten='Trúc Hạnh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 210 ten='Trương Lệ Thu' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 211 ten='Trường Giang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 212 ten='Tuấn Anh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 213 ten='Tuyết' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 214 ten='Tuyết' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 215 ten='Tuyết Uyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 216 ten='Tư Dũng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 217 ten='Tv Thiết Kế' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 218 ten='Van Diêu Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 219 ten='Văn Nhựt' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 220 ten='Vi Tính Nhật Thiện' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 221 ten='Việt Phạm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 222 ten='Viinh Ann' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 223 ten='Vinh Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 224 ten='Vo Nhut' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 225 ten='Võ Minh Đời' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 226 ten='Võ Thành Trung' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 227 ten='Võ Thị Tuyết' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 228 ten='Võ Thị Tuyết' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 229 ten='Võ Thị Vẹn' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 230 ten='Vu' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 231 ten='Xứ Dừa Quê Tôi Tôitôitôitôi' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 232 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 233 ten='Đặng Công Trình' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 234 ten='Điện Lạnh Vinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 235 ten='Điện Thoại Tín Nghĩa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 236 ten='Điện Thoại Đẹp' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 237 ten='Đoàn Tấn Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 238 ten='Đoàn Văn Thái' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 239 ten='Đỗ Anh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LIST: dong 240 ten='Đổng Anh Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:31] LP: voip act=end_call ts=***1643 tuoi=1148s params=co uidN=co
+[2026-12-16 19:06:31] LP: voip cancel CU/stale-replay (tuoi=1148s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:31] LP: poll #10 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:31] WS: recv v=1 cmd=621 subCmd=0
+[2026-12-16 19:06:31] WS: cmd 621 subCmd 0 chua xu ly — bo qua
+[2026-12-16 19:06:32] LP: voip act=end_call ts=***1643 tuoi=1149s params=co uidN=co
+[2026-12-16 19:06:32] LP: voip cancel CU/stale-replay (tuoi=1149s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:32] LP: poll #11 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:33] LP: voip act=end_call ts=***1643 tuoi=1150s params=co uidN=co
+[2026-12-16 19:06:33] LP: voip cancel CU/stale-replay (tuoi=1150s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:33] LP: poll #12 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:34] LP: voip act=end_call ts=***1643 tuoi=1151s params=co uidN=co
+[2026-12-16 19:06:34] LP: voip cancel CU/stale-replay (tuoi=1151s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:34] LP: poll #13 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:35] LP: voip act=end_call ts=***1643 tuoi=1152s params=co uidN=co
+[2026-12-16 19:06:35] LP: voip cancel CU/stale-replay (tuoi=1152s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:35] LP: poll #14 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:36] LP: voip act=end_call ts=***1643 tuoi=1153s params=co uidN=co
+[2026-12-16 19:06:36] LP: voip cancel CU/stale-replay (tuoi=1153s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:36] LP: poll #15 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:37] LP: voip act=end_call ts=***1643 tuoi=1154s params=co uidN=co
+[2026-12-16 19:06:37] LP: voip cancel CU/stale-replay (tuoi=1154s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:37] LP: poll #16 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:38] LP: voip act=end_call ts=***1643 tuoi=1155s params=co uidN=co
+[2026-12-16 19:06:38] LP: voip cancel CU/stale-replay (tuoi=1155s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:38] LP: poll #17 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:39] LP: voip act=end_call ts=***1643 tuoi=1156s params=co uidN=co
+[2026-12-16 19:06:39] LP: voip cancel CU/stale-replay (tuoi=1156s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:39] LP: poll #18 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:39] LP: voip act=end_call ts=***1643 tuoi=1156s params=co uidN=co
+[2026-12-16 19:06:39] LP: voip cancel CU/stale-replay (tuoi=1156s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:39] LP: poll #19 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:40] CHAT: mo doan thread=***7886 ten='Nhóm ***7886' (uid minh=***3471)
+[2026-12-16 19:06:40] CHAT: hien thread=***7886 ten='Nhóm ***7886' soTin=0 tinDau=''
+[2026-12-16 19:06:40] WS: xin lich su cu (cmd 511) thread=***7886 reqId=req_4
+[2026-12-16 19:06:40] CHAT: mo hoi thoai xong sau 160ms — tong 0 tin, hien 0 tin gan nhat
+[2026-12-16 19:06:40] WS: recv v=1 cmd=511 subCmd=1
+[2026-12-16 19:06:40] WS: lich su cu nhom: 0 tin
+[2026-12-16 19:06:40] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***7886 (dang cho: 1)
+[2026-12-16 19:06:40] Chat: lich su cu da gop: 0 tin (thread ***7886, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 0 tin khong ro thread)
+[2026-12-16 19:06:40] WS: da nhan lich su cu: 0 tin (thread ***7886)
+[2026-12-16 19:06:40] LP: voip act=end_call ts=***1643 tuoi=1157s params=co uidN=co
+[2026-12-16 19:06:40] LP: voip cancel CU/stale-replay (tuoi=1157s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:40] LP: poll #20 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:41] LP: voip act=end_call ts=***1643 tuoi=1158s params=co uidN=co
+[2026-12-16 19:06:41] LP: voip cancel CU/stale-replay (tuoi=1158s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:41] LP: poll #21 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:42] LP: voip act=end_call ts=***1643 tuoi=1159s params=co uidN=co
+[2026-12-16 19:06:42] LP: voip cancel CU/stale-replay (tuoi=1159s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:42] LP: poll #22 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:44] LP: voip act=end_call ts=***1643 tuoi=1161s params=co uidN=co
+[2026-12-16 19:06:44] LP: voip cancel CU/stale-replay (tuoi=1161s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:44] LP: poll #23 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:44] LP: voip act=end_call ts=***1643 tuoi=1161s params=co uidN=co
+[2026-12-16 19:06:44] LP: voip cancel CU/stale-replay (tuoi=1161s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:44] LP: poll #24 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:45] LP: voip act=end_call ts=***1643 tuoi=1162s params=co uidN=co
+[2026-12-16 19:06:45] LP: voip cancel CU/stale-replay (tuoi=1162s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:45] LP: poll #25 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:45] LIST: dong 0 ten='Nhóm ***7886' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 1 ten='Nhóm ***7406' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 2 ten='Nhóm ***6867' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 3 ten='Nhóm ***1104' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 4 ten='Nhóm ***3748' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 5 ten='Nhóm ***7020' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 6 ten='Nhóm ***1676' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 7 ten='Nhóm ***7291' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 8 ten='Nhóm ***9147' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 9 ten='Nhóm ***6958' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 10 ten='Nhóm ***8741' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 11 ten='Nhóm ***1181' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 12 ten='Nhóm ***9687' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 13 ten='Nhóm ***3538' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 14 ten='Nhóm ***5404' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 15 ten='Nhóm ***2212' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 16 ten='Nhóm ***5731' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 17 ten='Nhóm ***6130' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 18 ten='Nhóm ***1583' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 19 ten='Nhóm ***0973' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 20 ten='Nhóm ***7867' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 21 ten='Nhóm ***8151' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 22 ten='Nhóm ***9557' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 23 ten='Nhóm ***9906' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 24 ten='Nhóm ***1647' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 25 ten='Nhóm ***7833' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 26 ten='Ags' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 27 ten='An Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 28 ten='An Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 29 ten='Anh Hai Bôglan' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 30 ten='Bạch Đằng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 31 ten='BÉ SÁU' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 32 ten='Cẩm Tú' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 33 ten='Ch Điện Thoại Huỳnh Xuyến' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 34 ten='Chau Quan' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 35 ten='Châu Lệ Hằng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 36 ten='Châu Loan' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 37 ten='Châu Pha' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 38 ten='Chinh Dô' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 39 ten='Chí Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 40 ten='Cô Luyến Mg Tân Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 41 ten='Diem Kieu' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 42 ten='Diem My' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 43 ten='Dieu Mai' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 44 ten='Duy' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 45 ten='Duy' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 46 ten='Duy Anh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 47 ten='Duy Phương' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 48 ten='Duy Thức' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 49 ten='Duyên Ngô' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 50 ten='Genz Production' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 51 ten='Gia Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 52 ten='Giau' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 53 ten='Hai Lúa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 54 ten='Hà Missa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 55 ten='Hằng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 56 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 57 ten='Hoang Mai' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 58 ten='Hoang Viet' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 59 ten='Hoài Linh Võ' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 60 ten='Hoài Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 61 ten='Hồng Thắm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 62 ten='Hương Hương' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 63 ten='Huế Nhi Đặng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 64 ten='Huong Tram' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 65 ten='Huỳnh Hoài' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 66 ten='Huỳnh Hoài' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 67 ten='Huyền Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 68 ten='Hưng Phát' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 69 ten='Huỳnh Minh Tiến' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 70 ten='Huỳnh Thanh Thoảng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 71 ten='Huỳnh Thảo Nguyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 72 ten='Hữu Thắng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 73 ten='Hữu Đen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 74 ten='K' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 75 ten='Khanhtuong' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 76 ten='Khánh Dư' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 77 ten='Khắc Đồng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 78 ten='KHOAN PIN DUY HUYNH' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 79 ten='Kiệt Thư Sinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 80 ten='Kim Hồng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 81 ten='Kim Nguyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 82 ten='Kim Sa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 83 ten='Kim Thoa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 84 ten='Kim Trọng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 85 ten='Kim Yến' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 86 ten='Kimnghia' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 87 ten='Lang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 88 ten='Leminhchau' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 89 ten='Lequangbentre' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 90 ten='Lê Minh Trí' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 91 ten='Lê Thanh Tùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 92 ten='Lê Thi Ngoc Diem' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 93 ten='Lê Văn Nhựt' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 94 ten='Loan' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 95 ten='M DUY V I E T T E L' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 96 ten='Mai Huyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 97 ten='Mai Như' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 98 ten='Me Huynh Hoang Huy' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 99 ten='Minh Cường' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 100 ten='Minh Trí' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 101 ten='Minhnhat' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 102 ten='Minhtinnguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 103 ten='Mộng Trinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 104 ten='Mp' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 105 ten='Mr Tài' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 106 ten='Mỹ Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 107 ten='Ngan Nn' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 108 ten='Ngân Phạm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 109 ten='Nghĩa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 110 ten='Ngoc Lien' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 111 ten='Ngockhuyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 112 ten='Ngô Phước' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 113 ten='Ngọc Diễm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 114 ten='Ngọc Hân' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 115 ten='Ngọc Hiện' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 116 ten='Ngọc Luyến' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 117 ten='Ngọc Luyến Mn Tân Bình Btre' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 118 ten='Ngọc Thi' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 119 ten='Ngọc Trâm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 120 ten='Nguyen Vàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 121 ten='Nguyen Yen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 122 ten='Nguyenduykhang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 123 ten='Nguyenhoang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 124 ten='Nguyễn Ân' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 125 ten='Nguyễn Dương' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 126 ten='Nguyễn Hữu Phước' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 127 ten='Nguyễn Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 128 ten='Nguyễn Minh Duy V I E T T E L Mỏ Cày Bắc' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 129 ten='Nguyễn Nhân' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 130 ten='Nguyễn Nhân' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 131 ten='Nguyễn Phước Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 132 ten='Nguyễn Sơn Ân' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 133 ten='Nguyễn Thanh Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 134 ten='Nguyễn Thanh Sang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 135 ten='Nguyễn Thị Mỹ Nhan' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 136 ten='Nguyễn Thị Thu Hà' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 137 ten='Nguyễn Trình' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 138 ten='Nguyễn Trình' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 139 ten='Nguyễn V Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 140 ten='Nguyễn Văn Lâm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 141 ten='Nhung' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 142 ten='Nhung' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 143 ten='Như Thảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 144 ten='Ong Bắp Cày' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 145 ten='Ông Tư A' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 146 ten='phan phuc' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 147 ten='Phát Lộc Dân Tuyết Phụng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 148 ten='Phát Trần Mobile' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 149 ten='Phạm Vinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 150 ten='Phạm Đình Chinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 151 ten='Phong Gò Công' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 152 ten='Phong Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 153 ten='Phương Ở Đây' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 154 ten='Qc Lập Thành' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 155 ten='Quang Ngự' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 156 ten='Quốc Quyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 157 ten='Quỳnh Như' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 158 ten='Sim Đẹp Vĩnh Long' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 159 ten='Soda Tống' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 160 ten='Tam Le' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 161 ten='Tài' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 162 ten='Tài khoản bị khóa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 163 ten='Tân Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 164 ten='Thanh Phong - Vinfast Tâm Phong' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 165 ten='Thanh Thùy' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 166 ten='Thanh Trà' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 167 ten='Thanhthuy' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 168 ten='Thanhthuy Mnttb' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 169 ten='Thanhtong' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 170 ten='Thao' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 171 ten='Thành' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 172 ten='Thành Công' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 173 ten='Thái Ngọc' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 174 ten='Thạch Cường' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 175 ten='Thiên Quý Lỏm Canva' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 176 ten='Thiện Chinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 177 ten='Thu Chung' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 178 ten='Thu Ngân' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 179 ten='Thu Tâm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 180 ten='Thu Đan' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 181 ten='Thuy Duong Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 182 ten='Thuy Liêu Trương' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 183 ten='Thuy Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 184 ten='Thuy Trang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 185 ten='Thùy Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 186 ten='Thùy Trang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 187 ten='Thủy Tiên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 188 ten='Thư Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 189 ten='Thuỳ Nhiên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 190 ten='Thuỳ Trang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 191 ten='Thuý An' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 192 ten='Thuý Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 193 ten='Thy Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 194 ten='Tống Công Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 195 ten='Tran Ngọc Tien' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 196 ten='Trananh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 197 ten='Tráng Lê' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 198 ten='Trần Ánh Tuyết' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 199 ten='Trần Giàu' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 200 ten='Trần Thị Phương' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 201 ten='Trần Văn Khải bte' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 202 ten='Trần Văn Rưng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 203 ten='Trần Vinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 204 ten='Trinh Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 205 ten='Trong Nghia' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 206 ten='Trọng Nghĩa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 207 ten='Trungnguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 208 ten='Truong Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 209 ten='Trúc Hạnh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 210 ten='Trương Lệ Thu' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 211 ten='Trường Giang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 212 ten='Tuấn Anh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 213 ten='Tuyết' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 214 ten='Tuyết' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 215 ten='Tuyết Uyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 216 ten='Tư Dũng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 217 ten='Tv Thiết Kế' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 218 ten='Van Diêu Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 219 ten='Văn Nhựt' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 220 ten='Vi Tính Nhật Thiện' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 221 ten='Việt Phạm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 222 ten='Viinh Ann' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 223 ten='Vinh Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 224 ten='Vo Nhut' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 225 ten='Võ Minh Đời' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 226 ten='Võ Thành Trung' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 227 ten='Võ Thị Tuyết' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 228 ten='Võ Thị Tuyết' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 229 ten='Võ Thị Vẹn' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 230 ten='Vu' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 231 ten='Xứ Dừa Quê Tôi Tôitôitôitôi' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 232 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 233 ten='Đặng Công Trình' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 234 ten='Điện Lạnh Vinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 235 ten='Điện Thoại Tín Nghĩa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 236 ten='Điện Thoại Đẹp' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 237 ten='Đoàn Tấn Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 238 ten='Đoàn Văn Thái' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 239 ten='Đỗ Anh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LIST: dong 240 ten='Đổng Anh Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:06:45] LP: voip act=end_call ts=***1643 tuoi=1162s params=co uidN=co
+[2026-12-16 19:06:45] LP: voip cancel CU/stale-replay (tuoi=1162s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:45] LP: poll #26 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:46] LP: voip act=end_call ts=***1643 tuoi=1163s params=co uidN=co
+[2026-12-16 19:06:46] LP: voip cancel CU/stale-replay (tuoi=1163s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:46] LP: poll #27 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:47] LP: voip act=end_call ts=***1643 tuoi=1164s params=co uidN=co
+[2026-12-16 19:06:47] LP: voip cancel CU/stale-replay (tuoi=1164s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:47] LP: poll #28 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:47] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-16 19:06:48] LP: voip act=end_call ts=***1643 tuoi=1165s params=co uidN=co
+[2026-12-16 19:06:48] LP: voip cancel CU/stale-replay (tuoi=1165s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:48] LP: poll #29 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:49] LP: voip act=end_call ts=***1643 tuoi=1166s params=co uidN=co
+[2026-12-16 19:06:49] LP: voip cancel CU/stale-replay (tuoi=1166s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:49] LP: poll #30 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:50] LP: voip act=end_call ts=***1643 tuoi=1167s params=co uidN=co
+[2026-12-16 19:06:50] LP: voip cancel CU/stale-replay (tuoi=1167s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:50] LP: poll #31 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:51] LP: voip act=end_call ts=***1643 tuoi=1168s params=co uidN=co
+[2026-12-16 19:06:51] LP: voip cancel CU/stale-replay (tuoi=1168s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:51] LP: poll #32 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:51] Chat: mo hoi thoai ***4509 (ban) — tu Danh ba
+[2026-12-16 19:06:51] CHAT: mo doan thread=***4509 ten='Bạch Đằng' (uid minh=***3471)
+[2026-12-16 19:06:51] CHAT: hien thread=***4509 ten='Bạch Đằng' soTin=0 tinDau=''
+[2026-12-16 19:06:51] WS: xin lich su cu (cmd 510) thread=***4509 reqId=req_6
+[2026-12-16 19:06:51] CHAT: mo hoi thoai xong sau 133ms — tong 0 tin, hien 0 tin gan nhat
+[2026-12-16 19:06:51] WS: recv v=1 cmd=510 subCmd=1
+[2026-12-16 19:06:51] WS: lich su cu 1-1: 0 tin
+[2026-12-16 19:06:51] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***4509 (dang cho: 1)
+[2026-12-16 19:06:51] Chat: lich su cu da gop: 0 tin (thread ***4509, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 0 tin khong ro thread)
+[2026-12-16 19:06:51] WS: da nhan lich su cu: 0 tin (thread ***4509)
+[2026-12-16 19:06:52] LP: voip act=end_call ts=***1643 tuoi=1169s params=co uidN=co
+[2026-12-16 19:06:52] LP: voip cancel CU/stale-replay (tuoi=1169s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:52] LP: poll #33 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:52] LP: voip act=end_call ts=***1643 tuoi=1169s params=co uidN=co
+[2026-12-16 19:06:52] LP: voip cancel CU/stale-replay (tuoi=1169s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:52] LP: poll #34 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:53] LP: voip act=end_call ts=***1643 tuoi=1170s params=co uidN=co
+[2026-12-16 19:06:53] LP: voip cancel CU/stale-replay (tuoi=1170s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:53] LP: poll #35 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:53] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-16 19:06:54] LP: voip act=end_call ts=***1643 tuoi=1171s params=co uidN=co
+[2026-12-16 19:06:54] LP: voip cancel CU/stale-replay (tuoi=1171s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:54] LP: poll #36 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:55] LP: voip act=end_call ts=***1643 tuoi=1172s params=co uidN=co
+[2026-12-16 19:06:55] LP: voip cancel CU/stale-replay (tuoi=1172s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:55] LP: poll #37 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:56] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-16 19:06:56] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-16 19:06:56] LP: voip act=end_call ts=***1643 tuoi=1173s params=co uidN=co
+[2026-12-16 19:06:56] LP: voip cancel CU/stale-replay (tuoi=1173s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:56] LP: poll #38 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:57] LP: voip act=end_call ts=***1643 tuoi=1174s params=co uidN=co
+[2026-12-16 19:06:57] LP: voip cancel CU/stale-replay (tuoi=1174s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:57] LP: poll #39 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:58] LP: voip act=end_call ts=***1643 tuoi=1175s params=co uidN=co
+[2026-12-16 19:06:58] LP: voip cancel CU/stale-replay (tuoi=1175s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:58] LP: poll #40 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:06:59] LP: voip act=end_call ts=***1643 tuoi=1176s params=co uidN=co
+[2026-12-16 19:06:59] LP: voip cancel CU/stale-replay (tuoi=1176s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:06:59] LP: poll #41 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:00] LP: voip act=end_call ts=***1643 tuoi=1177s params=co uidN=co
+[2026-12-16 19:07:00] LP: voip cancel CU/stale-replay (tuoi=1177s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:00] LP: poll #42 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:00] LP: voip act=end_call ts=***1643 tuoi=1177s params=co uidN=co
+[2026-12-16 19:07:00] LP: voip cancel CU/stale-replay (tuoi=1177s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:00] LP: poll #43 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:01] LP: voip act=end_call ts=***1643 tuoi=1178s params=co uidN=co
+[2026-12-16 19:07:01] LP: voip cancel CU/stale-replay (tuoi=1178s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:01] LP: poll #44 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:02] LP: voip act=end_call ts=***1643 tuoi=1179s params=co uidN=co
+[2026-12-16 19:07:02] LP: voip cancel CU/stale-replay (tuoi=1179s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:02] LP: poll #45 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:03] LP: voip act=end_call ts=***1643 tuoi=1180s params=co uidN=co
+[2026-12-16 19:07:03] LP: voip cancel CU/stale-replay (tuoi=1180s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:03] LP: poll #46 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:04] LP: voip act=end_call ts=***1643 tuoi=1181s params=co uidN=co
+[2026-12-16 19:07:04] LP: voip cancel CU/stale-replay (tuoi=1181s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:04] LP: poll #47 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:05] LP: voip act=end_call ts=***1643 tuoi=1182s params=co uidN=co
+[2026-12-16 19:07:05] LP: voip cancel CU/stale-replay (tuoi=1182s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:05] LP: poll #48 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:06] LP: voip act=end_call ts=***1643 tuoi=1183s params=co uidN=co
+[2026-12-16 19:07:06] LP: voip cancel CU/stale-replay (tuoi=1183s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:06] LP: poll #49 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:07] LP: voip act=end_call ts=***1643 tuoi=1184s params=co uidN=co
+[2026-12-16 19:07:07] LP: voip cancel CU/stale-replay (tuoi=1184s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:07] LP: poll #50 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:08] LP: voip act=end_call ts=***1643 tuoi=1185s params=co uidN=co
+[2026-12-16 19:07:08] LP: voip cancel CU/stale-replay (tuoi=1185s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:08] LP: poll #51 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:08] LP: voip act=end_call ts=***1643 tuoi=1185s params=co uidN=co
+[2026-12-16 19:07:08] LP: voip cancel CU/stale-replay (tuoi=1185s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:08] LP: poll #52 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:09] LP: voip act=end_call ts=***1643 tuoi=1186s params=co uidN=co
+[2026-12-16 19:07:09] LP: voip cancel CU/stale-replay (tuoi=1186s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:09] LP: poll #53 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:10] LP: voip act=end_call ts=***1643 tuoi=1187s params=co uidN=co
+[2026-12-16 19:07:10] LP: voip cancel CU/stale-replay (tuoi=1187s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:10] LP: poll #54 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:11] LP: voip act=end_call ts=***1643 tuoi=1188s params=co uidN=co
+[2026-12-16 19:07:11] LP: voip cancel CU/stale-replay (tuoi=1188s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:11] LP: poll #55 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:11] Chat: mo hoi thoai ***4797 (ban) — tu Danh ba
+[2026-12-16 19:07:11] CHAT: mo doan thread=***4797 ten='Minh Cường' (uid minh=***3471)
+[2026-12-16 19:07:12] WS: xin lich su cu (cmd 510) thread=***4797 reqId=req_8
+[2026-12-16 19:07:12] CHAT: hien thread=***4797 ten='Minh Cường' soTin=0 tinDau=''
+[2026-12-16 19:07:12] CHAT: mo hoi thoai xong sau 134ms — tong 0 tin, hien 0 tin gan nhat
+[2026-12-16 19:07:12] WS: recv v=1 cmd=510 subCmd=1
+[2026-12-16 19:07:12] WS: lich su cu 1-1: 0 tin
+[2026-12-16 19:07:12] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***4797 (dang cho: 1)
+[2026-12-16 19:07:12] Chat: lich su cu da gop: 0 tin (thread ***4797, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 0 tin khong ro thread)
+[2026-12-16 19:07:12] WS: da nhan lich su cu: 0 tin (thread ***4797)
+[2026-12-16 19:07:12] LP: voip act=end_call ts=***1643 tuoi=1189s params=co uidN=co
+[2026-12-16 19:07:12] LP: voip cancel CU/stale-replay (tuoi=1189s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:12] LP: poll #56 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:13] LP: voip act=end_call ts=***1643 tuoi=1190s params=co uidN=co
+[2026-12-16 19:07:13] LP: voip cancel CU/stale-replay (tuoi=1190s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:13] LP: poll #57 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:13] CALL: ghi nhan dang callId so/len10 cho cuoc hien tai (tong 1 dang)
+[2026-12-16 19:07:13] CALL: goi di VIDEO 1-1 -> Minh Cường (***4797) dang=so/len10
+[2026-12-16 19:07:13] CALL: da mo man cuoc goi
+[2026-12-16 19:07:13] CALL: requestcall (401) callee=***4797 dang=so/len10 typeRequest=3
+[2026-12-16 19:07:13] CALL: requestcall OK: sessId=co servers=6 rtpIP=171.244.25.119:4200 rtcpIP=171.244.25.119:4200 keys=rtcpIP,id,settings,zrtc_config,protocol,showDebugInfo,rtpIP,ts,status,fromId,fec,servers,video,sessId,msg,changeZRTP,toId
+[2026-12-16 19:07:13] CALL: requestcall ids: fromId=co (u32=0x0b440e07) toId=co (u32=0x1acc644b) sessLen=152
+[2026-12-16 19:07:13] CALL: requestcall cfg: protocol=3 changeZRTP={
+    enable = 0;
+    threshold = 5;
+} video={
+    enable = 1;
+} zrtc_config keys=[farEndAgc,srtpMode,audioNack,encodeFpsNormalThreshold,audioEchoLevel,vieSuspendBwKbit,voiceDetect,agcGain,lowMicMinLvl,vieEffectType,audioJitterMax,audioEchoCancellation,agcMode,vieHevcDecoder,audioGainControl,minAudioDelayMs,autoAgc,maxBitrate,FECTimeCheck,jitterOptimize,aecmInternalRouting,frameDropper,audioChannel,fallbackServers,maxDurCheckNoRecord,qpMax,vieHevcEncEnable,selectedServer,keyFrameIntervalMs,lossPkgRatePoor,appLog,vieFastStartPer,gccEarlyCall,bwProfiles,increaseBwStepByStep,increaseBwIntervalMs,hwVideoEncoder,dynamicDevice,agcMaxLevel,codecMaxFps,maxHeight,bweSendSideHighLoss,bweSendSideHighRttMs,srtpKey,autoAgcMaxGain,maxVideoDelayMs,gccAudioStartBitrate,startMicLevel,socketReset,numberAudioDeviceReset,vidBwHoldToInc,videoNack,audioVDLevel,audQualityEst,audioHwEngine,selectServer2Side,audioNoiseSuppression,audioEncodeWorker,hevcCoef,maxWidth,bweSendSideLowRttMs,audioHighPassFilter,audioVoiceDetection,vidBwHldToIncThreshold,audFECTP,maxFT,vieMaxDecodeTimeMs,h264Decoder,mobileNwMaxBitrate,newRating,audioBitrate,audioFastAccelarate,startupBitrate,opusComplex,lowMicMaxLvl,minVideoDelayMs,nwPipe,x264Preset,numSelectedServer,maxPacketSize,startAudioInConnecting,audioNSLevel,audioEchoRouting,gccMode,qpMin,vidBweMinResetMs,selectedServerNum,checkLevelNoRecord,aecForMobile,supportTCP,preConnectExpire,encodeMaxReset,minBitrate,durationCheckNoReportSec,audioDeviceLayer,poorSignalTime,audioEngine,gccSuspendVideoLowBitrate,maxAudioDelayMs,micSource,timebaseEncoding,decreaseBwIntervalMs,audioSampleRate,bweSendSideLowLoss,calcAudQuality,timeCheckNoRecord,cacheType,gccAudio,feedFpsToBwe,partnerIP,zone,turnOffCameraBadNw,checkLevelAudioDeviceReset,renderFpsLow] settings keys=[checkTimeOut,rangeRating,sizeEchoBeforeCall,periodEchoBeforeCall,voipFTimeWifi,p2pCheckPkgRec,p2pReNegotiate,congestThreshold,voipFTime3G,rangeRemoteRating,logDebug,supportDetectCongestion,echoLossThreshold,dynamicFptime,p2p,dynamicBitrate,supportResumeCall,ping,voipResetTime,checkPkgRec,echoLossIncallThreshold,fromNoti,rangeRtt,supportCallBusy,checkPkgSent,traceroute]
+[2026-12-16 19:07:13] CALL: zrtc_config: forceTCP=- supportTCP=2 protocol=- useTCP=- tcpPort=- enableTCP=- enableTcp=- enableChangeZRTP=-
+[2026-12-16 19:07:13] ZRTC: join params dang=so/len10 callIdSo=co sessLen=152 callee=NO video=YES
+[2026-12-16 19:07:13] ZRTC: dang noi relay (7 candidates, goi di, video) dang=so/len10
+[2026-12-16 19:07:13] ZRTC: bat dau noi (6 candidates, video, timeout 4000ms)
+[2026-12-16 19:07:13] CALL-RAW: goi tho #1 kind=1 transport=udp candidate=0 len=54 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=1 la=0
+[2026-12-16 19:07:13] ZRTC: da noi relay (udp candidate 0/6 171.244.25.119:4200, sau join 23ms, resCode loi 0 x0, localUdpPort=55638 publicP2P=co)
+[2026-12-16 19:07:13] ZRTC: VIDEO duong truyen 2.3.22 ‚Äî chot relay candidate 0/6 (udp), dong transport con lai ngay
+[2026-12-16 19:07:13] CALL-RAW: goi tho #2 kind=1 transport=udp candidate=0 len=54 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=2 la=0
+[2026-12-16 19:07:13] CALL: ZRTC DA NOI (udp) candidate=0/6 relayDaChon=co dang=so/len10 sauInvite=-1ms prejoinLuot=0 localUdpPort=55638 publicP2P=co
+[2026-12-16 19:07:13] CALL: request (416) invite callee=***4797 dang=so/len10 session=co
+[2026-12-16 19:07:13] CALL-RAW: goi tho #3 kind=1 transport=udp candidate=4 len=54 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=3 la=0
+[2026-12-16 19:07:13] CALL-RAW: goi tho #4 kind=1 transport=udp candidate=4 len=54 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=4 la=0
+[2026-12-16 19:07:13] CALL-RAW: goi tho #5 kind=1 transport=udp candidate=4 len=54 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=5 la=0
+[2026-12-16 19:07:13] CALL: invite OK — doi phuong dang do chuong (cho voip answer/reject, toi da 45s)
+[2026-12-16 19:07:14] LP: voip act=end_call ts=***1643 tuoi=1191s params=co uidN=co
+[2026-12-16 19:07:14] LP: voip cancel CU/stale-replay (tuoi=1191s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:14] LP: poll #58 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:15] LP: voip act=end_call ts=***1643 tuoi=1192s params=co uidN=co
+[2026-12-16 19:07:15] LP: voip cancel CU/stale-replay (tuoi=1192s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:15] LP: poll #59 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:15] LP: voip act=end_call ts=***1643 tuoi=1192s params=co uidN=co
+[2026-12-16 19:07:15] LP: voip cancel CU/stale-replay (tuoi=1192s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:15] LP: poll #60 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:16] LP: voip act=end_call ts=***1643 tuoi=1193s params=co uidN=co
+[2026-12-16 19:07:16] LP: voip cancel CU/stale-replay (tuoi=1193s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:16] LP: poll #61 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***2733,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:17] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-16 19:07:17] WS: control act_type=voip act=ring_ring dang=so/len10 keys=act_type,act,data
+[2026-12-16 19:07:17] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-16 19:07:17] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-16 19:07:17] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-16 19:07:17] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-16 19:07:17] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-16 19:07:17] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-16 19:07:17] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-16 19:07:17] CALL WS: voip act=ring_ring caller=co nhom=khong dang=so/len10 video=NO
+[2026-12-16 19:07:17] CALL WS: nhan act=ring_ring dang=so/len10 nhom=khong
+[2026-12-16 19:07:17] CALL WS: ring_ring ve duoc (dang=so/len10) — WS dang song luc nay; answer cung ve duoc qua duong WS nay
+[2026-12-16 19:07:17] LP: voip act=end_call ts=***1643 tuoi=1194s params=co uidN=co
+[2026-12-16 19:07:17] LP: voip cancel CU/stale-replay (tuoi=1194s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-16 19:07:17] LP: voip act=ring_ring ts=***2837 tuoi=0s params=co uidN=co
+[2026-12-16 19:07:17] LP: poll #62 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***9356,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=3 voip=2 khac={group:1}
+[2026-12-16 19:07:21] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-16 19:07:21] WS: control act_type=voip act=answer dang=so/len10 keys=act_type,act,data
+[2026-12-16 19:07:21] CALL: phan biet thoai/video [WS] ext.callType params=1 top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=YES -> chot VIDEO theo extendData.callType=1
+[2026-12-16 19:07:21] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-16 19:07:21] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-16 19:07:21] CALL-DIAG [WS] extendData params{jsonstr{callType=1,fromNoti=1,gccAudio=0,gccMode=0,gccSVLR=0,negoVidQual=1,newZrtc=1,p2p=arr[4],packetMode=2,platform=1,sP2P=0,select2side=0,serverAddr=arr[1],spTcp=0,srtcp=0,srtpMode=0,supportCallBusy=1,supportHevcDecode=1,tpType=0,uptime=2635,video=codec}} top{-}
+[2026-12-16 19:07:21] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-16 19:07:21] CALL-DIAG [WS] invite-flags supportCallBusy params=1 top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-16 19:07:21] CALL: duong truyen chot LUONG VIDEO duong 2.3.22 (strongVideo=YES, theo extendData.callType=1)
+[2026-12-16 19:07:21] CALL WS: voip act=answer caller=co nhom=khong dang=so/len10 video=YES
+[2026-12-16 19:07:21] CALL WS: nhan act=answer dang=so/len10 nhom=khong
+[2026-12-16 19:07:21] CALL: answer that dang=so/len10 status=0 khoaData=ts,uidN,params,status,uidFrom,callId,codec
+[2026-12-16 19:07:21] CALL: doi phuong DA NGHE (dang=so/len10) — gui answerack, bat audio (ZRTC da noi tu truoc invite)
+[2026-12-16 19:07:21] CALL: answerack (408) callee=***4797 dang=so/len10
+[2026-12-16 19:07:21] CALL-VIDEO: gui conf isOnCam=0 isOnMic=1 (dang=so/len10)
+[2026-12-16 19:07:22] LP: voip act=answer ts=***2841 tuoi=1s params=co uidN=co
+[2026-12-16 19:07:22] LP: poll #67 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***1606,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:23] CALL-AUDIO: da chay (VoiceProcessingIO 16kHz mono, Opus 24kbps, ssrc=***8413)
+[2026-12-16 19:07:23] ZRTC: setVideoEnabled=1 (control media-state/video gui ngay)
+[2026-12-16 19:07:23] CALL-VIDEO: decoder san sang (OpenH264)
+[2026-12-16 19:07:23] CALL-AUDIO: mic render chay (inNumberFrames=256/lan goi)
+[2026-12-16 19:07:23] CALL-VIDEO: SSRC that da gan (video-send=***3220, audio=***8413) — PLI/FIR se dung video SSRC nay
+[2026-12-16 19:07:23] CALL-MEDIA: gui audio RTP dau tien len relay
+[2026-12-16 19:07:23] CALL-MEDIA: audio da bat (thoai + xem/gui video)
+[2026-12-16 19:07:23] AUDIO-BG: khong bat som (congTac=BAT, dangGoi=co, dangPhat=khong)
+[2026-12-16 19:07:23] CALL: answerack OK: 
+[2026-12-16 19:07:23] CALL-VIDEO: conf tra error_code=0
+[2026-12-16 19:07:23] CALL-RAW: goi tho #48 kind=2 transport=udp candidate=0 len=21 PT=112 audioTho=1 videoTho=0 rtcpTho=0 controlTho=47 la=0
+[2026-12-16 19:07:23] CALL-MEDIA: goi audio dau tien len=20 byte0=0x80 PT=112
+[2026-12-16 19:07:23] CALL-MEDIA: nhan audio RTP dau tien tu doi phuong
+[2026-12-16 19:07:23] ZRTC: setVideoEnabled=1 (control media-state/video gui ngay)
+[2026-12-16 19:07:23] CALL-RAW: goi tho #56 kind=3 transport=udp candidate=0 len=946 PT=98 audioTho=5 videoTho=1 rtcpTho=0 controlTho=50 la=0
+[2026-12-16 19:07:23] CALL-MEDIA: goi video dau tien len=945 byte0=0x80 PT=98
+[2026-12-16 19:07:23] CALL-VIDEO: nhan video RTP dau tien (peer ssrc=***2635, PT=98, marker=0, seq=12016, NAL type=28, len=945)
+[2026-12-16 19:07:23] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 1)
+[2026-12-16 19:07:23] CALL-VIDEO: da gui RTCP REMB xin bitrate toi da 600kbps (peer ssrc=***2635)
+[2026-12-16 19:07:23] CALL-AUDIO: jitter buffer RESYNC — bo 11 goi cu, phat tiep tu seq=1195 (doi 11 lan render trong)
+[2026-12-16 19:07:23] CALL-VIDEO-SEND: huong camera = doc (theo huong may)
+[2026-12-16 19:07:23] CALL-VIDEO: giai duoc khung video dau tien tu doi phuong (360x640)
+[2026-12-16 19:07:23] CALL-VIDEO: khung ve 360x640, xoay hien thi 0 do (0=mac dinh, chinh bang nut Xoay hinh)
+[2026-12-16 19:07:23] CALL-VIDEO-SEND: nhan RTCP video tu peer #1 (PT=200, FMT=0, len=40)
+[2026-12-16 19:07:24] CALL-VIDEO-SEND: camera truoc da chay (crop 9:16 doc, ~10fps)
+[2026-12-16 19:07:24] CALL-VIDEO-SEND: khung camera 480x640 huong=doc
+[2026-12-16 19:07:24] VIDEO DI: 360x640 9:16 (upscale tu 360x640 crop 480x640)
+[2026-12-16 19:07:24] VIDEO DI: da gui SPS/PPS/IDR dau tien (SSRC=***3220, PT=98) — peer co du lieu de bat dau giai ma
+[2026-12-16 19:07:25] CALL-AUDIO: jitter buffer RESYNC — bo 10 goi cu, phat tiep tu seq=1262 (doi 53 lan render trong)
+[2026-12-16 19:07:25] CALL-VIDEO-SEND: nhan RTCP video tu peer #2 (PT=200, FMT=1, len=64)
+[2026-12-16 19:07:25] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 2)
+[2026-12-16 19:07:25] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 3)
+[2026-12-16 19:07:25] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 4)
+[2026-12-16 19:07:25] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 5)
+[2026-12-16 19:07:25] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 6)
+[2026-12-16 19:07:25] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 7)
+[2026-12-16 19:07:25] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 8)
+[2026-12-16 19:07:25] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 9)
+[2026-12-16 19:07:25] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 10)
+[2026-12-16 19:07:25] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 11)
+[2026-12-16 19:07:25] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 12)
+[2026-12-16 19:07:25] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 13)
+[2026-12-16 19:07:25] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 14)
+[2026-12-16 19:07:25] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 15)
+[2026-12-16 19:07:25] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 16)
+[2026-12-16 19:07:25] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 17)
+[2026-12-16 19:07:25] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 18)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 19)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 20)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 21)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 22)
+[2026-12-16 19:07:26] AUDIO-BG: khong bat som (congTac=BAT, dangGoi=co, dangPhat=khong)
+[2026-12-16 19:07:26] CALL-MEDIA: thong ke audio tx=147 rx=124 PHAT=148 mic=185 (loi mic 0) underrun=82 renderLoi=0 jbGap=4 | video ve 107 goi / giai 25 khung / hien 8 / bo 23 | RAM 69.6 MB | tho raw=351 audioTho=124 videoTho=169 rtcpTho=2 controlTho=54 la=2 PTcuoi=97 (dang=so/len10)
+[2026-12-16 19:07:26] VIDEO VE: 107 goi (PT97=97 PT98=10 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=25 M=54 E=25 / AnnexB tho=3 goi, stream NAL=32 (type0-noi=0) / lech seq 0 lan (mat ~0 goi, trung 0) / dua vao decoder 32 NAL (SPS=2 PPS=2 IDR=2 P=26 khac=0) / loi giai=0 (DecodeFrame2 gan nhat=0)
+[2026-12-16 19:07:26] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:3 28:94 } PT98 {28:10 } | FU-type {} | mau PT97 len=896 [00 00 00 01 41 e2 20 8b ff 2b cc e9 7d 1c 66 5c ] | mau PT98 len=933 [1c 80 00 00 00 01 67 64 00 0a ac b4 0b 82 8f 2f ] | mau PT97-type0 len=0 []
+[2026-12-16 19:07:26] VIDEO DI: da gui IDR lan cuoi cach day 1.9s (encode 9 khung, gui 9 khung / 11 goi / 932 byte; IDR=1, SPS=1, PPS=1)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 23)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 24)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 25)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 26)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 27)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 28)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 29)
+[2026-12-16 19:07:26] CALL-VIDEO-SEND: nhan RTCP video tu peer #3 (PT=200, FMT=1, len=64)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 30)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 31)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 32)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 33)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 34)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 35)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 36)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 37)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 38)
+[2026-12-16 19:07:26] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-16 19:07:26] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 39)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 40)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 41)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 42)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 43)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 44)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 45)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 46)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 47)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 48)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 49)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 50)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 51)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 52)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 53)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 54)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 55)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 56)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 57)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 58)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 59)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 60)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 61)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 62)
+[2026-12-16 19:07:26] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 63)
+[2026-12-16 19:07:27] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 64)
+[2026-12-16 19:07:27] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 65)
+[2026-12-16 19:07:27] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 66)
+[2026-12-16 19:07:27] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 67)
+[2026-12-16 19:07:27] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 68)
+[2026-12-16 19:07:27] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 69)
+[2026-12-16 19:07:27] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 70)
+[2026-12-16 19:07:27] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 71)
+[2026-12-16 19:07:27] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 72)
+[2026-12-16 19:07:27] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 73)
+[2026-12-16 19:07:27] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 74)
+[2026-12-16 19:07:27] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 75)
+[2026-12-16 19:07:27] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***3220, peer ssrc=***2635, lan 76)
+[2026-12-16 19:07:27] CALL-MEDIA: thong ke audio tx=203 rx=183 PHAT=204 mic=254 (loi mic 0) underrun=94 renderLoi=0 jbGap=7 | video ve 129 goi / giai 31 khung / hien 13 / bo 76 | RAM 68.6 MB | tho raw=488 audioTho=183 videoTho=240 rtcpTho=6 controlTho=56 la=3 PTcuoi=112 (dang=so/len10)
+[2026-12-16 19:07:27] VIDEO VE: 129 goi (PT97=119 PT98=10 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=31 M=64 E=31 / AnnexB tho=3 goi, stream NAL=38 (type0-noi=0) / lech seq 0 lan (mat ~0 goi, trung 0) / dua vao decoder 38 NAL (SPS=2 PPS=2 IDR=2 P=32 khac=0) / loi giai=0 (DecodeFrame2 gan nhat=0)
+[2026-12-16 19:07:27] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:3 28:116 } PT98 {28:10 } | FU-type {} | mau PT97 len=896 [00 00 00 01 41 e2 20 8b ff 2b cc e9 7d 1c 66 5c ] | mau PT98 len=933 [1c 80 00 00 00 01 67 64 00 0a ac b4 0b 82 8f 2f ] | mau PT97-type0 len=0 []
+[2026-12-16 19:07:27] VIDEO DI: da gui IDR lan cuoi cach day 3.1s (encode 13 khung, gui 13 khung / 15 goi / 1016 byte; IDR=1, SPS=1, PPS=1)
+[2026-12-16 19:07:27] CALL-VIDEO: da gui RTCP FIR xin keyframe (seq=1, sender ssrc=***3220, peer ssrc=***2635, lan 77)
+[2026-12-16 19:07:27] CALL-VIDEO: da gui RTCP REMB xin bitrate toi da 600kbps (peer ssrc=***2635)
+[2026-12-16 19:07:27] CALL-VIDEO: khung ve 480x852, xoay hien thi 0 do (0=mac dinh, chinh bang nut Xoay hinh)
+[2026-12-16 19:07:29] CALL-MEDIA: thong ke audio tx=303 rx=284 PHAT=304 mic=379 (loi mic 0) underrun=94 renderLoi=0 jbGap=8 | video ve 275 goi / giai 64 khung / hien 24 / bo 76 | RAM 70.3 MB | tho raw=724 audioTho=284 videoTho=362 rtcpTho=13 controlTho=60 la=5 PTcuoi=97 (dang=so/len10)
+[2026-12-16 19:07:29] VIDEO VE: 275 goi (PT97=261 PT98=14 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=70 M=133 E=69 / AnnexB tho=3 goi, stream NAL=74 (type0-noi=0) / lech seq 9 lan (mat ~75 goi, trung 0) / dua vao decoder 74 NAL (SPS=3 PPS=3 IDR=2 P=66 khac=0) / loi giai=1 (DecodeFrame2 gan nhat=32)
+[2026-12-16 19:07:29] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:3 28:258 } PT98 {28:14 } | FU-type {} | mau PT97 len=896 [00 00 00 01 41 e2 20 8b ff 2b cc e9 7d 1c 66 5c ] | mau PT98 len=933 [1c 80 00 00 00 01 67 64 00 0a ac b4 0b 82 8f 2f ] | mau PT97-type0 len=0 []
+[2026-12-16 19:07:29] VIDEO DI: da gui IDR lan cuoi cach day 0.4s (encode 27 khung, gui 21 khung / 143 goi / 148318 byte; IDR=2, SPS=2, PPS=2)
+[2026-12-16 19:07:31] CALL-MEDIA: thong ke audio tx=403 rx=383 PHAT=404 mic=504 (loi mic 0) underrun=94 renderLoi=0 jbGap=7 | video ve 408 goi / giai 100 khung / hien 36 / bo 76 | RAM 71.0 MB | tho raw=961 audioTho=383 videoTho=486 rtcpTho=21 controlTho=64 la=7 PTcuoi=97 (dang=so/len10)
+[2026-12-16 19:07:31] VIDEO VE: 408 goi (PT97=394 PT98=14 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=106 M=194 E=105 / AnnexB tho=3 goi, stream NAL=110 (type0-noi=0) / lech seq 9 lan (mat ~75 goi, trung 0) / dua vao decoder 110 NAL (SPS=3 PPS=3 IDR=2 P=102 khac=0) / loi giai=1 (DecodeFrame2 gan nhat=32)
+[2026-12-16 19:07:31] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:3 28:391 } PT98 {28:14 } | FU-type {} | mau PT97 len=896 [00 00 00 01 41 e2 20 8b ff 2b cc e9 7d 1c 66 5c ] | mau PT98 len=933 [1c 80 00 00 00 01 67 64 00 0a ac b4 0b 82 8f 2f ] | mau PT97-type0 len=0 []
+[2026-12-16 19:07:31] VIDEO DI: da gui IDR lan cuoi cach day 2.4s (encode 40 khung, gui 32 khung / 183 goi / 189502 byte; IDR=2, SPS=2, PPS=2)
+[2026-12-16 19:07:31] CALL-VIDEO: da gui RTCP REMB xin bitrate toi da 600kbps (peer ssrc=***2635)
+[2026-12-16 19:07:31] CALL-VIDEO: khung ve 240x426, xoay hien thi 0 do (0=mac dinh, chinh bang nut Xoay hinh)
+[2026-12-16 19:07:33] CALL-MEDIA: thong ke audio tx=503 rx=484 PHAT=504 mic=629 (loi mic 0) underrun=94 renderLoi=0 jbGap=8 | video ve 521 goi / giai 128 khung / hien 45 / bo 76 | RAM 68.6 MB | tho raw=1184 audioTho=484 videoTho=596 rtcpTho=27 controlTho=68 la=9 PTcuoi=112 (dang=so/len10)
+[2026-12-16 19:07:33] VIDEO VE: 521 goi (PT97=503 PT98=18 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=132 M=253 E=131 / AnnexB tho=5 goi, stream NAL=140 (type0-noi=0) / lech seq 9 lan (mat ~75 goi, trung 0) / dua vao decoder 140 NAL (SPS=4 PPS=4 IDR=3 P=129 khac=0) / loi giai=1 (DecodeFrame2 gan nhat=0)
+[2026-12-16 19:07:33] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:5 28:498 } PT98 {28:18 } | FU-type {} | mau PT97 len=896 [00 00 00 01 41 e2 20 8b ff 2b cc e9 7d 1c 66 5c ] | mau PT98 len=933 [1c 80 00 00 00 01 67 64 00 0a ac b4 0b 82 8f 2f ] | mau PT97-type0 len=0 []
+[2026-12-16 19:07:33] VIDEO DI: da gui IDR lan cuoi cach day 0.7s (encode 54 khung, gui 43 khung / 281 goi / 295674 byte; IDR=4, SPS=4, PPS=4)
+[2026-12-16 19:07:35] CALL-MEDIA: thong ke audio tx=603 rx=583 PHAT=604 mic=754 (loi mic 0) underrun=94 renderLoi=0 jbGap=7 | video ve 643 goi / giai 152 khung / hien 53 / bo 76 | RAM 69.2 MB | tho raw=1418 audioTho=583 videoTho=718 rtcpTho=34 controlTho=72 la=11 PTcuoi=97 (dang=so/len10)
+[2026-12-16 19:07:35] VIDEO VE: 643 goi (PT97=627 PT98=18 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=157 M=327 E=156 / AnnexB tho=5 goi, stream NAL=165 (type0-noi=0) / lech seq 9 lan (mat ~75 goi, trung 0) / dua vao decoder 165 NAL (SPS=4 PPS=4 IDR=3 P=154 khac=0) / loi giai=1 (DecodeFrame2 gan nhat=0)
+[2026-12-16 19:07:35] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:5 28:622 } PT98 {28:18 } | FU-type {} | mau PT97 len=896 [00 00 00 01 41 e2 20 8b ff 2b cc e9 7d 1c 66 5c ] | mau PT98 len=933 [1c 80 00 00 00 01 67 64 00 0a ac b4 0b 82 8f 2f ] | mau PT97-type0 len=0 []
+[2026-12-16 19:07:35] VIDEO DI: da gui IDR lan cuoi cach day 2.8s (encode 68 khung, gui 53 khung / 316 goi / 331052 byte; IDR=4, SPS=4, PPS=4)
+[2026-12-16 19:07:35] CALL-VIDEO: da gui RTCP REMB xin bitrate toi da 600kbps (peer ssrc=***2635)
+[2026-12-16 19:07:37] CALL-MEDIA: thong ke audio tx=703 rx=684 PHAT=704 mic=879 (loi mic 0) underrun=94 renderLoi=0 jbGap=8 | video ve 756 goi / giai 178 khung / hien 62 / bo 76 | RAM 68.9 MB | tho raw=1645 audioTho=684 videoTho=831 rtcpTho=41 controlTho=76 la=13 PTcuoi=112 (dang=so/len10)
+[2026-12-16 19:07:37] VIDEO VE: 756 goi (PT97=738 PT98=18 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=181 M=389 E=180 / AnnexB tho=6 goi, stream NAL=190 (type0-noi=0) / lech seq 9 lan (mat ~75 goi, trung 0) / dua vao decoder 190 NAL (SPS=4 PPS=4 IDR=3 P=179 khac=0) / loi giai=1 (DecodeFrame2 gan nhat=0)
+[2026-12-16 19:07:37] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:6 28:732 } PT98 {28:18 } | FU-type {} | mau PT97 len=896 [00 00 00 01 41 e2 20 8b ff 2b cc e9 7d 1c 66 5c ] | mau PT98 len=933 [1c 80 00 00 00 01 67 64 00 0a ac b4 0b 82 8f 2f ] | mau PT97-type0 len=0 []
+[2026-12-16 19:07:37] VIDEO DI: da gui IDR lan cuoi cach day 1.3s (encode 81 khung, gui 60 khung / 387 goi / 409905 byte; IDR=5, SPS=5, PPS=5)
+[2026-12-16 19:07:39] CALL-VIDEO-SEND: huong camera = doc (theo huong may)
+[2026-12-16 19:07:39] CALL-VIDEO-SEND: da xoay camera sang sau
+[2026-12-16 19:07:39] CALL-MEDIA: thong ke audio tx=824 rx=804 PHAT=825 mic=1031 (loi mic 0) underrun=94 renderLoi=0 jbGap=7 | video ve 889 goi / giai 208 khung / hien 69 / bo 79 | RAM 71.2 MB | tho raw=1915 audioTho=804 videoTho=964 rtcpTho=49 controlTho=82 la=16 PTcuoi=200 (dang=so/len10)
+[2026-12-16 19:07:39] VIDEO VE: 889 goi (PT97=871 PT98=18 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=211 M=462 E=210 / AnnexB tho=6 goi, stream NAL=220 (type0-noi=0) / lech seq 9 lan (mat ~75 goi, trung 0) / dua vao decoder 220 NAL (SPS=4 PPS=4 IDR=3 P=209 khac=0) / loi giai=1 (DecodeFrame2 gan nhat=0)
+[2026-12-16 19:07:39] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:6 28:865 } PT98 {28:18 } | FU-type {} | mau PT97 len=896 [00 00 00 01 41 e2 20 8b ff 2b cc e9 7d 1c 66 5c ] | mau PT98 len=933 [1c 80 00 00 00 01 67 64 00 0a ac b4 0b 82 8f 2f ] | mau PT97-type0 len=0 []
+[2026-12-16 19:07:39] VIDEO DI: da gui IDR lan cuoi cach day 0.4s (encode 92 khung, gui 71 khung / 429 goi / 449247 byte; IDR=6, SPS=6, PPS=6)
+[2026-12-16 19:07:39] CALL-VIDEO: da gui RTCP REMB xin bitrate toi da 600kbps (peer ssrc=***2635)
+[2026-12-16 19:07:39] CALL-VIDEO-SEND: khung camera 480x640 huong=doc
+[2026-12-16 19:07:39] VIDEO DI: 360x640 9:16 (upscale tu 360x640 crop 480x640)
+[2026-12-16 19:07:41] CALL-MEDIA: thong ke audio tx=903 rx=884 PHAT=904 mic=1129 (loi mic 0) underrun=94 renderLoi=0 jbGap=8 | video ve 979 goi / giai 227 khung / hien 76 / bo 79 | RAM 69.1 MB | tho raw=2095 audioTho=884 videoTho=1054 rtcpTho=56 controlTho=84 la=17 PTcuoi=112 (dang=so/len10)
+[2026-12-16 19:07:41] VIDEO VE: 979 goi (PT97=961 PT98=18 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=231 M=513 E=229 / AnnexB tho=6 goi, stream NAL=239 (type0-noi=0) / lech seq 9 lan (mat ~75 goi, trung 0) / dua vao decoder 239 NAL (SPS=4 PPS=4 IDR=3 P=228 khac=0) / loi giai=1 (DecodeFrame2 gan nhat=0)
+[2026-12-16 19:07:41] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:6 28:955 } PT98 {28:18 } | FU-type {} | mau PT97 len=896 [00 00 00 01 41 e2 20 8b ff 2b cc e9 7d 1c 66 5c ] | mau PT98 len=933 [1c 80 00 00 00 01 67 64 00 0a ac b4 0b 82 8f 2f ] | mau PT97-type0 len=0 []
+[2026-12-16 19:07:41] VIDEO DI: da gui IDR lan cuoi cach day 2.0s (encode 103 khung, gui 82 khung / 487 goi / 509282 byte; IDR=6, SPS=6, PPS=6)
+[2026-12-16 19:07:43] CALL-MEDIA: thong ke audio tx=1003 rx=984 PHAT=1004 mic=1254 (loi mic 0) underrun=94 renderLoi=0 jbGap=8 | video ve 1099 goi / giai 252 khung / hien 85 / bo 79 | RAM 69.3 MB | tho raw=2328 audioTho=984 videoTho=1174 rtcpTho=63 controlTho=88 la=19 PTcuoi=112 (dang=so/len10)
+[2026-12-16 19:07:43] VIDEO VE: 1099 goi (PT97=1081 PT98=18 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=256 M=582 E=255 / AnnexB tho=6 goi, stream NAL=265 (type0-noi=0) / lech seq 9 lan (mat ~75 goi, trung 0) / dua vao decoder 265 NAL (SPS=4 PPS=4 IDR=3 P=254 khac=0) / loi giai=1 (DecodeFrame2 gan nhat=0)
+[2026-12-16 19:07:43] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:6 28:1075 } PT98 {28:18 } | FU-type {} | mau PT97 len=896 [00 00 00 01 41 e2 20 8b ff 2b cc e9 7d 1c 66 5c ] | mau PT98 len=933 [1c 80 00 00 00 01 67 64 00 0a ac b4 0b 82 8f 2f ] | mau PT97-type0 len=0 []
+[2026-12-16 19:07:43] VIDEO DI: da gui IDR lan cuoi cach day 0.2s (encode 117 khung, gui 94 khung / 572 goi / 598690 byte; IDR=8, SPS=8, PPS=8)
+[2026-12-16 19:07:43] CALL-VIDEO: da gui RTCP REMB xin bitrate toi da 600kbps (peer ssrc=***2635)
+[2026-12-16 19:07:45] CALL-MEDIA: thong ke audio tx=1103 rx=1084 PHAT=1104 mic=1379 (loi mic 0) underrun=94 renderLoi=0 jbGap=8 | video ve 1204 goi / giai 278 khung / hien 93 / bo 79 | RAM 69.5 MB | tho raw=2546 audioTho=1084 videoTho=1279 rtcpTho=70 controlTho=92 la=21 PTcuoi=112 (dang=so/len10)
+[2026-12-16 19:07:45] VIDEO VE: 1204 goi (PT97=1186 PT98=18 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=281 M=637 E=280 / AnnexB tho=6 goi, stream NAL=290 (type0-noi=0) / lech seq 9 lan (mat ~75 goi, trung 0) / dua vao decoder 290 NAL (SPS=4 PPS=4 IDR=3 P=279 khac=0) / loi giai=1 (DecodeFrame2 gan nhat=0)
+[2026-12-16 19:07:45] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:6 28:1180 } PT98 {28:18 } | FU-type {} | mau PT97 len=896 [00 00 00 01 41 e2 20 8b ff 2b cc e9 7d 1c 66 5c ] | mau PT98 len=933 [1c 80 00 00 00 01 67 64 00 0a ac b4 0b 82 8f 2f ] | mau PT97-type0 len=0 []
+[2026-12-16 19:07:45] VIDEO DI: da gui IDR lan cuoi cach day 2.2s (encode 130 khung, gui 107 khung / 619 goi / 648065 byte; IDR=8, SPS=8, PPS=8)
+[2026-12-16 19:07:47] CALL-MEDIA: thong ke audio tx=1203 rx=1184 PHAT=1204 mic=1504 (loi mic 0) underrun=94 renderLoi=0 jbGap=8 | video ve 1321 goi / giai 302 khung / hien 101 / bo 79 | RAM 70.1 MB | tho raw=2776 audioTho=1184 videoTho=1396 rtcpTho=77 controlTho=96 la=23 PTcuoi=112 (dang=so/len10)
+[2026-12-16 19:07:47] VIDEO VE: 1321 goi (PT97=1303 PT98=18 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=305 M=706 E=304 / AnnexB tho=6 goi, stream NAL=314 (type0-noi=0) / lech seq 9 lan (mat ~75 goi, trung 0) / dua vao decoder 314 NAL (SPS=4 PPS=4 IDR=3 P=303 khac=0) / loi giai=1 (DecodeFrame2 gan nhat=0)
+[2026-12-16 19:07:47] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:6 28:1297 } PT98 {28:18 } | FU-type {} | mau PT97 len=896 [00 00 00 01 41 e2 20 8b ff 2b cc e9 7d 1c 66 5c ] | mau PT98 len=933 [1c 80 00 00 00 01 67 64 00 0a ac b4 0b 82 8f 2f ] | mau PT97-type0 len=0 []
+[2026-12-16 19:07:47] VIDEO DI: da gui IDR lan cuoi cach day 0.5s (encode 143 khung, gui 119 khung / 697 goi / 728447 byte; IDR=10, SPS=10, PPS=10)
+[2026-12-16 19:07:47] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-16 19:07:47] WS: control act_type=voip act=end_call dang=so/len10 keys=act_type,act,data
+[2026-12-16 19:07:47] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-16 19:07:47] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-16 19:07:47] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-16 19:07:47] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-16 19:07:47] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-16 19:07:47] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-16 19:07:47] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-16 19:07:47] CALL WS: voip act=end_call caller=co nhom=khong dang=so/len10 video=NO
+[2026-12-16 19:07:47] CALL WS: nhan act=end_call dang=so/len10 nhom=khong
+[2026-12-16 19:07:47] CALL: doi phuong ket thuc (act=end_call) dang=so/len10 trangThai=active daNghe=25.8s khoaData=ts,uidN,params,status,uidFrom,callId,codec — ghi logendcall status=3
+[2026-12-16 19:07:47] CALL: logendcall (406) lan 1 dang=so/len10 status=3 role=1 duration=0s
+[2026-12-16 19:07:47] WS: recv v=1 cmd=502 subCmd=0
+[2026-12-16 19:07:47] WS: cmd 502 subCmd 0 keys=encrypt,data,error_message,error_code dataKeys=groupMsgs,eesession,msgs,pageMsgs,groupSeens,clearUnreads,seens,more,delivereds
+[2026-12-16 19:07:47] CALL: xem truoc cuoc goi: 'Cuộc gọi video đi — 25 giây' (thread=***4797 video=YES di daNghe=YES 25s)
+[2026-12-16 19:07:47] CALL-VIDEO-SEND: da dung (encode 148 khung, gui 123 khung / 708 goi / 739663 byte; IDR=10, SPS=10, PPS=10, IDR cuoi cach day 1.2s)
+[2026-12-16 19:07:47] CALL-VIDEO: da dung (nhan 1342 goi video RTP, giai duoc 307 khung)
+[2026-12-16 19:07:47] CALL-VIDEO: da dung (nhan 1342 goi video RTP, giai duoc 307 khung)
+[2026-12-16 19:07:47] CALL-VIDEO-SEND: da dung (encode 148 khung, gui 123 khung / 708 goi / 739663 byte; IDR=10, SPS=10, PPS=10, IDR cuoi cach day 1.3s)
+[2026-12-16 19:07:47] CALL: da reset trang thai goi (media/ZRTC/timer/watchdog da dung; man se dong sau 2.5s) — cuoc sau bat dau sach
+[2026-12-16 19:07:47] CALL: ket thuc (goi di) dang=so/len10 ly do=end_call | media: tx=1232 rx=1203 PHAT=1232 mic=1540 (loi mic 0) video ve 1342 goi / giai 307 khung | tho raw=2821 audioTho=1203 videoTho=1417 rtcpTho=78 PTcuoi=112
+[2026-12-16 19:07:48] CALL: logendcall dang=so/len10 OK (lan 1)
+[2026-12-16 19:07:48] LP: voip act=end_call ts=***2867 tuoi=1s params=co uidN=co
+[2026-12-16 19:07:48] LP: voip cancel FRESH -> xu ly goi nho (dang=so/len10 act=end_call tuoi=1s)
+[2026-12-16 19:07:48] CALL WS: nhan act=end_call dang=so/len10 nhom=khong
+[2026-12-16 19:07:48] CALL: act=end_call cho cuoc da ket thuc (dang=so/len10) — bo qua (tranh xu ly trung)
+[2026-12-16 19:07:48] LP: poll #97 ok kieu=30 lastActionId=***7535 qs={14:***7535,17:***1783,18:***1783,19:***2733,20:***1580,4:***7535,5:***7535,603_0:***7535,603_1:***7535,604_0:***7535} controls=2 voip=1 khac={group:1}
+[2026-12-16 19:07:50] CALL: da dong man cuoc goi
+[2026-12-16 19:07:51] DONATE: hien QR ung ho sau cuoc goi thanh cong 26s
+[2026-12-16 19:07:56] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-16 19:07:56] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-16 19:08:01] DONATE: De sau — nhac lai sau 7 ngay
+[2026-12-16 19:08:06] LIST: dong 0 ten='Minh Cường' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 1 ten='Nhóm ***7886' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 2 ten='Nhóm ***7406' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 3 ten='Nhóm ***6867' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 4 ten='Nhóm ***1104' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 5 ten='Nhóm ***3748' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 6 ten='Nhóm ***7020' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 7 ten='Nhóm ***1676' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 8 ten='Nhóm ***7291' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 9 ten='Nhóm ***9147' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 10 ten='Nhóm ***6958' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 11 ten='Nhóm ***8741' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 12 ten='Nhóm ***1181' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 13 ten='Nhóm ***9687' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 14 ten='Nhóm ***3538' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 15 ten='Nhóm ***5404' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 16 ten='Nhóm ***2212' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 17 ten='Nhóm ***5731' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 18 ten='Nhóm ***6130' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 19 ten='Nhóm ***1583' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 20 ten='Nhóm ***0973' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 21 ten='Nhóm ***7867' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 22 ten='Nhóm ***8151' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 23 ten='Nhóm ***9557' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 24 ten='Nhóm ***9906' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 25 ten='Nhóm ***1647' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 26 ten='Nhóm ***7833' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 27 ten='Ags' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 28 ten='An Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 29 ten='An Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 30 ten='Anh Hai Bôglan' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 31 ten='Bạch Đằng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 32 ten='BÉ SÁU' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 33 ten='Cẩm Tú' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 34 ten='Ch Điện Thoại Huỳnh Xuyến' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 35 ten='Chau Quan' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 36 ten='Châu Lệ Hằng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 37 ten='Châu Loan' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 38 ten='Châu Pha' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 39 ten='Chinh Dô' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 40 ten='Chí Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 41 ten='Cô Luyến Mg Tân Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 42 ten='Diem Kieu' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 43 ten='Diem My' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 44 ten='Dieu Mai' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 45 ten='Duy' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 46 ten='Duy' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 47 ten='Duy Anh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 48 ten='Duy Phương' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 49 ten='Duy Thức' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 50 ten='Duyên Ngô' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 51 ten='Genz Production' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 52 ten='Gia Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 53 ten='Giau' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 54 ten='Hai Lúa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 55 ten='Hà Missa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 56 ten='Hằng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 57 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 58 ten='Hoang Mai' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 59 ten='Hoang Viet' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 60 ten='Hoài Linh Võ' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 61 ten='Hoài Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 62 ten='Hồng Thắm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 63 ten='Hương Hương' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 64 ten='Huế Nhi Đặng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 65 ten='Huong Tram' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 66 ten='Huỳnh Hoài' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 67 ten='Huỳnh Hoài' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 68 ten='Huyền Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 69 ten='Hưng Phát' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 70 ten='Huỳnh Minh Tiến' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 71 ten='Huỳnh Thanh Thoảng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 72 ten='Huỳnh Thảo Nguyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 73 ten='Hữu Thắng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 74 ten='Hữu Đen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 75 ten='K' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 76 ten='Khanhtuong' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 77 ten='Khánh Dư' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 78 ten='Khắc Đồng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 79 ten='KHOAN PIN DUY HUYNH' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 80 ten='Kiệt Thư Sinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 81 ten='Kim Hồng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 82 ten='Kim Nguyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 83 ten='Kim Sa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 84 ten='Kim Thoa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 85 ten='Kim Trọng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 86 ten='Kim Yến' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 87 ten='Kimnghia' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 88 ten='Lang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 89 ten='Leminhchau' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 90 ten='Lequangbentre' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 91 ten='Lê Minh Trí' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 92 ten='Lê Thanh Tùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 93 ten='Lê Thi Ngoc Diem' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 94 ten='Lê Văn Nhựt' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 95 ten='Loan' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 96 ten='M DUY V I E T T E L' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 97 ten='Mai Huyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 98 ten='Mai Như' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 99 ten='Me Huynh Hoang Huy' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 100 ten='Minh Trí' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 101 ten='Minhnhat' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 102 ten='Minhtinnguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 103 ten='Mộng Trinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 104 ten='Mp' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 105 ten='Mr Tài' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 106 ten='Mỹ Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 107 ten='Ngan Nn' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 108 ten='Ngân Phạm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 109 ten='Nghĩa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 110 ten='Ngoc Lien' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 111 ten='Ngockhuyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 112 ten='Ngô Phước' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 113 ten='Ngọc Diễm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 114 ten='Ngọc Hân' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 115 ten='Ngọc Hiện' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 116 ten='Ngọc Luyến' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 117 ten='Ngọc Luyến Mn Tân Bình Btre' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 118 ten='Ngọc Thi' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 119 ten='Ngọc Trâm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 120 ten='Nguyen Vàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 121 ten='Nguyen Yen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 122 ten='Nguyenduykhang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 123 ten='Nguyenhoang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 124 ten='Nguyễn Ân' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 125 ten='Nguyễn Dương' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 126 ten='Nguyễn Hữu Phước' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 127 ten='Nguyễn Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 128 ten='Nguyễn Minh Duy V I E T T E L Mỏ Cày Bắc' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 129 ten='Nguyễn Nhân' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 130 ten='Nguyễn Nhân' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 131 ten='Nguyễn Phước Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 132 ten='Nguyễn Sơn Ân' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 133 ten='Nguyễn Thanh Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 134 ten='Nguyễn Thanh Sang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 135 ten='Nguyễn Thị Mỹ Nhan' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 136 ten='Nguyễn Thị Thu Hà' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 137 ten='Nguyễn Trình' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 138 ten='Nguyễn Trình' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 139 ten='Nguyễn V Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 140 ten='Nguyễn Văn Lâm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 141 ten='Nhung' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 142 ten='Nhung' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 143 ten='Như Thảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 144 ten='Ong Bắp Cày' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 145 ten='Ông Tư A' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 146 ten='phan phuc' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 147 ten='Phát Lộc Dân Tuyết Phụng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 148 ten='Phát Trần Mobile' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 149 ten='Phạm Vinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 150 ten='Phạm Đình Chinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 151 ten='Phong Gò Công' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 152 ten='Phong Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 153 ten='Phương Ở Đây' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 154 ten='Qc Lập Thành' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 155 ten='Quang Ngự' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 156 ten='Quốc Quyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 157 ten='Quỳnh Như' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 158 ten='Sim Đẹp Vĩnh Long' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 159 ten='Soda Tống' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 160 ten='Tam Le' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 161 ten='Tài' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 162 ten='Tài khoản bị khóa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 163 ten='Tân Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 164 ten='Thanh Phong - Vinfast Tâm Phong' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 165 ten='Thanh Thùy' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 166 ten='Thanh Trà' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 167 ten='Thanhthuy' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 168 ten='Thanhthuy Mnttb' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 169 ten='Thanhtong' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 170 ten='Thao' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 171 ten='Thành' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 172 ten='Thành Công' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 173 ten='Thái Ngọc' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 174 ten='Thạch Cường' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 175 ten='Thiên Quý Lỏm Canva' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 176 ten='Thiện Chinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 177 ten='Thu Chung' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 178 ten='Thu Ngân' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 179 ten='Thu Tâm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 180 ten='Thu Đan' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 181 ten='Thuy Duong Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 182 ten='Thuy Liêu Trương' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 183 ten='Thuy Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 184 ten='Thuy Trang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 185 ten='Thùy Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 186 ten='Thùy Trang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 187 ten='Thủy Tiên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 188 ten='Thư Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 189 ten='Thuỳ Nhiên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 190 ten='Thuỳ Trang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 191 ten='Thuý An' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 192 ten='Thuý Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 193 ten='Thy Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 194 ten='Tống Công Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 195 ten='Tran Ngọc Tien' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 196 ten='Trananh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 197 ten='Tráng Lê' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 198 ten='Trần Ánh Tuyết' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 199 ten='Trần Giàu' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 200 ten='Trần Thị Phương' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 201 ten='Trần Văn Khải bte' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 202 ten='Trần Văn Rưng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 203 ten='Trần Vinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 204 ten='Trinh Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 205 ten='Trong Nghia' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 206 ten='Trọng Nghĩa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 207 ten='Trungnguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 208 ten='Truong Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 209 ten='Trúc Hạnh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 210 ten='Trương Lệ Thu' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 211 ten='Trường Giang' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 212 ten='Tuấn Anh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 213 ten='Tuyết' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 214 ten='Tuyết' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 215 ten='Tuyết Uyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 216 ten='Tư Dũng' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 217 ten='Tv Thiết Kế' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 218 ten='Van Diêu Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 219 ten='Văn Nhựt' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 220 ten='Vi Tính Nhật Thiện' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 221 ten='Việt Phạm' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 222 ten='Viinh Ann' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 223 ten='Vinh Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 224 ten='Vo Nhut' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 225 ten='Võ Minh Đời' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 226 ten='Võ Thành Trung' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 227 ten='Võ Thị Tuyết' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 228 ten='Võ Thị Tuyết' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 229 ten='Võ Thị Vẹn' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 230 ten='Vu' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 231 ten='Xứ Dừa Quê Tôi Tôitôitôitôi' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 232 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 233 ten='Đặng Công Trình' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 234 ten='Điện Lạnh Vinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 235 ten='Điện Thoại Tín Nghĩa' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 236 ten='Điện Thoại Đẹp' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 237 ten='Đoàn Tấn Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 238 ten='Đoàn Văn Thái' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 239 ten='Đỗ Anh' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:06] LIST: dong 240 ten='Đổng Anh Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-16 19:08:20] WS: recv v=1 cmd=504 subCmd=0
+[2026-12-16 19:08:20] WS: cmd 504 subCmd 0 chua xu ly — bo qua
+[2026-12-16 19:08:26] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-16 19:08:26] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-16 19:08:26] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-16 19:08:27] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=OK)
+[2026-12-16 19:08:27] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=(lon — chua tinh)
+[2026-12-16 19:08:27] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-16 19:08:27] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-16 19:08:27] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-16 19:08:27] AUDIO-BG: khong bat (congTac=BAT, dangGoi=khong, dangPhat=co)
+[2026-12-16 19:08:27] App xuong nen — gui log
