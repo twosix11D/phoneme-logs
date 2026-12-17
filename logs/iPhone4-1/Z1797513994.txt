@@ -530,3 +530,35 @@
 [2026-12-17 20:26:38] VOIP-SOCKET adopt fd=36 (stream giu mo, adopted=1)
 [2026-12-17 20:26:38] WS: gui handshake: GET /?t=***8045&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,zpsid,zpw_sek,app.event.zalo.me])
 [2026-12-17 20:26:38] VOIP-SOCKET DATA fd=36 (appState=mo)
+[2026-12-17 20:26:38] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-17 20:26:38] WS: listener da mo
+[2026-12-17 20:26:38] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-17 20:26:38] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-17 20:26:38] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-17 20:26:38] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-17 20:26:38] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-17 20:26:38] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-17 20:26:38] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-17 20:26:38] WS: ping moi 15000 ms
+[2026-12-17 20:26:38] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 20:26:38] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 20:26:38] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 20:26:38] WS: het 1 vong tim home shard (7 shard, khong shard nao liet ke 604) — o lai shard hien tai (hanh vi 2.1.7)
+[2026-12-17 20:26:38] WS: recv v=1 cmd=610 subCmd=1
+[2026-12-17 20:26:38] WS: cmd 610 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-17 20:26:38] WS: recv v=1 cmd=611 subCmd=1
+[2026-12-17 20:26:38] WS: cmd 611 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-17 20:26:38] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-17 20:26:38] WS: pull offline cmd 603 subCmd 1 tra ve 0 control (cursor=(khong co), more=0)
+[2026-12-17 20:26:38] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-17 20:26:40] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone4-1/Z***3994.txt","sha":"52158869d98ed2ed05aefe2ce587a01cf8c2af27"}
+[2026-12-17 20:26:41] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-17 20:26:41] AUDIO-BG: kich hoat audio session loi: The operation couldn’t be completed. (OSStatus error ***1140.) [OSStatus ***1140]
+[2026-12-17 20:26:41] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-17 20:26:41] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=9.8s
+[2026-12-17 20:26:41] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-17 20:26:41] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-17 20:26:41] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-17 20:26:41] AUDIO-BG: kich hoat audio session loi: The operation couldn’t be completed. (OSStatus error ***1140.) [OSStatus ***1140]
+[2026-12-17 20:26:41] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-17 20:26:41] App xuong nen — gui log
