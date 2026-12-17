@@ -92,3 +92,827 @@
 [2026-12-17 16:03:01] QR: buoc 1 xong, login version=***1423.
 [2026-12-17 16:03:01] QR: buoc 2 xong (logininfo HTTP 200)
 [2026-12-17 16:03:01] QR: da tao ma, het han sau 60s
+[2026-12-17 16:03:06] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPad3-6/Z***8180.txt","sha":"131b99ce9f2da691d4351d9216ab4ecb0f539c1e"}
+[2026-12-17 16:03:17] QR: buoc 4 raw: {"error_code":0,"error_message":"","data":{"avatar":"https://s120-ava-talk.zadn.vn/a/0/5/5/8/120/dd6116abc76c9963d999dd58a59e9598.jpg","display_name":"Silas","chatUid":"***0147"}}
+[2026-12-17 16:03:17] QR: da quet xong, ten=Silas
+[2026-12-17 16:03:20] QR: buoc 5 raw: {"error_code":0,"error_message":"","data":{"chatUid":"***0147"}}
+[2026-12-17 16:03:20] QR: buoc 5 khong co url (error_code=0) — dung checkSession mac dinh (nhu zca-js)
+[2026-12-17 16:03:20] QR: xac nhan xong (buoc 5/6)
+[2026-12-17 16:03:20] QR: buoc 6a xong (checkSession HTTP 200)
+[2026-12-17 16:03:20] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,_zlang,zpsid,zpw_sek)
+[2026-12-17 16:03:20] Dang nhap xong: ten=Silas avatar=co
+[2026-12-17 16:03:20] QR: imei <cat> da tao (uuid-md5)
+[2026-12-17 16:03:20] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,_zlang,zpsid,zpw_sek)
+[2026-12-17 16:03:20] CTX: goi getServerInfo host=https://wpa.chat.zalo.me (sp_mtn=-1 bkt=-1)
+[2026-12-17 16:03:21] CTX: getServerInfo HTTP 200, 63164 byte
+[2026-12-17 16:03:21] LP: host tu getServerInfo: ctrs_new=https://ws4-ctl.chat.zalo.me chts_new=https://lp8-msg.chat.zalo.me (dang dung lp_control=https://ws4-ctl.chat.zalo.me)
+[2026-12-17 16:03:21] CTX: getServerInfo truoc phien xong, dr_config sp_mtn=1 bkt=45
+[2026-12-17 16:03:21] CTX: goi getLoginInfo host=https://wpa.chat.zalo.me (zcid co, enk <cat>, cookie <cat> co, ten: zpw_sek(.chat.zalo.me), __zi(.zalo.me), _zlang(.zalo.me), zpsid(.zalo.me), zpw_sek(.zalo.me))
+[2026-12-17 16:03:21] CTX: getLoginInfo HTTP 200, 36772 byte
+[2026-12-17 16:03:21] LP: host tu getLoginInfo: ctrs_new=https://ws3-ctl.chat.zalo.me chts_new=https://lp4-msg.chat.zalo.me fallback_LP=https://hws.chat.zalo.me
+[2026-12-17 16:03:21] CTX: getLoginInfo xong: uid=***0147 secretKey=co serviceMap=co wsUrls=7
+[2026-12-17 16:03:21] CTX: goi getServerInfo host=https://wpa.chat.zalo.me (sp_mtn=1 bkt=45)
+[2026-12-17 16:03:21] CTX: getServerInfo HTTP 200, 63165 byte
+[2026-12-17 16:03:21] LP: host tu getServerInfo: ctrs_new=https://ws3-ctl.chat.zalo.me chts_new=https://lp3-msg.chat.zalo.me (dang dung lp_control=https://ws3-ctl.chat.zalo.me)
+[2026-12-17 16:03:21] CTX: getServerInfo xong, ping_interval=180000 ms
+[2026-12-17 16:03:21] QR: context xong (secretKey/serviceMap/wsUrls co du)
+[2026-12-17 16:03:21] Dang nhap xong: ten=Silas — vao man chinh ngay (WS mo sau)
+[2026-12-17 16:03:21] Khoi phuc: da luu phien sau QR (uid=***0147, context du)
+[2026-12-17 16:03:21] MAN CHINH: dang dong man dang nhap
+[2026-12-17 16:03:21] API: tai danh sach ban be + nhom
+[2026-12-17 16:03:21] LP: vong lp_control bat dau (host=https://ws3-ctl.chat.zalo.me, kieu=30, queue=4,5,14,17,18,19,20,603_1,603_0,604_0, timeout=15s, loi nghi 5s)
+[2026-12-17 16:03:21] WS: co 7 wsUrls: 1:ws12-msg.chat.zalo.me, 2:ws2-msg.chat.zalo.me, 3:ws1-msg.chat.zalo.me, 4:ws4-msg.chat.zalo.me, 5:ws5-msg.chat.zalo.me, 6:ws8-msg.chat.zalo.me, 7:ws3-msg.chat.zalo.me
+[2026-12-17 16:03:21] WS: thu URL 1/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws12-msg.chat.zalo.me:443 (path /?t=***1256&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-17 16:03:21] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-17 16:03:21] WS: socket VoIP da gan co (fd=18)
+[2026-12-17 16:03:21] VOIP-SOCKET adopt fd=18 (stream giu mo, adopted=1)
+[2026-12-17 16:03:21] WS: gui handshake: GET /?t=***1256&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,app.event.zalo.me,__zi,_zlang,zpsid,zpw_sek])
+[2026-12-17 16:03:21] VOIP-SOCKET DATA fd=18 (appState=mo)
+[2026-12-17 16:03:21] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-17 16:03:21] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-17 16:03:21] WS: listener da mo
+[2026-12-17 16:03:21] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-17 16:03:21] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-17 16:03:21] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-17 16:03:21] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-17 16:03:21] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-17 16:03:21] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-17 16:03:21] WS: ping moi 15000 ms
+[2026-12-17 16:03:21] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:21] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:21] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:21] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 1/7)
+[2026-12-17 16:03:21] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-17 16:03:21] VOIP-SOCKET drop fd=18 (rc=0, adopted con lai=0)
+[2026-12-17 16:03:21] WS: tim home shard VoIP (AUTHEN rong) — sang URL 2/7
+[2026-12-17 16:03:21] WS: thu URL 2/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws2-msg.chat.zalo.me:443 (path /?t=***1533&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-17 16:03:21] API: getlg xong: 23 nhom, dang lay ten nhom
+[2026-12-17 16:03:21] LP: giai ma response data = AES-zpw_enk <cat> dau — dinh dang that cua server)
+[2026-12-17 16:03:21] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-17 16:03:21] API: getfriends xong: 32 ban
+[2026-12-17 16:03:21] API: danh sach xong: 55 hoi thoai, 32 ban
+[2026-12-17 16:03:21] API: dong bo xong: 55 hoi thoai (32 co avatar, 0 co tin cuoi), 32 ban
+[2026-12-17 16:03:21] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-17 16:03:21] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-17 16:03:21] WS: socket VoIP da gan co (fd=18)
+[2026-12-17 16:03:21] VOIP-SOCKET adopt fd=18 (stream giu mo, adopted=1)
+[2026-12-17 16:03:21] WS: gui handshake: GET /?t=***1533&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,app.event.zalo.me,__zi,_zlang,zpsid,zpw_sek])
+[2026-12-17 16:03:21] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-17 16:03:21] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-17 16:03:21] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-17 16:03:21] VOIP-SOCKET DATA fd=18 (appState=mo)
+[2026-12-17 16:03:21] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-17 16:03:21] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-17 16:03:21] API: getmg-v2 xong (ten nhom)
+[2026-12-17 16:03:21] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-17 16:03:21] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-17 16:03:21] API: danh sach xong: 55 hoi thoai, 32 ban
+[2026-12-17 16:03:21] API: dong bo xong: 55 hoi thoai (32 co avatar, 0 co tin cuoi), 32 ban
+[2026-12-17 16:03:21] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-17 16:03:21] WS: ping moi 15000 ms
+[2026-12-17 16:03:21] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-17 16:03:21] WS: listener da mo
+[2026-12-17 16:03:21] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-17 16:03:21] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-17 16:03:21] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:21] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:21] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:21] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 2/7)
+[2026-12-17 16:03:21] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-17 16:03:21] MAN CHINH: da mo (dismiss xong)
+[2026-12-17 16:03:21] API: tai danh sach ban be + nhom
+[2026-12-17 16:03:21] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-17 16:03:21] VOIP-SOCKET drop fd=18 (rc=0, adopted con lai=0)
+[2026-12-17 16:03:21] WS: tim home shard VoIP (AUTHEN rong) — sang URL 3/7
+[2026-12-17 16:03:21] API: getlg xong: 23 nhom, dang lay ten nhom
+[2026-12-17 16:03:21] WS: thu URL 3/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws1-msg.chat.zalo.me:443 (path /?t=***1939&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-17 16:03:21] API: getfriends xong: 32 ban
+[2026-12-17 16:03:21] API: danh sach xong: 55 hoi thoai, 32 ban
+[2026-12-17 16:03:21] API: dong bo xong: 55 hoi thoai (32 co avatar, 0 co tin cuoi), 32 ban
+[2026-12-17 16:03:21] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-17 16:03:21] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-17 16:03:22] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-17 16:03:22] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-17 16:03:22] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-17 16:03:22] API: getmg-v2 xong (ten nhom)
+[2026-12-17 16:03:22] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-17 16:03:22] API: danh sach xong: 55 hoi thoai, 32 ban
+[2026-12-17 16:03:22] API: dong bo xong: 55 hoi thoai (32 co avatar, 0 co tin cuoi), 32 ban
+[2026-12-17 16:03:22] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-17 16:03:22] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-17 16:03:22] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-17 16:03:22] WS: socket VoIP da gan co (fd=26)
+[2026-12-17 16:03:22] VOIP-SOCKET adopt fd=26 (stream giu mo, adopted=1)
+[2026-12-17 16:03:22] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-17 16:03:22] WS: gui handshake: GET /?t=***1939&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,app.event.zalo.me,__zi,_zlang,zpsid,zpw_sek])
+[2026-12-17 16:03:22] VOIP-SOCKET DATA fd=26 (appState=mo)
+[2026-12-17 16:03:22] POLL: dang tra ve keys=groupMsgs,lastActionIdOther,msgs,pageMsgs,clearUnreads,lastActionId,more,clearUnreadsReact
+[2026-12-17 16:03:22] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-17 16:03:22] WS: listener da mo
+[2026-12-17 16:03:22] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-17 16:03:22] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-17 16:03:22] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-17 16:03:22] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-17 16:03:22] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-17 16:03:22] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-17 16:03:22] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-17 16:03:22] WS: ping moi 15000 ms
+[2026-12-17 16:03:22] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:22] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:22] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:22] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 3/7)
+[2026-12-17 16:03:22] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-17 16:03:22] VOIP-SOCKET drop fd=26 (rc=0, adopted con lai=0)
+[2026-12-17 16:03:22] WS: tim home shard VoIP (AUTHEN rong) — sang URL 4/7
+[2026-12-17 16:03:22] WS: thu URL 4/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws4-msg.chat.zalo.me:443 (path /?t=***2275&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-17 16:03:22] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-17 16:03:22] WS: socket VoIP da gan co (fd=26)
+[2026-12-17 16:03:22] VOIP-SOCKET adopt fd=26 (stream giu mo, adopted=1)
+[2026-12-17 16:03:22] WS: gui handshake: GET /?t=***2275&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,app.event.zalo.me,__zi,_zlang,zpsid,zpw_sek])
+[2026-12-17 16:03:22] VOIP-SOCKET DATA fd=26 (appState=mo)
+[2026-12-17 16:03:22] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-17 16:03:22] WS: listener da mo
+[2026-12-17 16:03:22] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-17 16:03:22] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-17 16:03:22] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-17 16:03:22] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-17 16:03:22] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-17 16:03:22] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-17 16:03:22] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-17 16:03:22] WS: ping moi 15000 ms
+[2026-12-17 16:03:22] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:22] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:22] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:22] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 4/7)
+[2026-12-17 16:03:22] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-17 16:03:22] VOIP-SOCKET drop fd=26 (rc=0, adopted con lai=0)
+[2026-12-17 16:03:22] WS: tim home shard VoIP (AUTHEN rong) — sang URL 5/7
+[2026-12-17 16:03:22] WS: thu URL 5/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws5-msg.chat.zalo.me:443 (path /?t=***2464&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-17 16:03:22] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-17 16:03:22] WS: socket VoIP da gan co (fd=26)
+[2026-12-17 16:03:22] VOIP-SOCKET adopt fd=26 (stream giu mo, adopted=1)
+[2026-12-17 16:03:22] WS: gui handshake: GET /?t=***2464&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,app.event.zalo.me,__zi,_zlang,zpsid,zpw_sek])
+[2026-12-17 16:03:22] VOIP-SOCKET DATA fd=26 (appState=mo)
+[2026-12-17 16:03:22] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-17 16:03:22] WS: listener da mo
+[2026-12-17 16:03:22] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-17 16:03:22] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-17 16:03:22] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-17 16:03:22] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-17 16:03:22] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-17 16:03:22] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-17 16:03:22] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-17 16:03:22] WS: ping moi 15000 ms
+[2026-12-17 16:03:22] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:22] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:22] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:22] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 5/7)
+[2026-12-17 16:03:22] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-17 16:03:22] VOIP-SOCKET drop fd=26 (rc=0, adopted con lai=0)
+[2026-12-17 16:03:22] WS: tim home shard VoIP (AUTHEN rong) — sang URL 6/7
+[2026-12-17 16:03:22] WS: thu URL 6/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws8-msg.chat.zalo.me:443 (path /?t=***2644&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-17 16:03:22] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-17 16:03:22] WS: socket VoIP da gan co (fd=26)
+[2026-12-17 16:03:22] VOIP-SOCKET adopt fd=26 (stream giu mo, adopted=1)
+[2026-12-17 16:03:22] WS: gui handshake: GET /?t=***2644&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,app.event.zalo.me,__zi,_zlang,zpsid,zpw_sek])
+[2026-12-17 16:03:22] VOIP-SOCKET DATA fd=26 (appState=mo)
+[2026-12-17 16:03:22] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-17 16:03:22] WS: listener da mo
+[2026-12-17 16:03:22] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-17 16:03:22] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-17 16:03:22] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-17 16:03:22] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-17 16:03:22] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-17 16:03:22] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-17 16:03:22] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-17 16:03:22] WS: ping moi 15000 ms
+[2026-12-17 16:03:22] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:22] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:22] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:22] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 6/7)
+[2026-12-17 16:03:22] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-17 16:03:22] VOIP-SOCKET drop fd=26 (rc=0, adopted con lai=0)
+[2026-12-17 16:03:22] WS: tim home shard VoIP (AUTHEN rong) — sang URL 7/7
+[2026-12-17 16:03:22] WS: thu URL 7/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***2803&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-17 16:03:22] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-17 16:03:22] WS: socket VoIP da gan co (fd=26)
+[2026-12-17 16:03:22] VOIP-SOCKET adopt fd=26 (stream giu mo, adopted=1)
+[2026-12-17 16:03:22] WS: gui handshake: GET /?t=***2803&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,app.event.zalo.me,__zi,_zlang,zpsid,zpw_sek])
+[2026-12-17 16:03:22] VOIP-SOCKET DATA fd=26 (appState=mo)
+[2026-12-17 16:03:22] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-17 16:03:22] WS: listener da mo
+[2026-12-17 16:03:22] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-17 16:03:22] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-17 16:03:22] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-17 16:03:22] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-17 16:03:22] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-17 16:03:22] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-17 16:03:22] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-17 16:03:22] WS: ping moi 15000 ms
+[2026-12-17 16:03:22] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:22] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:22] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-17 16:03:22] WS: het 1 vong tim home shard (7 shard, khong shard nao liet ke 604) — o lai shard hien tai (hanh vi 2.1.7)
+[2026-12-17 16:03:23] WS: recv v=1 cmd=610 subCmd=1
+[2026-12-17 16:03:23] WS: cmd 610 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-17 16:03:23] WS: recv v=1 cmd=611 subCmd=1
+[2026-12-17 16:03:23] WS: cmd 611 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-17 16:03:23] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-17 16:03:23] WS: pull offline cmd 603 subCmd 1 tra ve 1 control (cursor=(khong co), more=0)
+[2026-12-17 16:03:23] WS: control act_type=user_devices act=update_user_devices dang=rong keys=act_type,data,ts,act
+[2026-12-17 16:03:29] WS: recv v=1 cmd=621 subCmd=0
+[2026-12-17 16:03:29] WS: cmd 621 subCmd 0 chua xu ly — bo qua
+[2026-12-17 16:03:33] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-17 16:03:46] GIAO DIEN: che do toi BAT
+[2026-12-17 16:03:46] GIAO DIEN: che do toi TAT
+[2026-12-17 16:03:49] CACHE: da xoa 170132 byte (avatar + voice-cache + voice tam)
+[2026-12-17 16:03:53] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-17 16:03:53] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-17 16:04:08] NOTIFY: da dang (test, badge=1)
+[2026-12-17 16:04:08] NOTIFY: da nhan local notification (type=test, appState=0)
+[2026-12-17 16:04:08] NOTIFY: thong bao toi luc app dang mo (khong phai bam) — khong mo lai UI
+[2026-12-17 16:04:08] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-17 16:04:08] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=OK)
+[2026-12-17 16:04:09] AUDIO-BG: dung audio im lang (len foreground)
+[2026-12-17 16:04:09] NOTIFY: mo app — xoa badge (1)
+[2026-12-17 16:04:13] LIST: dong 0 ten='Nhóm ***3079' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 1 ten='Nhóm ***2635' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 2 ten='Nhóm ***1413' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 3 ten='Nhóm ***0757' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 4 ten='Nhóm ***8563' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 5 ten='Nhóm ***8028' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 6 ten='Nhóm ***9669' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 7 ten='Nhóm ***0502' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 8 ten='Nhóm ***5675' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 9 ten='Nhóm ***8572' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 10 ten='Nhóm ***8814' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 11 ten='Nhóm ***2009' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 12 ten='Nhóm ***5194' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 13 ten='Nhóm ***8795' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 14 ten='Nhóm ***8736' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 15 ten='Nhóm ***6786' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 16 ten='Nhóm ***9595' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 17 ten='Nhóm ***2725' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 18 ten='Nhóm ***8832' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 19 ten='Nhóm ***8783' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 20 ten='Nhóm ***2327' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 21 ten='Nhóm ***9662' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 22 ten='Nhóm ***6111' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 23 ten='Anna Huyền' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 24 ten='Bo Ben' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 25 ten='Cường - In Thiệp Cưới' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 26 ten='DOAN CHi CONG' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 27 ten='Huỳnh Ngọc Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 28 ten='Le Quanb' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 29 ten='Lkvf Shoppee' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 30 ten='Minh Vũ' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 31 ten='Nguyen Thanh Tam' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 32 ten='Nguyễn Bách Thông' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 33 ten='Nguyễn Thanh Lập' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 34 ten='Orrohome - Thảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 35 ten='Pham Văntuân' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 36 ten='Phuchaukr' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 37 ten='Piklab' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 38 ten='Quang An' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 39 ten='Quỳnh Như' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 40 ten='Shop đồ hàng không  Thế giới đồ hàng ko' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 41 ten='Silas' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 42 ten='Silas' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 43 ten='Tâm' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 44 ten='Tân' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 45 ten='Thanh Thuỷ' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 46 ten='Thạch Mai' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 47 ten='Thu Trang' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 48 ten='Thuỷ Ngô' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 49 ten='Trần Phương Cs V N P T' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 50 ten='Trúc Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 51 ten='Tuấn Sơn Mobile' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 52 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 53 ten='Đình Nghi' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:13] LIST: dong 54 ten='厂家直销 Phụ Kiện An Phát' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:16] CHAT: mo doan thread=***8563 ten='Nhóm ***8563' (uid minh=***0147)
+[2026-12-17 16:04:16] CHAT: hien thread=***8563 ten='Nhóm ***8563' soTin=0 tinDau=''
+[2026-12-17 16:04:16] WS: xin lich su cu (cmd 511) thread=***8563 reqId=req_6
+[2026-12-17 16:04:16] CHAT: mo hoi thoai xong sau 78ms — tong 0 tin, hien 0 tin gan nhat
+[2026-12-17 16:04:16] WS: recv v=1 cmd=511 subCmd=1
+[2026-12-17 16:04:16] WS: lich su cu nhom: 0 tin
+[2026-12-17 16:04:16] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***8563 (dang cho: 1)
+[2026-12-17 16:04:16] Chat: lich su cu da gop: 0 tin (thread ***8563, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 0 tin khong ro thread)
+[2026-12-17 16:04:16] WS: da nhan lich su cu: 0 tin (thread ***8563)
+[2026-12-17 16:04:21] LIST: dong 0 ten='Nhóm ***3079' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 1 ten='Nhóm ***2635' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 2 ten='Nhóm ***1413' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 3 ten='Nhóm ***0757' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 4 ten='Nhóm ***8563' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 5 ten='Nhóm ***8028' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 6 ten='Nhóm ***9669' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 7 ten='Nhóm ***0502' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 8 ten='Nhóm ***5675' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 9 ten='Nhóm ***8572' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 10 ten='Nhóm ***8814' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 11 ten='Nhóm ***2009' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 12 ten='Nhóm ***5194' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 13 ten='Nhóm ***8795' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 14 ten='Nhóm ***8736' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 15 ten='Nhóm ***6786' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 16 ten='Nhóm ***9595' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 17 ten='Nhóm ***2725' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 18 ten='Nhóm ***8832' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 19 ten='Nhóm ***8783' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 20 ten='Nhóm ***2327' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 21 ten='Nhóm ***9662' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 22 ten='Nhóm ***6111' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 23 ten='Anna Huyền' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 24 ten='Bo Ben' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 25 ten='Cường - In Thiệp Cưới' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 26 ten='DOAN CHi CONG' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 27 ten='Huỳnh Ngọc Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 28 ten='Le Quanb' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 29 ten='Lkvf Shoppee' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 30 ten='Minh Vũ' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 31 ten='Nguyen Thanh Tam' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 32 ten='Nguyễn Bách Thông' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 33 ten='Nguyễn Thanh Lập' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 34 ten='Orrohome - Thảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 35 ten='Pham Văntuân' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 36 ten='Phuchaukr' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 37 ten='Piklab' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 38 ten='Quang An' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 39 ten='Quỳnh Như' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 40 ten='Shop đồ hàng không  Thế giới đồ hàng ko' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 41 ten='Silas' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 42 ten='Silas' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 43 ten='Tâm' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 44 ten='Tân' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 45 ten='Thanh Thuỷ' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 46 ten='Thạch Mai' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 47 ten='Thu Trang' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 48 ten='Thuỷ Ngô' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 49 ten='Trần Phương Cs V N P T' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 50 ten='Trúc Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 51 ten='Tuấn Sơn Mobile' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 52 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 53 ten='Đình Nghi' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:21] LIST: dong 54 ten='厂家直销 Phụ Kiện An Phát' xemtruoc='<bo-xem-truoc>'
+[2026-12-17 16:04:23] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-17 16:04:23] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-17 16:04:25] CHAT: mo doan thread=***4049 ten='Silas' (uid minh=***0147)
+[2026-12-17 16:04:25] CHAT: hien thread=***4049 ten='Silas' soTin=0 tinDau=''
+[2026-12-17 16:04:25] WS: xin lich su cu (cmd 510) thread=***4049 reqId=req_7
+[2026-12-17 16:04:25] CHAT: mo hoi thoai xong sau 77ms — tong 0 tin, hien 0 tin gan nhat
+[2026-12-17 16:04:26] WS: recv v=1 cmd=510 subCmd=1
+[2026-12-17 16:04:26] WS: lich su cu 1-1: 0 tin
+[2026-12-17 16:04:26] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***4049 (dang cho: 1)
+[2026-12-17 16:04:26] Chat: lich su cu da gop: 0 tin (thread ***4049, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 0 tin khong ro thread)
+[2026-12-17 16:04:26] WS: da nhan lich su cu: 0 tin (thread ***4049)
+[2026-12-17 16:04:45] Gui tin: thread=***4049 nhom=khong dai=2
+[2026-12-17 16:04:45] CHAT: hien thread=***4049 ten='Silas' soTin=1 tinDau=':>'
+[2026-12-17 16:04:45] Gui tin: ok msgId=?
+[2026-12-17 16:04:45] WS: recv v=1 cmd=501 subCmd=0
+[2026-12-17 16:04:45] Nhan tin: 1 tin 1-1 (cmd 501) msgType=[0]
+[2026-12-17 16:04:45] CHAT: avatar hien thi (co URL, tu cache, uid thu 1 trong phien chat)
+[2026-12-17 16:04:48] WS: recv v=1 cmd=502 subCmd=0
+[2026-12-17 16:04:48] WS: cmd 502 subCmd 0 keys=encrypt,data,error_message,error_code dataKeys=groupMsgs,eesession,msgs,pageMsgs,groupSeens,clearUnreads,seens,more,delivereds
+[2026-12-17 16:04:53] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-17 16:04:53] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-17 16:04:53] Gui tin: thread=***4049 nhom=khong dai=2
+[2026-12-17 16:04:53] CHAT: hien thread=***4049 ten='Silas' soTin=2 tinDau=':>'
+[2026-12-17 16:04:53] Gui tin: ok msgId=?
+[2026-12-17 16:04:53] WS: recv v=1 cmd=501 subCmd=0
+[2026-12-17 16:04:53] Nhan tin: 1 tin 1-1 (cmd 501) msgType=[0]
+[2026-12-17 16:04:56] WS: recv v=1 cmd=502 subCmd=0
+[2026-12-17 16:04:56] WS: cmd 502 subCmd 0 keys=encrypt,data,error_message,error_code dataKeys=groupMsgs,eesession,msgs,pageMsgs,groupSeens,clearUnreads,seens,more,delivereds
+[2026-12-17 16:04:56] CALL: ghi nhan dang callId so/len9 cho cuoc hien tai (tong 1 dang)
+[2026-12-17 16:04:56] CALL: goi di thoai 1-1 -> Silas (***4049) dang=so/len9
+[2026-12-17 16:04:56] CALL: da mo man cuoc goi
+[2026-12-17 16:04:56] CALL: requestcall (401) callee=***4049 dang=so/len9 typeRequest=1
+[2026-12-17 16:04:57] CALL: requestcall OK: sessId=co servers=6 rtpIP=171.244.25.110:4200 rtcpIP=171.244.25.110:4200 keys=rtcpIP,id,settings,zrtc_config,protocol,showDebugInfo,rtpIP,ts,status,fromId,fec,servers,video,sessId,msg,changeZRTP,toId
+[2026-12-17 16:04:57] CALL: requestcall ids: fromId=co (u32=0x17d74fd5) toId=co (u32=0x0cad6748) sessLen=154
+[2026-12-17 16:04:57] CALL: requestcall cfg: protocol=3 changeZRTP={
+    enable = 0;
+    threshold = 5;
+} video={
+    enable = 1;
+} zrtc_config keys=[farEndAgc,srtpMode,audioNack,encodeFpsNormalThreshold,audioEchoLevel,vieSuspendBwKbit,voiceDetect,agcGain,lowMicMinLvl,vieEffectType,audioJitterMax,audioEchoCancellation,agcMode,vieHevcDecoder,audioGainControl,minAudioDelayMs,autoAgc,maxBitrate,FECTimeCheck,jitterOptimize,aecmInternalRouting,frameDropper,audioChannel,fallbackServers,maxDurCheckNoRecord,qpMax,vieHevcEncEnable,selectedServer,keyFrameIntervalMs,lossPkgRatePoor,appLog,vieFastStartPer,gccEarlyCall,bwProfiles,increaseBwStepByStep,increaseBwIntervalMs,hwVideoEncoder,dynamicDevice,agcMaxLevel,codecMaxFps,maxHeight,bweSendSideHighLoss,bweSendSideHighRttMs,srtpKey,autoAgcMaxGain,maxVideoDelayMs,gccAudioStartBitrate,startMicLevel,socketReset,numberAudioDeviceReset,vidBwHoldToInc,videoNack,audioVDLevel,audQualityEst,audioHwEngine,selectServer2Side,audioNoiseSuppression,audioEncodeWorker,hevcCoef,maxWidth,bweSendSideLowRttMs,audioHighPassFilter,audioVoiceDetection,vidBwHldToIncThreshold,audFECTP,maxFT,vieMaxDecodeTimeMs,h264Decoder,mobileNwMaxBitrate,newRating,audioBitrate,audioFastAccelarate,startupBitrate,opusComplex,lowMicMaxLvl,minVideoDelayMs,nwPipe,x264Preset,numSelectedServer,maxPacketSize,startAudioInConnecting,audioNSLevel,audioEchoRouting,gccMode,qpMin,vidBweMinResetMs,selectedServerNum,checkLevelNoRecord,aecForMobile,supportTCP,preConnectExpire,encodeMaxReset,minBitrate,durationCheckNoReportSec,audioDeviceLayer,poorSignalTime,audioEngine,gccSuspendVideoLowBitrate,maxAudioDelayMs,micSource,timebaseEncoding,decreaseBwIntervalMs,audioSampleRate,bweSendSideLowLoss,calcAudQuality,timeCheckNoRecord,cacheType,gccAudio,feedFpsToBwe,partnerIP,zone,turnOffCameraBadNw,checkLevelAudioDeviceReset,renderFpsLow] settings keys=[checkTimeOut,rangeRating,sizeEchoBeforeCall,periodEchoBeforeCall,voipFTimeWifi,p2pCheckPkgRec,p2pReNegotiate,congestThreshold,voipFTime3G,rangeRemoteRating,logDebug,supportDetectCongestion,echoLossThreshold,dynamicFptime,p2p,dynamicBitrate,supportResumeCall,ping,voipResetTime,checkPkgRec,echoLossIncallThreshold,fromNoti,rangeRtt,supportCallBusy,checkPkgSent,traceroute]
+[2026-12-17 16:04:57] CALL: zrtc_config: forceTCP=- supportTCP=2 protocol=- useTCP=- tcpPort=- enableTCP=- enableTcp=- enableChangeZRTP=-
+[2026-12-17 16:04:57] ZRTC: join params dang=so/len9 callIdSo=co sessLen=154 callee=NO video=NO
+[2026-12-17 16:04:57] ZRTC: dang noi relay (7 candidates, goi di, thoai) dang=so/len9
+[2026-12-17 16:04:57] ZRTC: bat dau noi (6 candidates, thoai, timeout 4000ms)
+[2026-12-17 16:04:57] CALL-RAW: goi tho #1 kind=1 transport=udp candidate=0 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=1 la=0
+[2026-12-17 16:04:57] ZRTC: da noi relay (udp candidate 0/6 171.244.25.110:4200, sau join 34ms, resCode loi 0 x0, localUdpPort=57920 publicP2P=KHONG)
+[2026-12-17 16:04:57] ZRTC: VIDEO duong truyen 2.3.22 ‚Äî chot relay candidate 0/6 (udp), dong transport con lai ngay
+[2026-12-17 16:04:57] CALL: ZRTC DA NOI (udp) candidate=0/6 relayDaChon=co dang=so/len9 sauInvite=-1ms prejoinLuot=0 localUdpPort=57920 publicP2P=KHONG
+[2026-12-17 16:04:57] CALL: request (416) invite callee=***4049 dang=so/len9 session=co
+[2026-12-17 16:04:57] CALL-RAW: goi tho #2 kind=1 transport=udp candidate=0 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=2 la=0
+[2026-12-17 16:04:57] CALL-RAW: goi tho #3 kind=1 transport=udp candidate=0 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=3 la=0
+[2026-12-17 16:04:57] CALL-RAW: goi tho #4 kind=1 transport=udp candidate=4 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=4 la=0
+[2026-12-17 16:04:57] CALL-RAW: goi tho #5 kind=1 transport=udp candidate=4 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=5 la=0
+[2026-12-17 16:04:57] CALL: invite OK — doi phuong dang do chuong (cho voip answer/reject, toi da 45s)
+[2026-12-17 16:04:58] WS: recv v=1 cmd=502 subCmd=0
+[2026-12-17 16:04:58] WS: cmd 502 subCmd 0 keys=encrypt,data,error_message,error_code dataKeys=groupMsgs,eesession,msgs,pageMsgs,groupSeens,clearUnreads,seens,more,delivereds
+[2026-12-17 16:04:58] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-17 16:04:58] LP: voip act=ring_ring ts=***8298 tuoi=0s params=co uidN=co
+[2026-12-17 16:04:58] LP: poll #113 ok kieu=30 lastActionId=***0104 qs={14:***2891,17:***5440,18:***5440,19:***8474,20:***6112,4:***0104,5:***2891,603_0:***2891,603_1:***2891,604_0:***2891} controls=1 voip=1 khac={}
+[2026-12-17 16:04:58] WS: control act_type=voip act=ring_ring dang=so/len9 keys=act_type,act,data
+[2026-12-17 16:04:58] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-17 16:04:58] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-17 16:04:58] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-17 16:04:58] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-17 16:04:58] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-17 16:04:58] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-17 16:04:58] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-17 16:04:58] CALL WS: voip act=ring_ring caller=co nhom=khong dang=so/len9 video=NO
+[2026-12-17 16:04:58] CALL WS: nhan act=ring_ring dang=so/len9 nhom=khong
+[2026-12-17 16:04:58] CALL WS: ring_ring ve duoc (dang=so/len9) — WS dang song luc nay; answer cung ve duoc qua duong WS nay
+[2026-12-17 16:05:00] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-17 16:05:00] WS: control act_type=voip act=answer dang=so/len9 keys=act_type,act,data
+[2026-12-17 16:05:00] CALL: phan biet thoai/video [WS] ext.callType params=0 top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=YES -> chot THOAI theo extendData.callType=0(khong bang chung video chac khac)
+[2026-12-17 16:05:00] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-17 16:05:00] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-17 16:05:00] CALL-DIAG [WS] extendData params{jsonstr{callType=0,fromNoti=1,gccAudio=0,gccMode=0,gccSVLR=0,negoVidQual=1,newZrtc=1,p2p=arr[7],packetMode=2,platform=1,sP2P=0,select2side=0,serverAddr=arr[1],spTcp=0,srtcp=0,srtpMode=0,supportCallBusy=1,supportHevcDecode=4,tpType=0,uptime=5028,video=codec}} top{-}
+[2026-12-17 16:05:00] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-17 16:05:00] CALL-DIAG [WS] invite-flags supportCallBusy params=1 top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-17 16:05:00] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo extendData.callType=0(khong bang chung video chac khac))
+[2026-12-17 16:05:00] CALL WS: voip act=answer caller=co nhom=khong dang=so/len9 video=NO
+[2026-12-17 16:05:00] CALL WS: nhan act=answer dang=so/len9 nhom=khong
+[2026-12-17 16:05:00] CALL: answer that dang=so/len9 status=0 khoaData=ts,uidN,params,status,uidFrom,callId,codec
+[2026-12-17 16:05:00] CALL: doi phuong DA NGHE (dang=so/len9) — gui answerack, bat audio (ZRTC da noi tu truoc invite)
+[2026-12-17 16:05:00] CALL: answerack (408) callee=***4049 dang=so/len9
+[2026-12-17 16:05:00] CALL-VIDEO: gui conf isOnCam=0 isOnMic=1 (dang=so/len9)
+[2026-12-17 16:05:00] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-17 16:05:00] WS: control act_type=voip act=mute_audio dang=so/len9 keys=act_type,act,data
+[2026-12-17 16:05:00] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-17 16:05:00] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-17 16:05:00] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-17 16:05:00] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-17 16:05:00] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-17 16:05:00] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-17 16:05:00] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-17 16:05:00] CALL WS: voip act=mute_audio caller=co nhom=khong dang=so/len9 video=NO
+[2026-12-17 16:05:01] CALL-RAW: goi tho #30 kind=2 transport=udp candidate=0 len=37 PT=112 audioTho=1 videoTho=0 rtcpTho=0 controlTho=29 la=0
+[2026-12-17 16:05:01] CALL-MEDIA: goi audio dau tien len=36 byte0=0x80 PT=112
+[2026-12-17 16:05:01] CALL-MEDIA: nhan audio RTP dau tien tu doi phuong
+[2026-12-17 16:05:01] LP: voip act=answer ts=***8300 tuoi=1s params=co uidN=co
+[2026-12-17 16:05:01] LP: voip act=mute_audio ts=***8301 tuoi=0s params=co uidN=co
+[2026-12-17 16:05:01] LP: poll #116 ok kieu=30 lastActionId=***0104 qs={14:***2891,17:***5440,18:***5440,19:***8474,20:***8677,4:***0104,5:***2891,603_0:***2891,603_1:***2891,604_0:***2891} controls=2 voip=2 khac={}
+[2026-12-17 16:05:01] CALL-AUDIO: jitter buffer RESYNC — goi ve vuot truoc 17, nhay toi seq=27643
+[2026-12-17 16:05:01] CALL-AUDIO: jitter buffer RESYNC — goi ve vuot truoc 17, nhay toi seq=27660
+[2026-12-17 16:05:01] CALL-AUDIO: da chay (VoiceProcessingIO 16kHz mono, Opus 24kbps, ssrc=13912388)
+[2026-12-17 16:05:01] ZRTC: setVideoEnabled=0 (control media-state/video gui ngay)
+[2026-12-17 16:05:01] CALL-MEDIA: audio da bat (thoai)
+[2026-12-17 16:05:01] CALL-AUDIO: mic render chay (inNumberFrames=256/lan goi)
+[2026-12-17 16:05:01] AUDIO-BG: khong bat som (congTac=BAT, dangGoi=co, dangPhat=khong)
+[2026-12-17 16:05:01] CALL: answerack OK: 
+[2026-12-17 16:05:01] CALL WS: nhan act=mute_audio dang=so/len9 nhom=khong
+[2026-12-17 16:05:01] CALL: voip act=mute_audio chua xu ly (dang=so/len9) khoaData=ts,uidN,params,status,uidFrom,callId,codec — chi log
+[2026-12-17 16:05:01] CALL-MEDIA: gui audio RTP dau tien len relay
+[2026-12-17 16:05:01] CALL-VIDEO: conf tra error_code=0
+[2026-12-17 16:05:02] ZRTC: setVideoEnabled=0 (control media-state/video gui ngay)
+[2026-12-17 16:05:03] CALL-MEDIA: thong ke audio tx=99 rx=140 PHAT=100 mic=124 (loi mic 0) underrun=0 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 45.3 MB | tho raw=181 audioTho=140 videoTho=0 rtcpTho=0 controlTho=39 la=2 PTcuoi=112 (dang=so/len9)
+[2026-12-17 16:05:04] CALL-AUDIO: loa ngoai BAT
+[2026-12-17 16:05:05] CALL-MEDIA: thong ke audio tx=199 rx=243 PHAT=200 mic=249 (loi mic 0) underrun=0 renderLoi=0 jbGap=8 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 45.4 MB | tho raw=290 audioTho=243 videoTho=0 rtcpTho=0 controlTho=43 la=4 PTcuoi=112 (dang=so/len9)
+[2026-12-17 16:05:06] CALL-AUDIO: loa ngoai TAT
+[2026-12-17 16:05:06] CALL-AUDIO: mic TAT
+[2026-12-17 16:05:07] CALL-MEDIA: thong ke audio tx=243 rx=342 PHAT=300 mic=374 (loi mic 0) underrun=0 renderLoi=0 jbGap=7 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 45.4 MB | tho raw=397 audioTho=342 videoTho=0 rtcpTho=2 controlTho=47 la=6 PTcuoi=112 (dang=so/len9)
+[2026-12-17 16:05:08] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-17 16:05:08] WS: control act_type=voip act=mute_audio dang=so/len9 keys=act_type,act,data
+[2026-12-17 16:05:08] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-17 16:05:08] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-17 16:05:08] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-17 16:05:08] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-17 16:05:08] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-17 16:05:08] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-17 16:05:08] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-17 16:05:08] CALL WS: voip act=mute_audio caller=co nhom=khong dang=so/len9 video=NO
+[2026-12-17 16:05:08] CALL WS: nhan act=mute_audio dang=so/len9 nhom=khong
+[2026-12-17 16:05:08] CALL: voip act=mute_audio chua xu ly (dang=so/len9) khoaData=ts,uidN,params,status,uidFrom,callId,codec — chi log
+[2026-12-17 16:05:08] LP: voip act=mute_audio ts=***8308 tuoi=0s params=co uidN=co
+[2026-12-17 16:05:08] LP: poll #125 ok kieu=30 lastActionId=***0104 qs={14:***2891,17:***5440,18:***5440,19:***8474,20:***8665,4:***0104,5:***2891,603_0:***2891,603_1:***2891,604_0:***2891} controls=1 voip=1 khac={}
+[2026-12-17 16:05:09] CALL-VIDEO: Long bam BAT video (isVideo=0 videoOn=0 peerVideoOn=0)
+[2026-12-17 16:05:09] ZRTC: setVideoEnabled=1 (control media-state/video gui ngay)
+[2026-12-17 16:05:09] CALL-VIDEO: decoder san sang (OpenH264)
+[2026-12-17 16:05:09] CALL-VIDEO: SSRC that da gan (video-send=***2199, audio=13912388) — PLI/FIR se dung video SSRC nay
+[2026-12-17 16:05:09] CALL-VIDEO: gui conf isOnCam=1 isOnMic=0 (dang=so/len9)
+[2026-12-17 16:05:09] CALL-VIDEO: conf tra error_code=0
+[2026-12-17 16:05:09] CALL-MEDIA: thong ke audio tx=243 rx=442 PHAT=400 mic=499 (loi mic 0) underrun=0 renderLoi=0 jbGap=7 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 49.4 MB | tho raw=507 audioTho=442 videoTho=0 rtcpTho=3 controlTho=54 la=8 PTcuoi=112 (dang=so/len9)
+[2026-12-17 16:05:09] VIDEO VE: 0 goi (PT97=0 PT98=0 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=0 M=0 E=0 / AnnexB tho=0 goi, stream NAL=0 (type0-noi=0) / lech seq 0 lan (mat ~0 goi, trung 0) / dua vao decoder 0 NAL (SPS=0 PPS=0 IDR=0 P=0 khac=0) / loi giai=0 (DecodeFrame2 gan nhat=0)
+[2026-12-17 16:05:09] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {} PT98 {} | FU-type {} | mau PT97 len=0 [] | mau PT98 len=0 [] | mau PT97-type0 len=0 []
+[2026-12-17 16:05:09] VIDEO DI: da gui IDR lan cuoi cach day -1.0s (encode 0 khung, gui 0 khung / 0 goi / 0 byte; IDR=0, SPS=0, PPS=0)
+[2026-12-17 16:05:09] AUDIO-BG: khong bat som (congTac=BAT, dangGoi=co, dangPhat=khong)
+[2026-12-17 16:05:10] CALL-VIDEO-SEND: camera truoc da chay (crop 9:16 doc, ~10fps)
+[2026-12-17 16:05:10] CALL-VIDEO-SEND: khung camera 640x480 huong=doc
+[2026-12-17 16:05:10] VIDEO DI: 360x640 9:16 (upscale tu 270x480 crop 640x480)
+[2026-12-17 16:05:10] VIDEO DI: da gui SPS/PPS/IDR dau tien (SSRC=***2199, PT=98) — peer co du lieu de bat dau giai ma
+[2026-12-17 16:05:11] CALL-MEDIA: thong ke audio tx=243 rx=542 PHAT=500 mic=624 (loi mic 0) underrun=0 renderLoi=0 jbGap=7 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 60.9 MB | tho raw=614 audioTho=542 videoTho=0 rtcpTho=4 controlTho=58 la=10 PTcuoi=112 (dang=so/len9)
+[2026-12-17 16:05:11] VIDEO VE: 0 goi (PT97=0 PT98=0 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=0 M=0 E=0 / AnnexB tho=0 goi, stream NAL=0 (type0-noi=0) / lech seq 0 lan (mat ~0 goi, trung 0) / dua vao decoder 0 NAL (SPS=0 PPS=0 IDR=0 P=0 khac=0) / loi giai=0 (DecodeFrame2 gan nhat=0)
+[2026-12-17 16:05:11] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {} PT98 {} | FU-type {} | mau PT97 len=0 [] | mau PT98 len=0 [] | mau PT97-type0 len=0 []
+[2026-12-17 16:05:11] VIDEO DI: da gui IDR lan cuoi cach day 1.4s (encode 10 khung, gui 9 khung / 55 goi / 55733 byte; IDR=1, SPS=1, PPS=1)
+[2026-12-17 16:05:13] CALL-MEDIA: thong ke audio tx=243 rx=642 PHAT=600 mic=749 (loi mic 0) underrun=0 renderLoi=0 jbGap=7 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 60.4 MB | tho raw=720 audioTho=642 videoTho=0 rtcpTho=4 controlTho=62 la=12 PTcuoi=112 (dang=so/len9)
+[2026-12-17 16:05:13] VIDEO VE: 0 goi (PT97=0 PT98=0 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=0 M=0 E=0 / AnnexB tho=0 goi, stream NAL=0 (type0-noi=0) / lech seq 0 lan (mat ~0 goi, trung 0) / dua vao decoder 0 NAL (SPS=0 PPS=0 IDR=0 P=0 khac=0) / loi giai=0 (DecodeFrame2 gan nhat=0)
+[2026-12-17 16:05:13] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {} PT98 {} | FU-type {} | mau PT97 len=0 [] | mau PT98 len=0 [] | mau PT97-type0 len=0 []
+[2026-12-17 16:05:13] VIDEO DI: da gui IDR lan cuoi cach day 0.3s (encode 23 khung, gui 22 khung / 123 goi / 127806 byte; IDR=2, SPS=2, PPS=2)
+[2026-12-17 16:05:15] CALL-MEDIA: thong ke audio tx=243 rx=741 PHAT=700 mic=874 (loi mic 0) underrun=8 renderLoi=0 jbGap=7 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 60.4 MB | tho raw=827 audioTho=741 videoTho=0 rtcpTho=6 controlTho=66 la=14 PTcuoi=112 (dang=so/len9)
+[2026-12-17 16:05:15] VIDEO VE: 0 goi (PT97=0 PT98=0 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=0 M=0 E=0 / AnnexB tho=0 goi, stream NAL=0 (type0-noi=0) / lech seq 0 lan (mat ~0 goi, trung 0) / dua vao decoder 0 NAL (SPS=0 PPS=0 IDR=0 P=0 khac=0) / loi giai=0 (DecodeFrame2 gan nhat=0)
+[2026-12-17 16:05:15] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {} PT98 {} | FU-type {} | mau PT97 len=0 [] | mau PT98 len=0 [] | mau PT97-type0 len=0 []
+[2026-12-17 16:05:15] VIDEO DI: da gui IDR lan cuoi cach day 1.8s (encode 37 khung, gui 35 khung / 182 goi / 189080 byte; IDR=3, SPS=3, PPS=3)
+[2026-12-17 16:05:16] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-17 16:05:16] WS: control act_type=voip act=end_call dang=so/len9 keys=act_type,act,data
+[2026-12-17 16:05:16] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-17 16:05:16] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-17 16:05:16] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-17 16:05:16] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-17 16:05:16] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-17 16:05:16] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-17 16:05:16] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-17 16:05:16] CALL WS: voip act=end_call caller=co nhom=khong dang=so/len9 video=NO
+[2026-12-17 16:05:16] CALL WS: nhan act=end_call dang=so/len9 nhom=khong
+[2026-12-17 16:05:16] CALL: doi phuong ket thuc (act=end_call) dang=so/len9 trangThai=active daNghe=15.5s khoaData=ts,uidN,params,status,uidFrom,callId,codec — ghi logendcall status=3
+[2026-12-17 16:05:16] CALL: logendcall (406) lan 1 dang=so/len9 status=3 role=1 duration=0s
+[2026-12-17 16:05:16] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-17 16:05:16] WS: control act_type=voip act=mute_audio dang=so/len9 keys=act_type,act,data
+[2026-12-17 16:05:16] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-17 16:05:16] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-17 16:05:16] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-17 16:05:16] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-17 16:05:16] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-17 16:05:16] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-17 16:05:16] CALL: xem truoc cuoc goi: 'Cuộc gọi video đi — 15 giây' (thread=***4049 video=YES di daNghe=YES 15s)
+[2026-12-17 16:05:16] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-17 16:05:16] CALL WS: voip act=mute_audio caller=co nhom=khong dang=so/len9 video=NO
+[2026-12-17 16:05:16] WS: recv v=1 cmd=502 subCmd=0
+[2026-12-17 16:05:16] WS: cmd 502 subCmd 0 keys=encrypt,data,error_message,error_code dataKeys=groupMsgs,eesession,msgs,pageMsgs,groupSeens,clearUnreads,seens,more,delivereds
+[2026-12-17 16:05:16] CALL-VIDEO-SEND: da dung (encode 39 khung, gui 37 khung / 190 goi / 198629 byte; IDR=3, SPS=3, PPS=3, IDR cuoi cach day 2.2s)
+[2026-12-17 16:05:16] LP: voip act=mute_audio ts=***8316 tuoi=0s params=co uidN=co
+[2026-12-17 16:05:16] LP: voip act=end_call ts=***8316 tuoi=0s params=co uidN=co
+[2026-12-17 16:05:16] LP: voip cancel FRESH -> xu ly goi nho (dang=so/len9 act=end_call tuoi=0s)
+[2026-12-17 16:05:16] LP: poll #134 ok kieu=30 lastActionId=***0104 qs={14:***2891,17:***5440,18:***5440,19:***8474,20:***9879,4:***0104,5:***2891,603_0:***2891,603_1:***2891,604_0:***2891} controls=2 voip=2 khac={}
+[2026-12-17 16:05:16] CALL-VIDEO-SEND: da dung (encode 39 khung, gui 37 khung / 190 goi / 198629 byte; IDR=3, SPS=3, PPS=3, IDR cuoi cach day 2.4s)
+[2026-12-17 16:05:16] CALL: da reset trang thai goi (media/ZRTC/timer/watchdog da dung; man se dong sau 2.5s) — cuoc sau bat dau sach
+[2026-12-17 16:05:16] CALL: ket thuc (goi di) dang=so/len9 ly do=end_call | media: tx=243 rx=745 PHAT=718 mic=897 (loi mic 0) video ve 0 goi / giai 0 khung | tho raw=832 audioTho=745 videoTho=0 rtcpTho=6 PTcuoi=112
+[2026-12-17 16:05:16] CALL WS: nhan act=mute_audio dang=so/len9 nhom=khong
+[2026-12-17 16:05:16] CALL: voip act=mute_audio chua xu ly (dang=so/len9) khoaData=ts,uidN,params,status,uidFrom,callId,codec — chi log
+[2026-12-17 16:05:16] CALL: logendcall dang=so/len9 OK (lan 1)
+[2026-12-17 16:05:16] CALL WS: nhan act=end_call dang=so/len9 nhom=khong
+[2026-12-17 16:05:16] CALL: act=end_call cho cuoc da ket thuc (dang=so/len9) — bo qua (tranh xu ly trung)
+[2026-12-17 16:05:19] CALL: da dong man cuoc goi
+[2026-12-17 16:05:19] DONATE: hien QR ung ho sau cuoc goi thanh cong 15s
+[2026-12-17 16:05:23] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-17 16:05:23] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-17 16:05:29] DONATE: Khong nhac nua
+[2026-12-17 16:05:31] CALL: ghi nhan dang callId so/len10 cho cuoc hien tai (tong 1 dang)
+[2026-12-17 16:05:31] CALL: goi di VIDEO 1-1 -> Silas (***4049) dang=so/len10
+[2026-12-17 16:05:31] CALL: da mo man cuoc goi
+[2026-12-17 16:05:31] CALL: requestcall (401) callee=***4049 dang=so/len10 typeRequest=3
+[2026-12-17 16:05:31] CALL: requestcall OK: sessId=co servers=5 rtpIP=171.244.128.58:4200 rtcpIP=171.244.128.58:4200 keys=rtcpIP,id,settings,zrtc_config,protocol,showDebugInfo,rtpIP,ts,status,fromId,fec,servers,video,sessId,msg,changeZRTP,toId
+[2026-12-17 16:05:31] CALL: requestcall ids: fromId=co (u32=0x17d74fd5) toId=co (u32=0x0cad6748) sessLen=154
+[2026-12-17 16:05:31] CALL: requestcall cfg: protocol=3 changeZRTP={
+    enable = 0;
+    threshold = 5;
+} video={
+    enable = 1;
+} zrtc_config keys=[farEndAgc,srtpMode,audioNack,encodeFpsNormalThreshold,audioEchoLevel,vieSuspendBwKbit,voiceDetect,agcGain,lowMicMinLvl,vieEffectType,audioJitterMax,audioEchoCancellation,agcMode,vieHevcDecoder,audioGainControl,minAudioDelayMs,autoAgc,maxBitrate,FECTimeCheck,jitterOptimize,aecmInternalRouting,frameDropper,audioChannel,fallbackServers,maxDurCheckNoRecord,qpMax,vieHevcEncEnable,selectedServer,keyFrameIntervalMs,lossPkgRatePoor,appLog,vieFastStartPer,gccEarlyCall,bwProfiles,increaseBwStepByStep,increaseBwIntervalMs,hwVideoEncoder,dynamicDevice,agcMaxLevel,codecMaxFps,maxHeight,bweSendSideHighLoss,bweSendSideHighRttMs,srtpKey,autoAgcMaxGain,maxVideoDelayMs,gccAudioStartBitrate,startMicLevel,socketReset,numberAudioDeviceReset,vidBwHoldToInc,videoNack,audioVDLevel,audQualityEst,audioHwEngine,selectServer2Side,audioNoiseSuppression,audioEncodeWorker,hevcCoef,maxWidth,bweSendSideLowRttMs,audioHighPassFilter,audioVoiceDetection,vidBwHldToIncThreshold,audFECTP,maxFT,vieMaxDecodeTimeMs,h264Decoder,mobileNwMaxBitrate,newRating,audioBitrate,audioFastAccelarate,startupBitrate,opusComplex,lowMicMaxLvl,minVideoDelayMs,nwPipe,x264Preset,numSelectedServer,maxPacketSize,startAudioInConnecting,audioNSLevel,audioEchoRouting,gccMode,qpMin,vidBweMinResetMs,selectedServerNum,checkLevelNoRecord,aecForMobile,supportTCP,preConnectExpire,encodeMaxReset,minBitrate,durationCheckNoReportSec,audioDeviceLayer,poorSignalTime,audioEngine,gccSuspendVideoLowBitrate,maxAudioDelayMs,micSource,timebaseEncoding,decreaseBwIntervalMs,audioSampleRate,bweSendSideLowLoss,calcAudQuality,timeCheckNoRecord,cacheType,gccAudio,feedFpsToBwe,partnerIP,zone,turnOffCameraBadNw,checkLevelAudioDeviceReset,renderFpsLow] settings keys=[checkTimeOut,rangeRating,sizeEchoBeforeCall,periodEchoBeforeCall,voipFTimeWifi,p2pCheckPkgRec,p2pReNegotiate,congestThreshold,voipFTime3G,rangeRemoteRating,logDebug,supportDetectCongestion,echoLossThreshold,dynamicFptime,p2p,dynamicBitrate,supportResumeCall,ping,voipResetTime,checkPkgRec,echoLossIncallThreshold,fromNoti,rangeRtt,supportCallBusy,checkPkgSent,traceroute]
+[2026-12-17 16:05:31] CALL: zrtc_config: forceTCP=- supportTCP=2 protocol=- useTCP=- tcpPort=- enableTCP=- enableTcp=- enableChangeZRTP=-
+[2026-12-17 16:05:31] ZRTC: join params dang=so/len10 callIdSo=co sessLen=154 callee=NO video=YES
+[2026-12-17 16:05:31] ZRTC: dang noi relay (6 candidates, goi di, video) dang=so/len10
+[2026-12-17 16:05:31] ZRTC: bat dau noi (5 candidates, video, timeout 4000ms)
+[2026-12-17 16:05:31] CALL-RAW: goi tho #1 kind=1 transport=udp candidate=3 len=55 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=1 la=0
+[2026-12-17 16:05:31] ZRTC: da noi relay (udp candidate 3/5 202.83.3.20:4200, sau join 15ms, resCode loi 0 x0, localUdpPort=65355 publicP2P=co)
+[2026-12-17 16:05:31] ZRTC: VIDEO duong truyen 2.3.22 ‚Äî chot relay candidate 3/5 (udp), dong transport con lai ngay
+[2026-12-17 16:05:31] CALL: ZRTC DA NOI (udp) candidate=3/5 relayDaChon=co dang=so/len10 sauInvite=-1ms prejoinLuot=0 localUdpPort=65355 publicP2P=co
+[2026-12-17 16:05:31] CALL: request (416) invite callee=***4049 dang=so/len10 session=co
+[2026-12-17 16:05:31] CALL-RAW: goi tho #2 kind=1 transport=udp candidate=3 len=55 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=2 la=0
+[2026-12-17 16:05:31] CALL-RAW: goi tho #3 kind=1 transport=udp candidate=3 len=55 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=3 la=0
+[2026-12-17 16:05:31] CALL-RAW: goi tho #4 kind=6 transport=udp candidate=3 len=25 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=4 la=0
+[2026-12-17 16:05:31] CALL-RAW: goi tho #5 kind=6 transport=udp candidate=3 len=25 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=5 la=0
+[2026-12-17 16:05:31] CALL: invite OK — doi phuong dang do chuong (cho voip answer/reject, toi da 45s)
+[2026-12-17 16:05:32] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-17 16:05:32] WS: control act_type=voip act=ring_ring dang=so/len10 keys=act_type,act,data
+[2026-12-17 16:05:32] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-17 16:05:32] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-17 16:05:32] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-17 16:05:32] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-17 16:05:32] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-17 16:05:32] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-17 16:05:32] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-17 16:05:32] CALL WS: voip act=ring_ring caller=co nhom=khong dang=so/len10 video=NO
+[2026-12-17 16:05:32] CALL WS: nhan act=ring_ring dang=so/len10 nhom=khong
+[2026-12-17 16:05:32] CALL WS: ring_ring ve duoc (dang=so/len10) — WS dang song luc nay; answer cung ve duoc qua duong WS nay
+[2026-12-17 16:05:32] LP: voip act=ring_ring ts=***8332 tuoi=0s params=co uidN=co
+[2026-12-17 16:05:32] LP: poll #153 ok kieu=30 lastActionId=***0104 qs={14:***2891,17:***5440,18:***5440,19:***8474,20:***3285,4:***0104,5:***2891,603_0:***2891,603_1:***2891,604_0:***2891} controls=1 voip=1 khac={}
+[2026-12-17 16:05:35] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-17 16:05:35] WS: control act_type=voip act=answer dang=so/len10 keys=act_type,act,data
+[2026-12-17 16:05:35] CALL: phan biet thoai/video [WS] ext.callType params=1 top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=YES -> chot VIDEO theo extendData.callType=1
+[2026-12-17 16:05:35] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-17 16:05:35] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-17 16:05:35] CALL-DIAG [WS] extendData params{jsonstr{callType=1,fromNoti=0,gccAudio=0,gccMode=0,gccSVLR=0,negoVidQual=1,newZrtc=1,p2p=arr[7],packetMode=2,platform=1,sP2P=0,select2side=0,serverAddr=arr[1],spTcp=0,srtcp=0,srtpMode=0,supportCallBusy=1,supportHevcDecode=4,tpType=0,uptime=5061,video=codec}} top{-}
+[2026-12-17 16:05:35] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-17 16:05:35] CALL-DIAG [WS] invite-flags supportCallBusy params=1 top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-17 16:05:35] CALL: duong truyen chot LUONG VIDEO duong 2.3.22 (strongVideo=YES, theo extendData.callType=1)
+[2026-12-17 16:05:35] CALL WS: voip act=answer caller=co nhom=khong dang=so/len10 video=YES
+[2026-12-17 16:05:35] CALL WS: nhan act=answer dang=so/len10 nhom=khong
+[2026-12-17 16:05:35] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-17 16:05:35] CALL: answer that dang=so/len10 status=0 khoaData=ts,uidN,params,status,uidFrom,callId,codec
+[2026-12-17 16:05:35] CALL: doi phuong DA NGHE (dang=so/len10) — gui answerack, bat audio (ZRTC da noi tu truoc invite)
+[2026-12-17 16:05:35] CALL: answerack (408) callee=***4049 dang=so/len10
+[2026-12-17 16:05:35] WS: control act_type=voip act=onoff_camera dang=so/len10 keys=act_type,act,data
+[2026-12-17 16:05:35] CALL-VIDEO: gui conf isOnCam=0 isOnMic=1 (dang=so/len10)
+[2026-12-17 16:05:35] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-17 16:05:35] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-17 16:05:35] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-17 16:05:35] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-17 16:05:35] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-17 16:05:35] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-17 16:05:35] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-17 16:05:35] CALL WS: voip act=onoff_camera caller=co nhom=khong dang=so/len10 video=NO
+[2026-12-17 16:05:35] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-17 16:05:35] WS: control act_type=voip act=onoff_camera dang=so/len10 keys=act_type,act,data
+[2026-12-17 16:05:35] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-17 16:05:35] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-17 16:05:35] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-17 16:05:35] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-17 16:05:35] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-17 16:05:35] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-17 16:05:35] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-17 16:05:35] CALL WS: voip act=onoff_camera caller=co nhom=khong dang=so/len10 video=NO
+[2026-12-17 16:05:35] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-17 16:05:35] WS: control act_type=voip act=mute_audio dang=so/len10 keys=act_type,act,data
+[2026-12-17 16:05:35] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-17 16:05:35] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-17 16:05:35] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-17 16:05:35] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-17 16:05:35] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-17 16:05:35] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-17 16:05:35] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-17 16:05:35] CALL WS: voip act=mute_audio caller=co nhom=khong dang=so/len10 video=NO
+[2026-12-17 16:05:35] CALL-RAW: goi tho #34 kind=2 transport=udp candidate=3 len=38 PT=112 audioTho=1 videoTho=0 rtcpTho=0 controlTho=31 la=2
+[2026-12-17 16:05:35] CALL-MEDIA: nhan audio RTP dau tien tu doi phuong
+[2026-12-17 16:05:35] CALL-AUDIO: da chay (VoiceProcessingIO 16kHz mono, Opus 24kbps, ssrc=***7402)
+[2026-12-17 16:05:35] ZRTC: setVideoEnabled=1 (control media-state/video gui ngay)
+[2026-12-17 16:05:35] CALL-VIDEO: decoder san sang (OpenH264)
+[2026-12-17 16:05:35] CALL-VIDEO: SSRC that da gan (video-send=***5843, audio=***7402) — PLI/FIR se dung video SSRC nay
+[2026-12-17 16:05:35] CALL-AUDIO: mic render chay (inNumberFrames=256/lan goi)
+[2026-12-17 16:05:35] CALL-MEDIA: audio da bat (thoai + xem/gui video)
+[2026-12-17 16:05:35] CALL-MEDIA: gui audio RTP dau tien len relay
+[2026-12-17 16:05:35] CALL WS: nhan act=onoff_camera dang=so/len10 nhom=khong
+[2026-12-17 16:05:36] CALL: voip act=onoff_camera chua xu ly (dang=so/len10) khoaData=ts,uidN,params,status,uidFrom,callId,codec — chi log
+[2026-12-17 16:05:36] CALL: answerack OK: 
+[2026-12-17 16:05:36] CALL WS: nhan act=onoff_camera dang=so/len10 nhom=khong
+[2026-12-17 16:05:36] CALL: voip act=onoff_camera chua xu ly (dang=so/len10) khoaData=ts,uidN,params,status,uidFrom,callId,codec — chi log
+[2026-12-17 16:05:36] CALL WS: nhan act=mute_audio dang=so/len10 nhom=khong
+[2026-12-17 16:05:36] CALL: voip act=mute_audio chua xu ly (dang=so/len10) khoaData=ts,uidN,params,status,uidFrom,callId,codec — chi log
+[2026-12-17 16:05:36] CALL-VIDEO: conf tra error_code=0
+[2026-12-17 16:05:36] LP: voip act=onoff_camera ts=***8335 tuoi=1s params=co uidN=co
+[2026-12-17 16:05:36] LP: voip act=answer ts=***8335 tuoi=1s params=co uidN=co
+[2026-12-17 16:05:36] LP: voip act=onoff_camera ts=***8336 tuoi=0s params=co uidN=co
+[2026-12-17 16:05:36] LP: voip act=mute_audio ts=***8336 tuoi=0s params=co uidN=co
+[2026-12-17 16:05:36] LP: poll #157 ok kieu=30 lastActionId=***0104 qs={14:***2891,17:***5440,18:***5440,19:***8474,20:***6657,4:***0104,5:***2891,603_0:***2891,603_1:***2891,604_0:***2891} controls=4 voip=4 khac={}
+[2026-12-17 16:05:36] ZRTC: setVideoEnabled=1 (control media-state/video gui ngay)
+[2026-12-17 16:05:36] CALL-VIDEO-SEND: khung camera 640x480 huong=doc
+[2026-12-17 16:05:36] VIDEO DI: 360x640 9:16 (upscale tu 270x480 crop 640x480)
+[2026-12-17 16:05:36] CALL-VIDEO-SEND: camera truoc da chay (crop 9:16 doc, ~10fps)
+[2026-12-17 16:05:36] VIDEO DI: da gui SPS/PPS/IDR dau tien (SSRC=***5843, PT=98) — peer co du lieu de bat dau giai ma
+[2026-12-17 16:05:36] CALL-RAW: goi tho #90 kind=3 transport=udp candidate=3 len=1155 PT=98 audioTho=48 videoTho=1 rtcpTho=0 controlTho=39 la=2
+[2026-12-17 16:05:36] CALL-MEDIA: goi video dau tien len=1154 byte0=0x80 PT=98
+[2026-12-17 16:05:36] CALL-VIDEO: nhan video RTP dau tien (peer ssrc=***0760, PT=98, marker=0, seq=20210, NAL type=28, len=1154)
+[2026-12-17 16:05:36] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***5843, peer ssrc=***0760, lan 1)
+[2026-12-17 16:05:36] CALL-VIDEO: da gui RTCP REMB xin bitrate toi da 600kbps (peer ssrc=***0760)
+[2026-12-17 16:05:36] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-17 16:05:36] WS: control act_type=voip act=mute_audio dang=so/len10 keys=act_type,act,data
+[2026-12-17 16:05:36] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-17 16:05:36] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-17 16:05:36] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-17 16:05:36] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-17 16:05:36] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-17 16:05:36] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-17 16:05:36] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-17 16:05:36] CALL WS: voip act=mute_audio caller=co nhom=khong dang=so/len10 video=NO
+[2026-12-17 16:05:36] CALL WS: nhan act=mute_audio dang=so/len10 nhom=khong
+[2026-12-17 16:05:36] CALL: voip act=mute_audio chua xu ly (dang=so/len10) khoaData=ts,uidN,params,status,uidFrom,callId,codec — chi log
+[2026-12-17 16:05:36] LP: voip act=mute_audio ts=***8337 tuoi=-1s params=co uidN=co
+[2026-12-17 16:05:36] LP: poll #158 ok kieu=30 lastActionId=***0104 qs={14:***2891,17:***5440,18:***5440,19:***8474,20:***5346,4:***0104,5:***2891,603_0:***2891,603_1:***2891,604_0:***2891} controls=1 voip=1 khac={}
+[2026-12-17 16:05:36] CALL-VIDEO: giai duoc khung video dau tien tu doi phuong (360x640)
+[2026-12-17 16:05:36] CALL-VIDEO: khung ve 360x640, xoay hien thi 0 do (0=mac dinh, chinh bang nut Xoay hinh)
+[2026-12-17 16:05:37] CALL-VIDEO: khung ve 240x426, xoay hien thi 0 do (0=mac dinh, chinh bang nut Xoay hinh)
+[2026-12-17 16:05:37] CALL-MEDIA: thong ke audio tx=100 rx=105 PHAT=101 mic=126 (loi mic 0) underrun=0 renderLoi=0 jbGap=3 | video ve 77 goi / giai 30 khung / hien 7 / bo 0 | RAM 67.0 MB | tho raw=227 audioTho=105 videoTho=77 rtcpTho=0 controlTho=41 la=4 PTcuoi=112 (dang=so/len10)
+[2026-12-17 16:05:37] VIDEO VE: 77 goi (PT97=66 PT98=11 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=28 M=18 E=28 / AnnexB tho=3 goi, stream NAL=68 (type0-noi=0) / lech seq 0 lan (mat ~0 goi, trung 0) / dua vao decoder 68 NAL (SPS=3 PPS=3 IDR=3 P=28 khac=31) / loi giai=0 (DecodeFrame2 gan nhat=0)
+[2026-12-17 16:05:37] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:3 28:63 } PT98 {28:11 } | FU-type {} | mau PT97 len=1244 [00 00 00 01 06 05 19 47 56 4a dc 5c 4c 43 3f 94 ] | mau PT98 len=1142 [1c 80 00 00 00 01 27 42 00 1e ab 40 b8 28 f2 f3 ] | mau PT97-type0 len=0 []
+[2026-12-17 16:05:37] VIDEO DI: da gui IDR lan cuoi cach day 1.4s (encode 10 khung, gui 10 khung / 46 goi / 49000 byte; IDR=1, SPS=1, PPS=1)
+[2026-12-17 16:05:38] CALL-VIDEO-SEND: nhan RTCP video tu peer #1 (PT=200, FMT=1, len=64)
+[2026-12-17 16:05:38] CALL-AUDIO: mic TAT
+[2026-12-17 16:05:38] CALL-VIDEO-SEND: nhan RTCP video tu peer #2 (PT=200, FMT=1, len=64)
+[2026-12-17 16:05:39] CALL-VIDEO-SEND: nhan RTCP video tu peer #3 (PT=200, FMT=1, len=88)
+[2026-12-17 16:05:39] CALL-MEDIA: thong ke audio tx=120 rx=205 PHAT=201 mic=251 (loi mic 0) underrun=0 renderLoi=0 jbGap=3 | video ve 176 goi / giai 46 khung / hien 15 / bo 0 | RAM 67.2 MB | tho raw=439 audioTho=205 videoTho=176 rtcpTho=7 controlTho=45 la=6 PTcuoi=112 (dang=so/len10)
+[2026-12-17 16:05:39] VIDEO VE: 176 goi (PT97=147 PT98=29 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=44 M=85 E=44 / AnnexB tho=3 goi, stream NAL=104 (type0-noi=0) / lech seq 0 lan (mat ~0 goi, trung 0) / dua vao decoder 104 NAL (SPS=5 PPS=5 IDR=5 P=42 khac=47) / loi giai=0 (DecodeFrame2 gan nhat=0)
+[2026-12-17 16:05:39] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:3 28:144 } PT98 {28:29 } | FU-type {} | mau PT97 len=1244 [00 00 00 01 06 05 19 47 56 4a dc 5c 4c 43 3f 94 ] | mau PT98 len=1142 [1c 80 00 00 00 01 27 42 00 1e ab 40 b8 28 f2 f3 ] | mau PT97-type0 len=0 []
+[2026-12-17 16:05:39] VIDEO DI: da gui IDR lan cuoi cach day 0.4s (encode 23 khung, gui 23 khung / 119 goi / 125387 byte; IDR=2, SPS=2, PPS=2)
+[2026-12-17 16:05:39] CALL-VIDEO: da gui RTCP FIR xin keyframe (seq=1, sender ssrc=***5843, peer ssrc=***0760, lan 2)
+[2026-12-17 16:05:40] CALL-VIDEO: da gui RTCP REMB xin bitrate toi da 600kbps (peer ssrc=***0760)
+[2026-12-17 16:05:41] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-17 16:05:41] WS: control act_type=voip act=mute_audio dang=so/len10 keys=act_type,act,data
+[2026-12-17 16:05:41] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-17 16:05:41] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-17 16:05:41] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-17 16:05:41] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-17 16:05:41] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-17 16:05:41] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-17 16:05:41] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-17 16:05:41] CALL WS: voip act=mute_audio caller=co nhom=khong dang=so/len10 video=NO
+[2026-12-17 16:05:41] CALL WS: nhan act=mute_audio dang=so/len10 nhom=khong
+[2026-12-17 16:05:41] CALL: voip act=mute_audio chua xu ly (dang=so/len10) khoaData=ts,uidN,params,status,uidFrom,callId,codec — chi log
+[2026-12-17 16:05:41] LP: voip act=mute_audio ts=***8341 tuoi=0s params=co uidN=co
+[2026-12-17 16:05:41] LP: poll #164 ok kieu=30 lastActionId=***0104 qs={14:***2891,17:***5440,18:***5440,19:***8474,20:***3587,4:***0104,5:***2891,603_0:***2891,603_1:***2891,604_0:***2891} controls=1 voip=1 khac={}
+[2026-12-17 16:05:41] CALL-MEDIA: thong ke audio tx=120 rx=305 PHAT=301 mic=376 (loi mic 0) underrun=0 renderLoi=0 jbGap=3 | video ve 285 goi / giai 85 khung / hien 27 / bo 0 | RAM 67.2 MB | tho raw=665 audioTho=305 videoTho=285 rtcpTho=18 controlTho=49 la=8 PTcuoi=112 (dang=so/len10)
+[2026-12-17 16:05:41] VIDEO VE: 285 goi (PT97=227 PT98=58 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=64 M=134 E=65 / AnnexB tho=22 goi, stream NAL=188 (type0-noi=0) / lech seq 1 lan (mat ~1 goi, trung 0) / dua vao decoder 188 NAL (SPS=8 PPS=8 IDR=8 P=78 khac=86) / loi giai=0 (DecodeFrame2 gan nhat=0)
+[2026-12-17 16:05:41] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:22 28:205 } PT98 {28:58 } | FU-type {} | mau PT97 len=1244 [00 00 00 01 06 05 19 47 56 4a dc 5c 4c 43 3f 94 ] | mau PT98 len=1142 [1c 80 00 00 00 01 27 42 00 1e ab 40 b8 28 f2 f3 ] | mau PT97-type0 len=0 []
+[2026-12-17 16:05:41] VIDEO DI: da gui IDR lan cuoi cach day 1.8s (encode 36 khung, gui 36 khung / 176 goi / 184882 byte; IDR=3, SPS=3, PPS=3)
+[2026-12-17 16:05:43] CALL-MEDIA: thong ke audio tx=120 rx=407 PHAT=401 mic=501 (loi mic 0) underrun=0 renderLoi=0 jbGap=5 | video ve 391 goi / giai 109 khung / hien 38 / bo 0 | RAM 67.2 MB | tho raw=889 audioTho=407 videoTho=391 rtcpTho=28 controlTho=53 la=10 PTcuoi=112 (dang=so/len10)
+[2026-12-17 16:05:43] VIDEO VE: 391 goi (PT97=309 PT98=82 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=88 M=192 E=89 / AnnexB tho=22 goi, stream NAL=240 (type0-noi=0) / lech seq 1 lan (mat ~1 goi, trung 0) / dua vao decoder 240 NAL (SPS=10 PPS=10 IDR=10 P=100 khac=110) / loi giai=0 (DecodeFrame2 gan nhat=0)
+[2026-12-17 16:05:43] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:22 28:287 } PT98 {28:82 } | FU-type {} | mau PT97 len=1244 [00 00 00 01 06 05 19 47 56 4a dc 5c 4c 43 3f 94 ] | mau PT98 len=1142 [1c 80 00 00 00 01 27 42 00 1e ab 40 b8 28 f2 f3 ] | mau PT97-type0 len=0 []
+[2026-12-17 16:05:43] VIDEO DI: da gui IDR lan cuoi cach day 0.3s (encode 50 khung, gui 48 khung / 261 goi / 276159 byte; IDR=5, SPS=5, PPS=5)
+[2026-12-17 16:05:44] CALL-VIDEO: da gui RTCP REMB xin bitrate toi da 600kbps (peer ssrc=***0760)
+[2026-12-17 16:05:45] CALL-MEDIA: thong ke audio tx=120 rx=506 PHAT=501 mic=626 (loi mic 0) underrun=0 renderLoi=0 jbGap=4 | video ve 478 goi / giai 134 khung / hien 49 / bo 0 | RAM 67.4 MB | tho raw=1092 audioTho=506 videoTho=478 rtcpTho=39 controlTho=57 la=12 PTcuoi=97 (dang=so/len10)
+[2026-12-17 16:05:45] VIDEO VE: 478 goi (PT97=375 PT98=103 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=111 M=232 E=111 / AnnexB tho=24 goi, stream NAL=293 (type0-noi=0) / lech seq 1 lan (mat ~1 goi, trung 0) / dua vao decoder 293 NAL (SPS=12 PPS=12 IDR=12 P=122 khac=135) / loi giai=0 (DecodeFrame2 gan nhat=0)
+[2026-12-17 16:05:45] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:24 28:351 } PT98 {28:103 } | FU-type {} | mau PT97 len=1244 [00 00 00 01 06 05 19 47 56 4a dc 5c 4c 43 3f 94 ] | mau PT98 len=1142 [1c 80 00 00 00 01 27 42 00 1e ab 40 b8 28 f2 f3 ] | mau PT97-type0 len=0 []
+[2026-12-17 16:05:45] VIDEO DI: da gui IDR lan cuoi cach day 2.3s (encode 63 khung, gui 59 khung / 304 goi / 321127 byte; IDR=5, SPS=5, PPS=5)
+[2026-12-17 16:05:47] CALL-MEDIA: thong ke audio tx=120 rx=607 PHAT=601 mic=751 (loi mic 0) underrun=0 renderLoi=0 jbGap=5 | video ve 585 goi / giai 158 khung / hien 60 / bo 0 | RAM 67.4 MB | tho raw=1317 audioTho=607 videoTho=585 rtcpTho=50 controlTho=61 la=14 PTcuoi=112 (dang=so/len10)
+[2026-12-17 16:05:47] VIDEO VE: 585 goi (PT97=459 PT98=127 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=135 M=290 E=136 / AnnexB tho=25 goi, stream NAL=348 (type0-noi=0) / lech seq 1 lan (mat ~1 goi, trung 0) / dua vao decoder 348 NAL (SPS=14 PPS=14 IDR=14 P=146 khac=160) / loi giai=0 (DecodeFrame2 gan nhat=0)
+[2026-12-17 16:05:47] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:25 28:434 } PT98 {28:127 } | FU-type {} | mau PT97 len=1244 [00 00 00 01 06 05 19 47 56 4a dc 5c 4c 43 3f 94 ] | mau PT98 len=1142 [1c 80 00 00 00 01 27 42 00 1e ab 40 b8 28 f2 f3 ] | mau PT97-type0 len=0 []
+[2026-12-17 16:05:47] VIDEO DI: da gui IDR lan cuoi cach day 0.5s (encode 76 khung, gui 71 khung / 381 goi / 402604 byte; IDR=7, SPS=7, PPS=7)
+[2026-12-17 16:05:48] CALL-VIDEO: xoay hinh ve 90 do (khung ve 240x426)
+[2026-12-17 16:05:48] CALL-VIDEO: xoay hinh ve 180 do (khung ve 240x426)
+[2026-12-17 16:05:48] CALL-VIDEO: da gui RTCP REMB xin bitrate toi da 600kbps (peer ssrc=***0760)
+[2026-12-17 16:05:49] CALL-VIDEO: xoay hinh ve 270 do (khung ve 240x426)
+[2026-12-17 16:05:49] CALL-VIDEO: xoay hinh ve 0 do (khung ve 240x426)
+[2026-12-17 16:05:49] CALL-MEDIA: thong ke audio tx=120 rx=707 PHAT=701 mic=876 (loi mic 0) underrun=0 renderLoi=0 jbGap=5 | video ve 678 goi / giai 182 khung / hien 72 / bo 0 | RAM 67.6 MB | tho raw=1527 audioTho=707 videoTho=678 rtcpTho=61 controlTho=65 la=16 PTcuoi=112 (dang=so/len10)
+[2026-12-17 16:05:49] VIDEO VE: 678 goi (PT97=530 PT98=149 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=157 M=338 E=157 / AnnexB tho=27 goi, stream NAL=399 (type0-noi=0) / lech seq 1 lan (mat ~1 goi, trung 0) / dua vao decoder 399 NAL (SPS=16 PPS=16 IDR=16 P=167 khac=184) / loi giai=0 (DecodeFrame2 gan nhat=0)
+[2026-12-17 16:05:49] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:27 28:503 } PT98 {28:149 } | FU-type {} | mau PT97 len=1244 [00 00 00 01 06 05 19 47 56 4a dc 5c 4c 43 3f 94 ] | mau PT98 len=1142 [1c 80 00 00 00 01 27 42 00 1e ab 40 b8 28 f2 f3 ] | mau PT97-type0 len=0 []
+[2026-12-17 16:05:49] VIDEO DI: da gui IDR lan cuoi cach day 2.5s (encode 90 khung, gui 84 khung / 435 goi / 456571 byte; IDR=7, SPS=7, PPS=7)
+[2026-12-17 16:05:51] CALL-VIDEO-SEND: da xoay camera sang sau
+[2026-12-17 16:05:51] CALL-MEDIA: thong ke audio tx=120 rx=807 PHAT=801 mic=1001 (loi mic 0) underrun=0 renderLoi=0 jbGap=5 | video ve 787 goi / giai 207 khung / hien 84 / bo 0 | RAM 66.4 MB | tho raw=1752 audioTho=807 videoTho=787 rtcpTho=71 controlTho=69 la=18 PTcuoi=112 (dang=so/len10)
+[2026-12-17 16:05:51] VIDEO VE: 787 goi (PT97=619 PT98=168 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=181 M=398 E=181 / AnnexB tho=27 goi, stream NAL=451 (type0-noi=0) / lech seq 1 lan (mat ~1 goi, trung 0) / dua vao decoder 451 NAL (SPS=18 PPS=18 IDR=17 P=190 khac=208) / loi giai=0 (DecodeFrame2 gan nhat=0)
+[2026-12-17 16:05:51] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:27 28:592 } PT98 {28:168 } | FU-type {} | mau PT97 len=1244 [00 00 00 01 06 05 19 47 56 4a dc 5c 4c 43 3f 94 ] | mau PT98 len=1142 [1c 80 00 00 00 01 27 42 00 1e ab 40 b8 28 f2 f3 ] | mau PT97-type0 len=0 []
+[2026-12-17 16:05:51] VIDEO DI: da gui IDR lan cuoi cach day 0.3s (encode 102 khung, gui 95 khung / 507 goi / 529034 byte; IDR=10, SPS=10, PPS=10)
+[2026-12-17 16:05:52] CALL-VIDEO-SEND: da xoay camera sang truoc
+[2026-12-17 16:05:52] CALL-VIDEO: da gui RTCP REMB xin bitrate toi da 600kbps (peer ssrc=***0760)
+[2026-12-17 16:05:53] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-17 16:05:53] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-17 16:05:53] CALL-MEDIA: thong ke audio tx=120 rx=905 PHAT=901 mic=1126 (loi mic 0) underrun=0 renderLoi=0 jbGap=3 | video ve 884 goi / giai 231 khung / hien 94 / bo 2 | RAM 67.0 MB | tho raw=1963 audioTho=905 videoTho=884 rtcpTho=82 controlTho=73 la=19 PTcuoi=97 (dang=so/len10)
+[2026-12-17 16:05:53] VIDEO VE: 884 goi (PT97=696 PT98=188 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=204 M=447 E=205 / AnnexB tho=28 goi, stream NAL=502 (type0-noi=0) / lech seq 1 lan (mat ~1 goi, trung 0) / dua vao decoder 502 NAL (SPS=19 PPS=19 IDR=19 P=213 khac=232) / loi giai=0 (DecodeFrame2 gan nhat=0)
+[2026-12-17 16:05:53] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:28 28:668 } PT98 {28:188 } | FU-type {} | mau PT97 len=1244 [00 00 00 01 06 05 19 47 56 4a dc 5c 4c 43 3f 94 ] | mau PT98 len=1142 [1c 80 00 00 00 01 27 42 00 1e ab 40 b8 28 f2 f3 ] | mau PT97-type0 len=0 []
+[2026-12-17 16:05:53] VIDEO DI: da gui IDR lan cuoi cach day 1.3s (encode 112 khung, gui 105 khung / 551 goi / 574826 byte; IDR=11, SPS=11, PPS=11)
+[2026-12-17 16:05:55] CALL-MEDIA: thong ke audio tx=120 rx=1007 PHAT=1001 mic=1251 (loi mic 0) underrun=0 renderLoi=0 jbGap=5 | video ve 1000 goi / giai 256 khung / hien 105 / bo 2 | RAM 68.1 MB | tho raw=2198 audioTho=1007 videoTho=1000 rtcpTho=93 controlTho=77 la=21 PTcuoi=112 (dang=so/len10)
+[2026-12-17 16:05:55] VIDEO VE: 1000 goi (PT97=786 PT98=214 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=229 M=513 E=230 / AnnexB tho=28 goi, stream NAL=556 (type0-noi=0) / lech seq 1 lan (mat ~1 goi, trung 0) / dua vao decoder 556 NAL (SPS=21 PPS=21 IDR=21 P=236 khac=257) / loi giai=0 (DecodeFrame2 gan nhat=0)
+[2026-12-17 16:05:55] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:28 28:758 } PT98 {28:214 } | FU-type {} | mau PT97 len=1244 [00 00 00 01 06 05 19 47 56 4a dc 5c 4c 43 3f 94 ] | mau PT98 len=1142 [1c 80 00 00 00 01 27 42 00 1e ab 40 b8 28 f2 f3 ] | mau PT97-type0 len=0 []
+[2026-12-17 16:05:55] VIDEO DI: da gui IDR lan cuoi cach day 0.1s (encode 125 khung, gui 118 khung / 631 goi / 656708 byte; IDR=12, SPS=12, PPS=12)
+[2026-12-17 16:05:56] CALL-VIDEO: da gui RTCP REMB xin bitrate toi da 600kbps (peer ssrc=***0760)
+[2026-12-17 16:05:57] CALL-VIDEO: da gui RTCP PLI xin keyframe (sender ssrc=***5843, peer ssrc=***0760, lan 3)
+[2026-12-17 16:05:57] CALL-MEDIA: thong ke audio tx=120 rx=1107 PHAT=1101 mic=1376 (loi mic 0) underrun=0 renderLoi=0 jbGap=5 | video ve 1086 goi / giai 279 khung / hien 115 / bo 2 | RAM 68.2 MB | tho raw=2400 audioTho=1107 videoTho=1086 rtcpTho=103 controlTho=81 la=23 PTcuoi=97 (dang=so/len10)
+[2026-12-17 16:05:57] VIDEO VE: 1086 goi (PT97=850 PT98=236 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=252 M=552 E=252 / AnnexB tho=30 goi, stream NAL=608 (type0-noi=0) / lech seq 2 lan (mat ~2 goi, trung 0) / dua vao decoder 608 NAL (SPS=23 PPS=23 IDR=23 P=257 khac=282) / loi giai=0 (DecodeFrame2 gan nhat=0)
+[2026-12-17 16:05:57] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:30 28:820 } PT98 {28:236 } | FU-type {} | mau PT97 len=1244 [00 00 00 01 06 05 19 47 56 4a dc 5c 4c 43 3f 94 ] | mau PT98 len=1142 [1c 80 00 00 00 01 27 42 00 1e ab 40 b8 28 f2 f3 ] | mau PT97-type0 len=0 []
+[2026-12-17 16:05:57] VIDEO DI: da gui IDR lan cuoi cach day 1.4s (encode 138 khung, gui 129 khung / 684 goi / 711238 byte; IDR=13, SPS=13, PPS=13)
+[2026-12-17 16:05:58] CALL: an lop phu man goi (cham vao video)
+[2026-12-17 16:05:59] CALL: hien lop phu man goi (cham vao video)
+[2026-12-17 16:05:59] WS: recv v=1 cmd=521 subCmd=0
+[2026-12-17 16:05:59] Nhan tin: 1 tin nhom (cmd 521)
+[2026-12-17 16:05:59] CALL-MEDIA: thong ke audio tx=120 rx=1205 PHAT=1201 mic=1501 (loi mic 0) underrun=0 renderLoi=0 jbGap=3 | video ve 1192 goi / giai 304 khung / hien 127 / bo 2 | RAM 68.4 MB | tho raw=2620 audioTho=1205 videoTho=1192 rtcpTho=113 controlTho=85 la=25 PTcuoi=97 (dang=so/len10)
+[2026-12-17 16:05:59] VIDEO VE: 1192 goi (PT97=930 PT98=262 PTkhac=0) / STAP-A=0 STAP-B=0 / FU-A S=276 M=610 E=276 / AnnexB tho=30 goi, stream NAL=660 (type0-noi=0) / lech seq 2 lan (mat ~2 goi, trung 0) / dua vao decoder 660 NAL (SPS=25 PPS=25 IDR=25 P=279 khac=306) / loi giai=0 (DecodeFrame2 gan nhat=0)
+[2026-12-17 16:05:59] VIDEO VE CHI TIET: nalOther=0 lenLeOff=0 shortPkt=0 | NAL-type PT97 {0:30 28:900 } PT98 {28:262 } | FU-type {} | mau PT97 len=1244 [00 00 00 01 06 05 19 47 56 4a dc 5c 4c 43 3f 94 ] | mau PT98 len=1142 [1c 80 00 00 00 01 27 42 00 1e ab 40 b8 28 f2 f3 ] | mau PT97-type0 len=0 []
+[2026-12-17 16:05:59] VIDEO DI: da gui IDR lan cuoi cach day 0.2s (encode 152 khung, gui 143 khung / 761 goi / 794552 byte; IDR=14, SPS=14, PPS=14)
+[2026-12-17 16:06:00] CALL-VIDEO: da gui RTCP REMB xin bitrate toi da 600kbps (peer ssrc=***0760)
+[2026-12-17 16:06:01] CALL: bam KET THUC — gui endcall/logendcall cho 1 dang callId
+[2026-12-17 16:06:01] CALL: endcall (409) dang=so/len10
+[2026-12-17 16:06:01] CALL: logendcall (406) lan 1 dang=so/len10 status=0 role=1 duration=25s
+[2026-12-17 16:06:01] CALL: xem truoc cuoc goi: 'Cuộc gọi video đi — 25 giây' (thread=***4049 video=YES di daNghe=YES 25s)
+[2026-12-17 16:06:01] CALL-VIDEO-SEND: da dung (encode 160 khung, gui 148 khung / 795 goi / 829641 byte; IDR=15, SPS=15, PPS=15, IDR cuoi cach day 1.2s)
+[2026-12-17 16:06:01] CALL-VIDEO: da dung (nhan 1258 goi video RTP, giai duoc 318 khung)
+[2026-12-17 16:06:01] CALL-VIDEO: da dung (nhan 1258 goi video RTP, giai duoc 318 khung)
+[2026-12-17 16:06:01] CALL-VIDEO-SEND: da dung (encode 160 khung, gui 148 khung / 795 goi / 829641 byte; IDR=15, SPS=15, PPS=15, IDR cuoi cach day 1.3s)
+[2026-12-17 16:06:01] CALL: da reset trang thai goi (media/ZRTC/timer/watchdog da dung; man se dong sau 2.5s) — cuoc sau bat dau sach
+[2026-12-17 16:06:01] CALL: ket thuc (goi di) dang=so/len10 ly do=ended | media: tx=120 rx=1265 PHAT=1260 mic=1574 (loi mic 0) video ve 1258 goi / giai 318 khung | tho raw=2757 audioTho=1265 videoTho=1258 rtcpTho=119 PTcuoi=112
+[2026-12-17 16:06:01] CALL: endcall dang=so/len10 OK:  (error_code=0)
+[2026-12-17 16:06:01] CALL: logendcall dang=so/len10 OK (lan 1)
+[2026-12-17 16:06:01] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-17 16:06:01] WS: control act_type=voip act=mute_audio dang=so/len10 keys=act_type,act,data
+[2026-12-17 16:06:01] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-17 16:06:01] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-17 16:06:01] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-17 16:06:01] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-17 16:06:01] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-17 16:06:01] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-17 16:06:01] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-17 16:06:01] CALL WS: voip act=mute_audio caller=co nhom=khong dang=so/len10 video=NO
+[2026-12-17 16:06:01] CALL WS: nhan act=mute_audio dang=so/len10 nhom=khong
+[2026-12-17 16:06:01] CALL: voip act=mute_audio chua xu ly (dang=so/len10) khoaData=ts,uidN,params,status,uidFrom,callId,codec — chi log
+[2026-12-17 16:06:01] WS: recv v=1 cmd=502 subCmd=0
+[2026-12-17 16:06:01] WS: cmd 502 subCmd 0 keys=encrypt,data,error_message,error_code dataKeys=groupMsgs,eesession,msgs,pageMsgs,groupSeens,clearUnreads,seens,more,delivereds
+[2026-12-17 16:06:02] LP: voip act=mute_audio ts=***8361 tuoi=1s params=co uidN=co
+[2026-12-17 16:06:02] LP: poll #188 ok kieu=30 lastActionId=***0104 qs={14:***2891,17:***5440,18:***5440,19:***8474,20:***9860,4:***0104,5:***2891,603_0:***2891,603_1:***2891,604_0:***2891} controls=1 voip=1 khac={}
+[2026-12-17 16:06:04] CALL: da dong man cuoc goi
+[2026-12-17 16:06:05] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-17 16:06:05] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=OK)
+[2026-12-17 16:06:06] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=(lon — chua tinh)
+[2026-12-17 16:06:06] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-17 16:06:06] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-17 16:06:06] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-17 16:06:06] AUDIO-BG: khong bat (congTac=BAT, dangGoi=khong, dangPhat=co)
+[2026-12-17 16:06:06] App xuong nen — gui log
