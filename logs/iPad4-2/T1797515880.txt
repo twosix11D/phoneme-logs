@@ -1499,3 +1499,127 @@
 [2026-12-17 21:00:54] build q=2 dual videoItag=135 audio=a140 via DIRECT c=VISIONOS
 [2026-12-17 21:00:59] crumb: handover bat dau — fallback q=2 itag=135 hls=NO err=unknown error
 [2026-12-17 21:00:59] playback FAILED/STALL q=2 itag=135 hls=NO via DIRECT err=NSURLErrorDomain code=-1 desc=unknown error underlying=Error Domain=CoreMediaErrorDomain Code=-12660 "CFNetwork error unavailable" UserInfo={NSDescription=CFNetwork error unavailable, NSURL=https://rr1---sn-8pxuuxa-i5osd.googlevideo.com/videoplayback?expire=1797537630&ei=_uoja_S1Lr2o9fwPzvOVgAM&ip=2402%3A800%3A61eb%3A68ab%3A4d9c%3A5f3d%3Af869%3Af677&id=o-AMNCZRBmNK5rN4c-0PL4PrsEI25Rbiln7DYp8OovPbQQ&itag=135&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=310&met=1797516030%2C&mh=VC&mm=31%2C29&mn=sn-8pxuuxa-i5osd%2Csn-8pxuuxa-i5okl&ms=au%2Crdu&mv=m&mvi=1&pl=50&rms=au%2Cau&pcm2=no&initcwndbps=2223000&bui=AZIlyCjUcoLSESKQeVQQjpd8rIMyBGk90V2tfGumwqSx7HYxIL0GLQXKzLBm5WwrwQwSmg5PkUvIA-rN&spc=nfZ8Zla7N-Jp2jVPSPU1knuqZh3ykwqA0hs4Ae10aeIJFUOGHUeuQwaXNU1PcQI-vA&vprv=1&svpuc=1&mime=video%2Fmp4&rqh=1&gir=yes&clen=79897918&dur=738.833&lmt=1777383227921236&mt=1797515690&fvip=3&epbp=1&keepalive=yes&fexp=51565115%2C52227522&c=VISIONOS&txp=6209224&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIgcu8hv2YJ2bo_rH23C3o6InQv1FyXXq3vv7X_44gOsrMCIQCXwZ91uJNVA2d1En89hgu2FOxC2Tc0vCdtApDm5idbCQ%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRAIgS2BKl6vJS2rFjyxzFFMc4axwZh_cK8RyF0g9uTlvWRwCIB4DMULeW9F3UKLNMXyOKL10U49C0J0e7_jHebWwtddM}
+[2026-12-17 21:01:02] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
+[2026-12-17 21:01:02] vao nen — background task bat dau (phat am thanh tiep tuc)
+[2026-12-17 21:01:02] PiP: da goi startPictureInPicture (cho delegate xac nhan)
+[2026-12-17 21:01:02] vao nen v1.17.29: tu bat PiP (Home) — video rate=1.00
+[2026-12-17 21:01:02] vao nen v1.17.29: video rate=1.00 audio rate=1.00 userPaused=NO hls=NO pip=dang bat (phat nen BAT — khong pause)
+[2026-12-17 21:01:03] nen+1s player: video rate=0.00 audio rate=1.00 pip=BAT audioSession=song
+[2026-12-17 21:01:05] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPad4-2/T1797515880.txt","sha":"6957c2fa20a13dd942cffe26080c3505197a331b"}
+[2026-12-17 21:01:05] nen+3s: state=2 bgConLai=177s
+[2026-12-17 21:01:05] nen+3s player: video rate=0.00 audio rate=1.00 pip=BAT audioSession=song
+[2026-12-17 21:01:13] nen+10s: state=2 bgConLai=170s
+[2026-12-17 21:01:13] nen+10s player: video rate=0.00 audio rate=1.00 pip=BAT audioSession=song
+[2026-12-17 21:01:27] gian doan am thanh BAT DAU - video rate=0.00 (cho het gian doan)
+[2026-12-17 21:01:59] Auto: len 2 -> 1 (on dinh 60s)
+[2026-12-17 21:01:59] quality tap -> q=1 auto=NO at 0.0s
+[2026-12-17 21:01:59] crumb: handover bat dau — doi chat luong q=1 at 0.0s
+[2026-12-17 21:01:59] build q=1 HLS remux itag=136 audio=a140 c=VISIONOS (thu duong TS truoc)
+[2026-12-17 21:01:59] hls open OK session=2 video segs=132 audio segs=75 duration=738.8s vTimescale=15360 aTimescale=44100
+[2026-12-17 21:01:59] HLS open OK q=1 playlist=http://127.0.0.1:18090/2/p.m3u8
+[2026-12-17 21:01:59] crumb: handover xong — HLS session 2 q=1 at 0.0s
+[2026-12-17 21:01:59] hls NEN: yeu cau segment 0 session 2
+[2026-12-17 21:02:00] hls NEN: tra segment 0 (1435004 byte)
+[2026-12-17 21:02:00] hls NEN: yeu cau segment 1 session 2
+[2026-12-17 21:02:00] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=1 itag=136 hls=YES)
+[2026-12-17 21:02:01] hls NEN: tra segment 1 (1370144 byte)
+[2026-12-17 21:02:01] hls NEN: yeu cau segment 2 session 2
+[2026-12-17 21:02:01] hls NEN: tra segment 2 (1284416 byte)
+[2026-12-17 21:02:01] hls NEN: yeu cau segment 3 session 2
+[2026-12-17 21:02:02] hls NEN: tra segment 3 (1522612 byte)
+[2026-12-17 21:02:02] hls NEN: yeu cau segment 4 session 2
+[2026-12-17 21:02:02] hls NEN: tra segment 4 (1491592 byte)
+[2026-12-17 21:02:02] hls NEN: yeu cau segment 5 session 2
+[2026-12-17 21:02:03] hls NEN: tra segment 5 (1431056 byte)
+[2026-12-17 21:02:03] hls NEN: yeu cau segment 6 session 2
+[2026-12-17 21:02:04] hls NEN: tra segment 6 (1582584 byte)
+[2026-12-17 21:02:04] hls NEN: yeu cau segment 7 session 2
+[2026-12-17 21:02:04] hls NEN: tra segment 7 (1417144 byte)
+[2026-12-17 21:02:04] hls NEN: yeu cau segment 8 session 2
+[2026-12-17 21:02:05] hls NEN: tra segment 8 (1241552 byte)
+[2026-12-17 21:02:05] hls NEN: yeu cau segment 9 session 2
+[2026-12-17 21:02:05] hls fetch HTTP 403 range 11943017-13020807 rr1---sn-8pxuuxa-i5osd.googlevideo.com itag=136 ip=2402:800:61eb:68ab:4d9c:... exp=1797537630
+[2026-12-17 21:02:06] hls 403 — dang lay link /player moi cho BTvTJVbiJBc
+[2026-12-17 21:02:06] fetchStreams BTvTJVbiJBc: LUOT 1/8 VISIONOS (VD=CgtINmVwZ0Vu, daDangNhap=NO, pot=-)
+[2026-12-17 21:02:07] hlsManifestUrl CAP NHAT cho BTvTJVbiJBc (duong cuoi D6)
+[2026-12-17 21:02:07] streams: chon audio '' (trackId , cach dau-tien, vung vi)
+[2026-12-17 21:02:07] audio tracks: 2 ban — chon Bản âm thanh 139 (itag 139) | Bản âm thanh 139(139), Bản âm thanh 140(140)
+[2026-12-17 21:02:07] fetchStreams BTvTJVbiJBc: VISIONOS khong co progressive — lay them itag 18 tu ANDROID
+[2026-12-17 21:02:07] fetchStreams BTvTJVbiJBc: ANDROID cung khong tra progressive — stream VISIONOS khong co luoi cuoi 18
+[2026-12-17 21:02:07] hls refreshed video URL itag=136 ip=2402%3A800%3A61eb%3A68ab%3A4d9c%3A5f3d%3Af869%3Af677
+[2026-12-17 21:02:07] hls refreshed audio URL a140
+[2026-12-17 21:02:07] hls fetch HTTP 403 range 11943017-13020807 rr1---sn-8pxuuxa-i5osd.googlevideo.com itag=136 ip=2402:800:61eb:68ab:4d9c:... exp=1797537726
+[2026-12-17 21:02:07] hls 403 — thu host du phong rr1---sn-8pxuuxa-i5okl.googlevideo.com itag=136 ip=2402:800:61eb:68ab:4d9c:... exp=1797537726
+[2026-12-17 21:02:07] hls fetch HTTP 403 range 11943017-13020807 rr1---sn-8pxuuxa-i5okl.googlevideo.com itag=136 ip=2402:800:61eb:68ab:4d9c:... exp=1797537726
+[2026-12-17 21:02:07] hls 403 — bo qua buoc WARP (ham chua len; khong cho bat tay giua luc phat)
+[2026-12-17 21:02:07] hls 403 WALL fragment 11943017-13020807 (lien tiep 1) — rr1---sn-8pxuuxa-i5osd.googlevideo.com itag=136 ip=2402:800:61eb:68ab:4d9c:... exp=1797537726
+[2026-12-17 21:02:07] hls session 2 DEAD (403 wall) — khong tai them fragment
+[2026-12-17 21:02:07] hls session dead (YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn...) — kich hoat fallback (q=1 itag=136)
+[2026-12-17 21:02:07] crumb: handover bat dau — fallback q=1 itag=136 hls=YES err=YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn...
+[2026-12-17 21:02:07] playback FAILED/STALL q=1 itag=136 hls=YES via DIRECT err=TubePro code=21 desc=YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn... underlying=(null)
+[2026-12-17 21:02:07] build q=1 dual videoItag=136 audio=a140 via PROXY c=VISIONOS
+[2026-12-17 21:02:09] crumb: handover bat dau — fallback q=1 itag=136 hls=NO err=unknown error
+[2026-12-17 21:02:09] playback FAILED/STALL q=1 itag=136 hls=NO via PROXY err=NSURLErrorDomain code=-1 desc=unknown error underlying=Error Domain=CoreMediaErrorDomain Code=-12660 "CFNetwork error unavailable" UserInfo={NSDescription=CFNetwork error unavailable, NSURL=http://127.0.0.1:18080/v?u=https%3A%2F%2Frr1---sn-8pxuuxa-i5osd.googlevideo.com%2Fvideoplayback%3Fexpire%3D1797537630%26ei%3D_uoja_S1Lr2o9fwPzvOVgAM%26ip%3D2402%253A800%253A61eb%253A68ab%253A4d9c%253A5f3d%253Af869%253Af677%26id%3Do-AMNCZRBmNK5rN4c-0PL4PrsEI25Rbiln7DYp8OovPbQQ%26itag%3D136%26source%3Dyoutube%26requiressl%3Dyes%26xpc%3DEgVo2aDSNQ%253D%253D%26cps%3D310%26met%3D1797516030%252C%26mh%3DVC%26mm%3D31%252C29%26mn%3Dsn-8pxuuxa-i5osd%252Csn-8pxuuxa-i5okl%26ms%3Dau%252Crdu%26mv%3Dm%26mvi%3D1%26pl%3D50%26rms%3Dau%252Cau%26pcm2%3Dno%26initcwndbps%3D2223000%26bui%3DAZIlyCjUcoLSESKQeVQQjpd8rIMyBGk90V2tfGumwqSx7HYxIL0GLQXKzLBm5WwrwQwSmg5PkUvIA-rN%26spc%3DnfZ8Zla7N-Jp2jVPSPU1knuqZh3ykwqA0hs4Ae10aeIJFUOGHUeuQwaXNU1PcQI-vA%26vprv%3D1%26svpuc%3D1%26mime%3Dvideo%252Fmp4%26rqh%3D1%26gir%3Dyes%26clen%3D159049597%26dur%3D738.833%26lmt%3D1777383228985515%26mt%3D1797515690%26fvip%3D3%26epbp%3D1%26keepalive%3Dyes%26fexp%3D51565115%252C52227522%26c%3DVISIONOS%26txp%3D6209224%26sparams%3Dexpire%252Cei%252Cip%252Cid%252Citag%252Csource%252Crequiressl%252Cxpc%252Cpcm2%252Cbui%252Cspc%252Cvprv%252Csvpuc%252Cmime%252Crqh%252Cgir%252Cclen%252Cdur%252Clmt%26sig%3DAE0s2JYwRAIgc9GBg9k-03JZ-dR3NDM9LCtzUxD4exgO1o1RzSbAEm0CIEsHBwI0rcQTUrvieiJ-gRz5TJr98__WTnxK9nYm3ru4%26lsparams%3Dcps%252Cmet%252Cmh%252Cmm%252Cmn%252Cms%252Cmv%252Cmvi%252Cpl%252Crms%252Cinitcwndbps%26lsig%3DAPaTxxMwRAIgS2BKl6vJS2rFjyxzFFMc4axwZh_cK8RyF0g9uTlvWRwCIB4DMULeW9F3UKLNMXyOKL10U49C0J0e7_jHebWwtddM}
+[2026-12-17 21:02:09] build q=2 dual videoItag=134 audio=a140 via PROXY c=VISIONOS
+[2026-12-17 21:02:09] crumb: handover bat dau — fallback q=2 itag=134 hls=NO err=unknown error
+[2026-12-17 21:02:09] playback FAILED/STALL q=2 itag=134 hls=NO via PROXY err=NSURLErrorDomain code=-1 desc=unknown error underlying=Error Domain=CoreMediaErrorDomain Code=-12660 "CFNetwork error unavailable" UserInfo={NSDescription=CFNetwork error unavailable, NSURL=http://127.0.0.1:18080/v?u=https%3A%2F%2Frr1---sn-8pxuuxa-i5osd.googlevideo.com%2Fvideoplayback%3Fexpire%3D1797537630%26ei%3D_uoja_S1Lr2o9fwPzvOVgAM%26ip%3D2402%253A800%253A61eb%253A68ab%253A4d9c%253A5f3d%253Af869%253Af677%26id%3Do-AMNCZRBmNK5rN4c-0PL4PrsEI25Rbiln7DYp8OovPbQQ%26itag%3D134%26source%3Dyoutube%26requiressl%3Dyes%26xpc%3DEgVo2aDSNQ%253D%253D%26cps%3D310%26met%3D1797516030%252C%26mh%3DVC%26mm%3D31%252C29%26mn%3Dsn-8pxuuxa-i5osd%252Csn-8pxuuxa-i5okl%26ms%3Dau%252Crdu%26mv%3Dm%26mvi%3D1%26pl%3D50%26rms%3Dau%252Cau%26pcm2%3Dno%26initcwndbps%3D2223000%26bui%3DAZIlyCjUcoLSESKQeVQQjpd8rIMyBGk90V2tfGumwqSx7HYxIL0GLQXKzLBm5WwrwQwSmg5PkUvIA-rN%26spc%3DnfZ8Zla7N-Jp2jVPSPU1knuqZh3ykwqA0hs4Ae10aeIJFUOGHUeuQwaXNU1PcQI-vA%26vprv%3D1%26svpuc%3D1%26mime%3Dvideo%252Fmp4%26rqh%3D1%26gir%3Dyes%26clen%3D44114588%26dur%3D738.833%26lmt%3D1777383227506442%26mt%3D1797515690%26fvip%3D3%26epbp%3D1%26keepalive%3Dyes%26fexp%3D51565115%252C52227522%26c%3DVISIONOS%26txp%3D6209224%26sparams%3Dexpire%252Cei%252Cip%252Cid%252Citag%252Csource%252Crequiressl%252Cxpc%252Cpcm2%252Cbui%252Cspc%252Cvprv%252Csvpuc%252Cmime%252Crqh%252Cgir%252Cclen%252Cdur%252Clmt%26sig%3DAE0s2JYwRQIgIRw3GI_1bAFKc2wcgiEzjNIURJxNsfAmoYM7N7Oaw6sCIQCTsQCBbOVlCSSvwBfdqSuN-XWQdQJ53ZzI4Tou3M1rdQ%253D%253D%26lsparams%3Dcps%252Cmet%252Cmh%252Cmm%252Cmn%252Cms%252Cmv%252Cmvi%252Cpl%252Crms%252Cinitcwndbps%26lsig%3DAPaTxxMwRAIgS2BKl6vJS2rFjyxzFFMc4axwZh_cK8RyF0g9uTlvWRwCIB4DMULeW9F3UKLNMXyOKL10U49C0J0e7_jHebWwtddM}
+[2026-12-17 21:02:09] build q=2 dual videoItag=135 audio=a140 via PROXY c=VISIONOS
+[2026-12-17 21:02:10] crumb: handover bat dau — fallback q=2 itag=135 hls=NO err=unknown error
+[2026-12-17 21:02:10] playback FAILED/STALL q=2 itag=135 hls=NO via PROXY err=NSURLErrorDomain code=-1 desc=unknown error underlying=Error Domain=CoreMediaErrorDomain Code=-12660 "CFNetwork error unavailable" UserInfo={NSDescription=CFNetwork error unavailable, NSURL=http://127.0.0.1:18080/v?u=https%3A%2F%2Frr1---sn-8pxuuxa-i5osd.googlevideo.com%2Fvideoplayback%3Fexpire%3D1797537630%26ei%3D_uoja_S1Lr2o9fwPzvOVgAM%26ip%3D2402%253A800%253A61eb%253A68ab%253A4d9c%253A5f3d%253Af869%253Af677%26id%3Do-AMNCZRBmNK5rN4c-0PL4PrsEI25Rbiln7DYp8OovPbQQ%26itag%3D135%26source%3Dyoutube%26requiressl%3Dyes%26xpc%3DEgVo2aDSNQ%253D%253D%26cps%3D310%26met%3D1797516030%252C%26mh%3DVC%26mm%3D31%252C29%26mn%3Dsn-8pxuuxa-i5osd%252Csn-8pxuuxa-i5okl%26ms%3Dau%252Crdu%26mv%3Dm%26mvi%3D1%26pl%3D50%26rms%3Dau%252Cau%26pcm2%3Dno%26initcwndbps%3D2223000%26bui%3DAZIlyCjUcoLSESKQeVQQjpd8rIMyBGk90V2tfGumwqSx7HYxIL0GLQXKzLBm5WwrwQwSmg5PkUvIA-rN%26spc%3DnfZ8Zla7N-Jp2jVPSPU1knuqZh3ykwqA0hs4Ae10aeIJFUOGHUeuQwaXNU1PcQI-vA%26vprv%3D1%26svpuc%3D1%26mime%3Dvideo%252Fmp4%26rqh%3D1%26gir%3Dyes%26clen%3D79897918%26dur%3D738.833%26lmt%3D1777383227921236%26mt%3D1797515690%26fvip%3D3%26epbp%3D1%26keepalive%3Dyes%26fexp%3D51565115%252C52227522%26c%3DVISIONOS%26txp%3D6209224%26sparams%3Dexpire%252Cei%252Cip%252Cid%252Citag%252Csource%252Crequiressl%252Cxpc%252Cpcm2%252Cbui%252Cspc%252Cvprv%252Csvpuc%252Cmime%252Crqh%252Cgir%252Cclen%252Cdur%252Clmt%26sig%3DAE0s2JYwRQIgcu8hv2YJ2bo_rH23C3o6InQv1FyXXq3vv7X_44gOsrMCIQCXwZ91uJNVA2d1En89hgu2FOxC2Tc0vCdtApDm5idbCQ%253D%253D%26lsparams%3Dcps%252Cmet%252Cmh%252Cmm%252Cmn%252Cms%252Cmv%252Cmvi%252Cpl%252Crms%252Cinitcwndbps%26lsig%3DAPaTxxMwRAIgS2BKl6vJS2rFjyxzFFMc4axwZh_cK8RyF0g9uTlvWRwCIB4DMULeW9F3UKLNMXyOKL10U49C0J0e7_jHebWwtddM}
+[2026-12-17 21:03:10] Auto: len 2 -> 1 (on dinh 60s)
+[2026-12-17 21:03:10] quality tap -> q=1 auto=NO at 0.0s
+[2026-12-17 21:03:10] crumb: handover bat dau — doi chat luong q=1 at 0.0s
+[2026-12-17 21:03:10] build q=1 HLS remux itag=136 audio=a140 c=VISIONOS (thu duong TS truoc)
+[2026-12-17 21:03:10] hls open OK session=3 video segs=132 audio segs=75 duration=738.8s vTimescale=15360 aTimescale=44100
+[2026-12-17 21:03:10] HLS open OK q=1 playlist=http://127.0.0.1:18090/3/p.m3u8
+[2026-12-17 21:03:10] crumb: handover xong — HLS session 3 q=1 at 0.0s
+[2026-12-17 21:03:10] hls NEN: yeu cau segment 0 session 3
+[2026-12-17 21:03:11] hls NEN: tra segment 0 (1435004 byte)
+[2026-12-17 21:03:11] hls NEN: yeu cau segment 1 session 3
+[2026-12-17 21:03:11] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=1 itag=136 hls=YES)
+[2026-12-17 21:03:11] hls NEN: tra segment 1 (1370144 byte)
+[2026-12-17 21:03:11] hls NEN: yeu cau segment 2 session 3
+[2026-12-17 21:03:11] hls NEN: tra segment 2 (1284416 byte)
+[2026-12-17 21:03:11] hls NEN: yeu cau segment 3 session 3
+[2026-12-17 21:03:12] hls NEN: tra segment 3 (1522612 byte)
+[2026-12-17 21:03:12] hls NEN: yeu cau segment 4 session 3
+[2026-12-17 21:03:12] hls NEN: tra segment 4 (1491592 byte)
+[2026-12-17 21:03:12] hls NEN: yeu cau segment 5 session 3
+[2026-12-17 21:03:12] hls NEN: tra segment 5 (1431056 byte)
+[2026-12-17 21:03:12] hls NEN: yeu cau segment 6 session 3
+[2026-12-17 21:03:13] hls NEN: tra segment 6 (1582584 byte)
+[2026-12-17 21:03:13] hls NEN: yeu cau segment 7 session 3
+[2026-12-17 21:03:13] hls NEN: tra segment 7 (1417144 byte)
+[2026-12-17 21:03:13] hls NEN: yeu cau segment 8 session 3
+[2026-12-17 21:03:14] hls NEN: tra segment 8 (1241552 byte)
+[2026-12-17 21:03:14] hls NEN: yeu cau segment 9 session 3
+[2026-12-17 21:03:14] hls fetch HTTP 403 range 11943017-13020807 rr1---sn-8pxuuxa-i5osd.googlevideo.com itag=136 ip=2402:800:61eb:68ab:4d9c:... exp=1797537630
+[2026-12-17 21:03:15] hls 403 — dang lay link /player moi cho BTvTJVbiJBc
+[2026-12-17 21:03:15] fetchStreams BTvTJVbiJBc: LUOT 1/8 VISIONOS (VD=CgtINmVwZ0Vu, daDangNhap=NO, pot=-)
+[2026-12-17 21:03:15] hlsManifestUrl CAP NHAT cho BTvTJVbiJBc (duong cuoi D6)
+[2026-12-17 21:03:15] streams: chon audio '' (trackId , cach dau-tien, vung vi)
+[2026-12-17 21:03:15] audio tracks: 2 ban — chon Bản âm thanh 139 (itag 139) | Bản âm thanh 139(139), Bản âm thanh 140(140)
+[2026-12-17 21:03:15] fetchStreams BTvTJVbiJBc: VISIONOS khong co progressive — lay them itag 18 tu ANDROID
+[2026-12-17 21:03:15] fetchStreams BTvTJVbiJBc: ANDROID cung khong tra progressive — stream VISIONOS khong co luoi cuoi 18
+[2026-12-17 21:03:15] hls refreshed video URL itag=136 ip=2402%3A800%3A61eb%3A68ab%3A4d9c%3A5f3d%3Af869%3Af677
+[2026-12-17 21:03:15] hls refreshed audio URL a140
+[2026-12-17 21:03:15] hls fetch HTTP 403 range 11943017-13020807 rr1---sn-8pxuuxa-i5osd.googlevideo.com itag=136 ip=2402:800:61eb:68ab:4d9c:... exp=1797537795
+[2026-12-17 21:03:15] hls 403 — thu host du phong rr1---sn-8pxuuxa-i5okl.googlevideo.com itag=136 ip=2402:800:61eb:68ab:4d9c:... exp=1797537795
+[2026-12-17 21:03:15] hls fetch HTTP 403 range 11943017-13020807 rr1---sn-8pxuuxa-i5okl.googlevideo.com itag=136 ip=2402:800:61eb:68ab:4d9c:... exp=1797537795
+[2026-12-17 21:03:15] hls 403 — bo qua buoc WARP (ham chua len; khong cho bat tay giua luc phat)
+[2026-12-17 21:03:15] hls 403 WALL fragment 11943017-13020807 (lien tiep 1) — rr1---sn-8pxuuxa-i5osd.googlevideo.com itag=136 ip=2402:800:61eb:68ab:4d9c:... exp=1797537795
+[2026-12-17 21:03:15] hls session 3 DEAD (403 wall) — khong tai them fragment
+[2026-12-17 21:03:15] hls session dead (YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn...) — kich hoat fallback (q=1 itag=136)
+[2026-12-17 21:03:15] crumb: handover bat dau — fallback q=1 itag=136 hls=YES err=YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn...
+[2026-12-17 21:03:15] playback FAILED/STALL q=1 itag=136 hls=YES via DIRECT err=TubePro code=21 desc=YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn... underlying=(null)
+[2026-12-17 21:03:15] build q=1 dual videoItag=136 audio=a140 via PROXY c=VISIONOS
+[2026-12-17 21:03:16] crumb: handover bat dau — fallback q=1 itag=136 hls=NO err=unknown error
+[2026-12-17 21:03:16] playback FAILED/STALL q=1 itag=136 hls=NO via PROXY err=NSURLErrorDomain code=-1 desc=unknown error underlying=Error Domain=CoreMediaErrorDomain Code=-12660 "CFNetwork error unavailable" UserInfo={NSDescription=CFNetwork error unavailable, NSURL=http://127.0.0.1:18080/v?u=https%3A%2F%2Frr1---sn-8pxuuxa-i5osd.googlevideo.com%2Fvideoplayback%3Fexpire%3D1797537630%26ei%3D_uoja_S1Lr2o9fwPzvOVgAM%26ip%3D2402%253A800%253A61eb%253A68ab%253A4d9c%253A5f3d%253Af869%253Af677%26id%3Do-AMNCZRBmNK5rN4c-0PL4PrsEI25Rbiln7DYp8OovPbQQ%26itag%3D136%26source%3Dyoutube%26requiressl%3Dyes%26xpc%3DEgVo2aDSNQ%253D%253D%26cps%3D310%26met%3D1797516030%252C%26mh%3DVC%26mm%3D31%252C29%26mn%3Dsn-8pxuuxa-i5osd%252Csn-8pxuuxa-i5okl%26ms%3Dau%252Crdu%26mv%3Dm%26mvi%3D1%26pl%3D50%26rms%3Dau%252Cau%26pcm2%3Dno%26initcwndbps%3D2223000%26bui%3DAZIlyCjUcoLSESKQeVQQjpd8rIMyBGk90V2tfGumwqSx7HYxIL0GLQXKzLBm5WwrwQwSmg5PkUvIA-rN%26spc%3DnfZ8Zla7N-Jp2jVPSPU1knuqZh3ykwqA0hs4Ae10aeIJFUOGHUeuQwaXNU1PcQI-vA%26vprv%3D1%26svpuc%3D1%26mime%3Dvideo%252Fmp4%26rqh%3D1%26gir%3Dyes%26clen%3D159049597%26dur%3D738.833%26lmt%3D1777383228985515%26mt%3D1797515690%26fvip%3D3%26epbp%3D1%26keepalive%3Dyes%26fexp%3D51565115%252C52227522%26c%3DVISIONOS%26txp%3D6209224%26sparams%3Dexpire%252Cei%252Cip%252Cid%252Citag%252Csource%252Crequiressl%252Cxpc%252Cpcm2%252Cbui%252Cspc%252Cvprv%252Csvpuc%252Cmime%252Crqh%252Cgir%252Cclen%252Cdur%252Clmt%26sig%3DAE0s2JYwRAIgc9GBg9k-03JZ-dR3NDM9LCtzUxD4exgO1o1RzSbAEm0CIEsHBwI0rcQTUrvieiJ-gRz5TJr98__WTnxK9nYm3ru4%26lsparams%3Dcps%252Cmet%252Cmh%252Cmm%252Cmn%252Cms%252Cmv%252Cmvi%252Cpl%252Crms%252Cinitcwndbps%26lsig%3DAPaTxxMwRAIgS2BKl6vJS2rFjyxzFFMc4axwZh_cK8RyF0g9uTlvWRwCIB4DMULeW9F3UKLNMXyOKL10U49C0J0e7_jHebWwtddM}
+[2026-12-17 21:03:16] build q=2 dual videoItag=134 audio=a140 via PROXY c=VISIONOS
+[2026-12-17 21:03:17] crumb: handover bat dau — fallback q=2 itag=134 hls=NO err=unknown error
+[2026-12-17 21:03:17] playback FAILED/STALL q=2 itag=134 hls=NO via PROXY err=NSURLErrorDomain code=-1 desc=unknown error underlying=Error Domain=CoreMediaErrorDomain Code=-12660 "CFNetwork error unavailable" UserInfo={NSDescription=CFNetwork error unavailable, NSURL=http://127.0.0.1:18080/v?u=https%3A%2F%2Frr1---sn-8pxuuxa-i5osd.googlevideo.com%2Fvideoplayback%3Fexpire%3D1797537630%26ei%3D_uoja_S1Lr2o9fwPzvOVgAM%26ip%3D2402%253A800%253A61eb%253A68ab%253A4d9c%253A5f3d%253Af869%253Af677%26id%3Do-AMNCZRBmNK5rN4c-0PL4PrsEI25Rbiln7DYp8OovPbQQ%26itag%3D134%26source%3Dyoutube%26requiressl%3Dyes%26xpc%3DEgVo2aDSNQ%253D%253D%26cps%3D310%26met%3D1797516030%252C%26mh%3DVC%26mm%3D31%252C29%26mn%3Dsn-8pxuuxa-i5osd%252Csn-8pxuuxa-i5okl%26ms%3Dau%252Crdu%26mv%3Dm%26mvi%3D1%26pl%3D50%26rms%3Dau%252Cau%26pcm2%3Dno%26initcwndbps%3D2223000%26bui%3DAZIlyCjUcoLSESKQeVQQjpd8rIMyBGk90V2tfGumwqSx7HYxIL0GLQXKzLBm5WwrwQwSmg5PkUvIA-rN%26spc%3DnfZ8Zla7N-Jp2jVPSPU1knuqZh3ykwqA0hs4Ae10aeIJFUOGHUeuQwaXNU1PcQI-vA%26vprv%3D1%26svpuc%3D1%26mime%3Dvideo%252Fmp4%26rqh%3D1%26gir%3Dyes%26clen%3D44114588%26dur%3D738.833%26lmt%3D1777383227506442%26mt%3D1797515690%26fvip%3D3%26epbp%3D1%26keepalive%3Dyes%26fexp%3D51565115%252C52227522%26c%3DVISIONOS%26txp%3D6209224%26sparams%3Dexpire%252Cei%252Cip%252Cid%252Citag%252Csource%252Crequiressl%252Cxpc%252Cpcm2%252Cbui%252Cspc%252Cvprv%252Csvpuc%252Cmime%252Crqh%252Cgir%252Cclen%252Cdur%252Clmt%26sig%3DAE0s2JYwRQIgIRw3GI_1bAFKc2wcgiEzjNIURJxNsfAmoYM7N7Oaw6sCIQCTsQCBbOVlCSSvwBfdqSuN-XWQdQJ53ZzI4Tou3M1rdQ%253D%253D%26lsparams%3Dcps%252Cmet%252Cmh%252Cmm%252Cmn%252Cms%252Cmv%252Cmvi%252Cpl%252Crms%252Cinitcwndbps%26lsig%3DAPaTxxMwRAIgS2BKl6vJS2rFjyxzFFMc4axwZh_cK8RyF0g9uTlvWRwCIB4DMULeW9F3UKLNMXyOKL10U49C0J0e7_jHebWwtddM}
+[2026-12-17 21:03:17] build q=2 dual videoItag=135 audio=a140 via PROXY c=VISIONOS
+[2026-12-17 21:03:17] crumb: handover bat dau — fallback q=2 itag=135 hls=NO err=unknown error
+[2026-12-17 21:03:17] playback FAILED/STALL q=2 itag=135 hls=NO via PROXY err=NSURLErrorDomain code=-1 desc=unknown error underlying=Error Domain=CoreMediaErrorDomain Code=-12660 "CFNetwork error unavailable" UserInfo={NSDescription=CFNetwork error unavailable, NSURL=http://127.0.0.1:18080/v?u=https%3A%2F%2Frr1---sn-8pxuuxa-i5osd.googlevideo.com%2Fvideoplayback%3Fexpire%3D1797537630%26ei%3D_uoja_S1Lr2o9fwPzvOVgAM%26ip%3D2402%253A800%253A61eb%253A68ab%253A4d9c%253A5f3d%253Af869%253Af677%26id%3Do-AMNCZRBmNK5rN4c-0PL4PrsEI25Rbiln7DYp8OovPbQQ%26itag%3D135%26source%3Dyoutube%26requiressl%3Dyes%26xpc%3DEgVo2aDSNQ%253D%253D%26cps%3D310%26met%3D1797516030%252C%26mh%3DVC%26mm%3D31%252C29%26mn%3Dsn-8pxuuxa-i5osd%252Csn-8pxuuxa-i5okl%26ms%3Dau%252Crdu%26mv%3Dm%26mvi%3D1%26pl%3D50%26rms%3Dau%252Cau%26pcm2%3Dno%26initcwndbps%3D2223000%26bui%3DAZIlyCjUcoLSESKQeVQQjpd8rIMyBGk90V2tfGumwqSx7HYxIL0GLQXKzLBm5WwrwQwSmg5PkUvIA-rN%26spc%3DnfZ8Zla7N-Jp2jVPSPU1knuqZh3ykwqA0hs4Ae10aeIJFUOGHUeuQwaXNU1PcQI-vA%26vprv%3D1%26svpuc%3D1%26mime%3Dvideo%252Fmp4%26rqh%3D1%26gir%3Dyes%26clen%3D79897918%26dur%3D738.833%26lmt%3D1777383227921236%26mt%3D1797515690%26fvip%3D3%26epbp%3D1%26keepalive%3Dyes%26fexp%3D51565115%252C52227522%26c%3DVISIONOS%26txp%3D6209224%26sparams%3Dexpire%252Cei%252Cip%252Cid%252Citag%252Csource%252Crequiressl%252Cxpc%252Cpcm2%252Cbui%252Cspc%252Cvprv%252Csvpuc%252Cmime%252Crqh%252Cgir%252Cclen%252Cdur%252Clmt%26sig%3DAE0s2JYwRQIgcu8hv2YJ2bo_rH23C3o6InQv1FyXXq3vv7X_44gOsrMCIQCXwZ91uJNVA2d1En89hgu2FOxC2Tc0vCdtApDm5idbCQ%253D%253D%26lsparams%3Dcps%252Cmet%252Cmh%252Cmm%252Cmn%252Cms%252Cmv%252Cmvi%252Cpl%252Crms%252Cinitcwndbps%26lsig%3DAPaTxxMwRAIgS2BKl6vJS2rFjyxzFFMc4axwZh_cK8RyF0g9uTlvWRwCIB4DMULeW9F3UKLNMXyOKL10U49C0J0e7_jHebWwtddM}
+[2026-12-17 21:03:58] background task het han — dung tai nen
+[2026-12-17 21:08:20] background task re-arm lan 1 (phat nen van BAT)
