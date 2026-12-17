@@ -986,3 +986,58 @@
 [2026-12-17 17:37:21] VOIP-SOCKET prune: 0 socket chet (adopted=1)
 [2026-12-17 17:37:21] AUDIO-BG: khong bat (congTac=BAT, dangGoi=khong, dangPhat=co)
 [2026-12-17 17:37:21] App xuong nen — gui log
+[2026-12-17 17:37:26] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone4-1/Z***3639.txt","sha":"3049e2e3a2920805b5763521ce25d6e8ee15f79f"}
+[2026-12-17 17:37:35] LP: poll #8 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-17 17:37:40] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-17 17:37:40] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-17 17:37:40] AUDIO-BG: dung audio im lang (len foreground)
+[2026-12-17 17:37:45] LP: voip act=cancel ts=***3863 tuoi=2s params=co uidN=co
+[2026-12-17 17:37:45] LP: voip cancel FRESH -> xu ly goi nho (dang=so/len8 act=cancel tuoi=2s)
+[2026-12-17 17:37:45] LP: poll #9 ok kieu=30 lastActionId=***3390 qs={14:***4073,17:***6250,18:***6250,19:***7540,20:***0496,4:***3390,5:***4073,603_0:***4073,603_1:***4073,604_0:***4073} controls=1 voip=1 khac={}
+[2026-12-17 17:37:45] CALL WS: nhan act=cancel dang=so/len8 nhom=khong
+[2026-12-17 17:37:45] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-17 17:37:45] CALL: voip act=cancel khong khop dang callId nao da ghi nhan cua cuoc hien tai (nhan dang=so/len8, trangThai=khong co cuoc) — bo qua, khong pha cuoc dang dien ra
+[2026-12-17 17:37:45] WS: control act_type=voip act=cancel dang=so/len8 keys=act_type,act,data
+[2026-12-17 17:37:45] CALL WS: LA — act=cancel dang=so/len8 nhan duoc nhung KHONG CO cuoc goi nao dang mo (co the la cuoc DEN bi mat request/invite)
+[2026-12-17 17:37:45] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-17 17:37:45] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-17 17:37:45] CALL-UI: mo-cho noi-dung: container frame={{0, 0}, {320, 480}} superview=UIWindow window=UIWindow subviews=2 card frame={{10, 70}, {300, 340}} cardBG=UIDeviceWhiteColorSpace 1 1 ten='Mai Trung Hiếu' nut1='Gọi lại' frame={{20, 226}, {120, 52}} nut2='Đóng' frame={{160, 226}, {120, 52}}
+[2026-12-17 17:37:45] CALL-UI: mo-cho window-hierarchy: windows=1 keyWindow=0x1e83b690 delegateWindow=0x1e83b690
+[2026-12-17 17:37:45] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-17 17:37:45] CALL-UI: mo-cho window[0]: class=UIWindow ptr=0x1e83b690 key=YES hidden=NO alpha=1.00 level=0 frame={{0, 0}, {320, 480}}
+[2026-12-17 17:37:45] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-17 17:37:45] CALL-UI: mo-cho window-hierarchy: container hidden=NO alpha=1.00 window=0x1e83b690 window==keyWindow?YES window==delegateWindow?YES index=1/2 superview=UIWindow
+[2026-12-17 17:37:45] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-17 17:37:45] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-17 17:37:45] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-17 17:37:45] CALL WS: voip act=cancel caller=co nhom=khong dang=so/len8 video=NO
+[2026-12-17 17:37:45] WS: recv v=1 cmd=501 subCmd=0
+[2026-12-17 17:37:45] Nhan tin: 1 tin 1-1 (cmd 501) msgType=[0]
+[2026-12-17 17:37:45] CALL-UI: nhac chuong play=OK
+[2026-12-17 17:37:45] CALL-UI: UI cuoc goi den DA HIEN (cho) Mai Trung Hiếu dang=so/len8 nguon=LP-cancel
+[2026-12-17 17:37:45] NOTIFY: da dang (incoming-call, badge=1)
+[2026-12-17 17:37:45] CALL-UI: mo UI cuoc goi den (caller=Mai Trung Hiếu dang=so/len8 nguon=LP-cancel tuoi<=5s, cho invite 10s)
+[2026-12-17 17:37:45] NOTIFY: da nhan local notification (type=incoming-call, appState=0)
+[2026-12-17 17:37:45] NOTIFY: thong bao toi luc app dang mo (khong phai bam) — khong mo lai UI
+[2026-12-17 17:37:45] CALL WS: nhan act=cancel dang=so/len8 nhom=khong
+[2026-12-17 17:37:45] CALL: voip act=cancel khong khop dang callId nao da ghi nhan cua cuoc hien tai (nhan dang=so/len8, trangThai=khong co cuoc) — bo qua, khong pha cuoc dang dien ra
+[2026-12-17 17:37:45] CALL WS: LA — act=cancel dang=so/len8 nhan duoc nhung KHONG CO cuoc goi nao dang mo (co the la cuoc DEN bi mat request/invite)
+[2026-12-17 17:37:45] CALL-UI: bo qua (UI cho dang mo cho cung cuoc goi dang=so/len8)
+[2026-12-17 17:37:45] CALLMSG: tin 'Cuộc gọi' cua server (thread=***4600 isMine=NO msgType=0 ts=***5475) — dich thanh xem truoc phan biet duoc
+[2026-12-17 17:37:45] CALL-UI: bo qua (UI cho dang mo cho cung cuoc goi dang=rong)
+[2026-12-17 17:37:45] CALL-UI: kiem-tra-lai 0.3s noi-dung: container frame={{0, 0}, {320, 480}} superview=UIWindow window=UIWindow subviews=2 card frame={{10, 70}, {300, 340}} cardBG=UIDeviceWhiteColorSpace 1 1 ten='Mai Trung Hiếu' nut1='Gọi lại' frame={{20, 226}, {120, 52}} nut2='Đóng' frame={{160, 226}, {120, 52}}
+[2026-12-17 17:37:45] CALL-UI: kiem-tra-lai 0.3s window-hierarchy: windows=1 keyWindow=0x1e83b690 delegateWindow=0x1e83b690
+[2026-12-17 17:37:45] CALL-UI: kiem-tra-lai 0.3s window[0]: class=UIWindow ptr=0x1e83b690 key=YES hidden=NO alpha=1.00 level=0 frame={{0, 0}, {320, 480}}
+[2026-12-17 17:37:45] CALL-UI: kiem-tra-lai 0.3s window-hierarchy: container hidden=NO alpha=1.00 window=0x1e83b690 window==keyWindow?YES window==delegateWindow?YES index=1/2 superview=UIWindow
+[2026-12-17 17:37:45] CALL-UI: render-kiem-tra: pixel sang=6868 (tong 12288) — >0 nghia la hierarchy VE DUOC ra bitmap, 0 nghia la hierarchy rong/hong
+[2026-12-17 17:37:47] CALL-UI: bam nut phu 'Đóng' (frame={{160, 226}, {120, 52}}, pending=YES missed=NO)
+[2026-12-17 17:37:47] CALL-UI: dong UI cho (thu cong) dang=so/len8
+[2026-12-17 17:37:47] CALL-UI: dong UI cho (thu cong) caller=Mai Trung Hiếu dang=so/len8 — chi ghi goi nho, khong hien lai man
+[2026-12-17 17:37:49] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-17 17:37:49] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-17 17:37:49] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=9.9s
+[2026-12-17 17:37:49] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-17 17:37:49] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-17 17:37:49] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-17 17:37:49] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-17 17:37:49] App xuong nen — gui log
