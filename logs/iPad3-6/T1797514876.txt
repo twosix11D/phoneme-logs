@@ -232,3 +232,21 @@
 [2026-12-17 20:56:12] nen+10s player: video rate=0.00 audio rate=-1.00 pip=TAT audioSession=song
 [2026-12-17 20:58:56] background task het han — dung tai nen
 [2026-12-17 21:02:08] background task re-arm lan 1 (phat nen van BAT)
+[2026-12-17 21:02:08] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
+[2026-12-17 21:02:08] vao nen — background task bat dau (phat am thanh tiep tuc)
+[2026-12-17 21:02:08] gian doan am thanh BAT DAU - video rate=0.00 (cho het gian doan)
+[2026-12-17 21:02:11] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPad3-6/T1797514876.txt","sha":"eee0cf1c94d443d97c50b3d34a336c85e9503309"}
+[2026-12-17 21:02:12] nen+3s: state=0 bgConLai=-1s
+[2026-12-17 21:02:19] nen+10s: state=0 bgConLai=-1s
+[2026-12-17 21:02:37] playback STALL >12s at 1374.9s (q=0 itag=137 hls=YES) — kich hoat fallback
+[2026-12-17 21:02:37] crumb: handover bat dau — fallback q=0 itag=137 hls=YES err=Video bị kẹt, không tải được dữ liệu.
+[2026-12-17 21:02:37] playback FAILED/STALL q=0 itag=137 hls=YES via DIRECT err=TubePro code=20 desc=Video bị kẹt, không tải được dữ liệu. underlying=(null)
+[2026-12-17 21:02:37] proxy started on 127.0.0.1:18080
+[2026-12-17 21:02:37] build q=0 dual videoItag=137 audio=a140 via PROXY c=VISIONOS
+[2026-12-17 21:02:37] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 1374.9s)
+[2026-12-17 21:02:37] proxy dual write EPIPE x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-17 21:02:48] proxy dual write EPIPE x11 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-17 21:02:48] item KHONG ReadyToPlay sau 10s (q=0 itag=137 hls=NO, lien tiep 1) — coi nhu loi, chuyen duong
+[2026-12-17 21:02:48] crumb: handover bat dau — fallback q=0 itag=137 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
+[2026-12-17 21:02:48] playback FAILED/STALL q=0 itag=137 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
+[2026-12-17 21:02:48] build q=0 dual videoItag=137 audio=a140 via DIRECT c=VISIONOS
