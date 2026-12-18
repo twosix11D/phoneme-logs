@@ -1,270 +1,4 @@
-DIRECT err=TubePro code=20 desc=Video bị kẹt, không tải được dữ liệu. underlying=(null)
-[2026-12-05 09:25:22] proxy started on 127.0.0.1:18080
-[2026-12-05 09:25:22] build q=1 dual videoItag=136 audio=a140 via PROXY c=VISIONOS
-[2026-12-05 09:25:22] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 12.5s)
-[2026-12-05 09:25:23] proxy dual write EPIPE x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-05 09:25:32] item KHONG ReadyToPlay sau 10s (q=1 itag=136 hls=NO, lien tiep 1) — coi nhu loi, chuyen duong
-[2026-12-05 09:25:32] crumb: handover bat dau — fallback q=1 itag=136 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-05 09:25:32] playback FAILED/STALL q=1 itag=136 hls=NO via PROXY err=TurboTV-Ready code=32 desc=Video tải quá lâu, chuyển sang đường khác. underlying=(null)
-[2026-12-05 09:25:32] build q=1 dual videoItag=136 audio=a140 via DIRECT c=VISIONOS
-[2026-12-05 09:25:35] ready: video tracks=1 audio tracks=0 videoSize=1280x720 (q=1 itag=136 hls=NO)
-[2026-12-05 09:25:35] first frame at 0.3s (q=1 itag=136 hls=NO)
-[2026-12-05 09:29:11] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
-[2026-12-05 09:29:11] vao nen — background task bat dau (phat am thanh tiep tuc)
-[2026-12-05 09:29:11] vao nen v1.17.29: video rate=1.00 audio rate=1.00 userPaused=NO hls=NO pip=khong (phat nen BAT — khong pause)
-[2026-12-05 09:29:12] nen+1s player: video rate=0.00 audio rate=1.00 pip=TAT audioSession=song
-[2026-12-05 09:29:14] nen+3s: state=0 bgConLai=-1s
-[2026-12-05 09:29:15] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone7-2/T1796396954.txt","sha":"b267db26c5ef7532a6cc861a53a9cf8b83cfde46"}
-[2026-12-05 09:29:18] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
-[2026-12-05 09:29:18] vao nen — background task bat dau (phat am thanh tiep tuc)
-[2026-12-05 09:29:18] vao nen v1.17.29: video rate=0.00 audio rate=0.00 userPaused=YES hls=NO pip=khong (phat nen BAT — khong pause)
-[2026-12-05 09:29:19] nen+1s player: video rate=0.00 audio rate=0.00 pip=TAT audioSession=song
-[2026-12-05 09:29:21] nen+10s: state=2 bgConLai=177s
-[2026-12-05 09:29:21] nen+10s player: video rate=0.00 audio rate=0.00 pip=TAT audioSession=song
-[2026-12-05 09:29:21] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone7-2/T1796396954.txt","sha":"60fef9e41ca08c420c96858a6c8b0b33f4a5b7b4"}
-[2026-12-05 09:29:21] nen+3s: state=2 bgConLai=177s
-[2026-12-05 09:29:21] nen+3s player: video rate=0.00 audio rate=0.00 pip=TAT audioSession=song
-[2026-12-05 09:29:28] nen+10s: state=2 bgConLai=170s
-[2026-12-05 09:29:28] nen+10s player: video rate=0.00 audio rate=0.00 pip=TAT audioSession=song
-[2026-12-05 09:32:14] background task het han — dung tai nen
-[2026-12-05 09:32:14] background task re-arm lan 1 (phat nen van BAT)
-[2026-12-05 11:49:30] log-upload: phien T1796446170 (file se la logs/<may>/T1796446170.txt tren kho phoneme-logs)
-[2026-12-05 11:49:30] settings restore: khong co file fallback — dung defaults
-[2026-12-05 11:49:30] TurboTV v1.17.29 launch iPhone7,2 iOS 12.5.7 60fps=YES theme=Midnight Blue streamClient=VISIONOS
-[2026-12-05 11:49:30] settings launch: vung=VN lang=vi theme=1 blurPx=36 audioLang=1 | prefs /var/mobile/Containers/Data/Application/D5906D87-CC06-494A-AD26-4E2DD01692DB/Library/Preferences/com.bun.tubepro.plist ton tai=YES ghi-duoc=YES owner=mobile (thu muc ghi-duoc=YES) | fallback keys=(khong co file)
-[2026-12-05 11:49:30] settings launch: home=/var/mobile/Containers/Data/Application/D5906D87-CC06-494A-AD26-4E2DD01692DB log=/var/mobile/Containers/Data/Application/D5906D87-CC06-494A-AD26-4E2DD01692DB/Documents/tubepro-log.txt ton tai=YES settingsFile=/var/mobile/Containers/Data/Application/D5906D87-CC06-494A-AD26-4E2DD01692DB/Documents/tubepro-settings.plist ton tai=NO seq defaults=0 file=0 gist token=CHUA CO tu-dong-gui=TAT
-[2026-12-05 11:49:30] phien truoc — crumb cuoi: handover bat dau — fallback q=1 itag=136 hls=NO err=Video tải quá lâu, chuyển sang đường khác.
-[2026-12-05 11:49:30] phien truoc: [2026-12-05 09:29:28] nen+10s player: video rate=0.00 audio rate=0.00 pip=TAT audioSession=song
-[2026-12-05 11:49:30] phien truoc: [2026-12-05 09:32:14] background task het han — dung tai nen
-[2026-12-05 11:49:30] phien truoc: [2026-12-05 09:32:14] background task re-arm lan 1 (phat nen van BAT)
-[2026-12-05 11:49:30] gist tu dong: TAT — bo qua
-[2026-12-05 11:49:30] launch firstframe: root=fallback-an-toan ios=12.5.7 theme=1 (Midnight Blue) glass=TAT (os-ho-tro-kinh=CO) vung=VN
-[2026-12-05 11:49:30] firstlaunch: da co vung VN — vao thang tab chinh
-[2026-12-05 11:49:30] feed shown: 20 videos (home)
-[2026-12-05 11:49:31] visitorData CAP NHAT tu /player aqz-KE-bpKQ (cu: ? -> moi: CgtpQmZVUHJi)
-[2026-12-05 11:49:31] visitorData seed qua IOS OK (VD=CgtpQmZVUHJi)
-[2026-12-05 11:49:32] home browse: 0 video, 0 chip, continuation CO
-[2026-12-05 11:49:32] home browse THAT BAI/0 video (khong co video) — fallback search theo vung
-[2026-12-05 11:49:32] search 'tin tức': 20 video + 0 kenh
-[2026-12-05 11:49:32] search 'bóng đá': 20 video + 0 kenh
-[2026-12-05 11:49:33] search 'hài hước': 17 video + 0 kenh
-[2026-12-05 11:49:33] search 'nhạc': 20 video + 0 kenh
-[2026-12-05 11:49:33] home region VN (🇻🇳 Việt Nam): 25 videos
-[2026-12-05 11:49:35] search 'trò chơi': 20 video + 0 kenh
-[2026-12-05 11:49:37] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:49:37] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:49:37] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:49:37] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:49:37] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:49:37] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:49:47] search 'trò chơi': 20 video + 0 kenh
-[2026-12-05 11:49:49] search 'trò chơi': 0 video + 5 kenh
-[2026-12-05 11:49:49] thumb FAILED av_UCjycOOSIwnYupZC4yIW87_A (unsupported URL) — thu lai 1 lan
-[2026-12-05 11:49:49] thumb FAILED av_UCjycOOSIwnYupZC4yIW87_A (that bai 1/12)
-[2026-12-05 11:49:49] thumb FAILED av_UCWX3F7T-mMYdSMWse0ZAvKA (unsupported URL) — thu lai 1 lan
-[2026-12-05 11:49:49] thumb FAILED av_UCWX3F7T-mMYdSMWse0ZAvKA (that bai 2/13)
-[2026-12-05 11:49:49] thumb FAILED av_UCPXf5pyewtVYXxmlwjx9mlA (unsupported URL) — thu lai 1 lan
-[2026-12-05 11:49:49] thumb FAILED av_UCc_gMV4N9vJtpy7GcMUHaVw (unsupported URL) — thu lai 1 lan
-[2026-12-05 11:49:49] thumb FAILED av_UCgMYi9mg7rrzNhqUIykXwZw (unsupported URL) — thu lai 1 lan
-[2026-12-05 11:49:49] thumb FAILED av_UCPXf5pyewtVYXxmlwjx9mlA (that bai 3/14)
-[2026-12-05 11:49:49] thumb FAILED av_UCc_gMV4N9vJtpy7GcMUHaVw (that bai 4/15)
-[2026-12-05 11:49:49] thumb FAILED av_UCgMYi9mg7rrzNhqUIykXwZw (that bai 5/16)
-[2026-12-05 11:49:52] search 'trò chơi': 20 video + 0 kenh
-[2026-12-05 11:49:56] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
-[2026-12-05 11:49:56] vao nen — background task bat dau (phat am thanh tiep tuc)
-[2026-12-05 11:49:59] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone7-2/T1796446170.txt","sha":"5d45de5ffbdf22d70076f1595ed8910d6ee41c9b"}
-[2026-12-05 11:49:59] nen+3s: state=1 bgConLai=-1s
-[2026-12-05 11:50:07] nen+10s: state=0 bgConLai=-1s
-[2026-12-05 11:50:12] search 'trò chơi': 20 video + 0 kenh
-[2026-12-05 11:50:13] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:50:13] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:50:13] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:50:13] thumb: thanh cong 15, that bai 5 (tong 20)
-[2026-12-05 11:50:13] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:50:15] search 'trò chơi': 20 video + 0 kenh
-[2026-12-05 11:50:15] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:50:15] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:50:19] search 'trò chơi': 20 video + 0 kenh
-[2026-12-05 11:50:19] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:50:20] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:50:26] search 'trò chơi': 20 video + 0 kenh
-[2026-12-05 11:50:26] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:50:26] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:50:27] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:50:27] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:50:29] search 'trò chơi': 20 video + 0 kenh
-[2026-12-05 11:50:35] search 'trò chơi': 0 video + 0 kenh
-[2026-12-05 11:50:35] search 'trò chơi' 0 ket qua — contents keys=(
-    sectionListRenderer
-)
-[2026-12-05 11:50:41] search 'trò chơi': 20 video + 0 kenh
-[2026-12-05 11:50:43] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:50:43] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:50:43] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:50:43] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:50:55] thumb: thanh cong 35, that bai 5 (tong 40)
-[2026-12-05 11:51:02] dislikes: 11
-[2026-12-05 11:51:02] sponsorblock: video khong co doan bo qua
-[2026-12-05 11:51:03] fetchStreams p51qTSVKU-4: LUOT 1/8 VISIONOS (VD=CgtpQmZVUHJi, daDangNhap=NO, pot=-)
-[2026-12-05 11:51:03] fetchWatchdog reset luot 1 (da cho 0s, cua so moi 120s, cap 150s)
-[2026-12-05 11:51:03] visitorData CAP NHAT tu /player p51qTSVKU-4 (cu: CgtpQmZVUHJi -> moi: CgtpQmZVUHJi)
-[2026-12-05 11:51:03] hlsManifestUrl CAP NHAT cho p51qTSVKU-4 (duong cuoi D6)
-[2026-12-05 11:51:03] streams: chon audio '' (trackId , cach dau-tien, vung vi)
-[2026-12-05 11:51:03] audio tracks: 4 ban — chon Bản âm thanh 139 (itag 139) | Bản âm thanh 139(139), Bản âm thanh 139(139), Bản âm thanh 140(140), Bản âm thanh 140(140)
-[2026-12-05 11:51:03] fetchStreams p51qTSVKU-4: VISIONOS khong co progressive — lay them itag 18 tu ANDROID
-[2026-12-05 11:51:03] fetchStreams p51qTSVKU-4: da gop progressive ANDROID (18/22/37) vao stream VISIONOS
-[2026-12-05 11:51:03] fetchStreams p51qTSVKU-4 c=VISIONOS keys=(
-    18,
-    a140,
-    "a140-index",
-    "a140-init",
-    audioItag,
-    audioTracks,
-    captionTracks,
-    v133,
-    "v133-index",
-    "v133-init",
-    v134,
-    "v134-index",
-    "v134-init",
-    v135,
-    "v135-index",
-    "v135-init",
-    v160,
-    "v160-index",
-    "v160-init",
-    v298,
-    "v298-index",
-    "v298-init",
-    v299,
-    "v299-index",
-    "v299-init"
-) duration=97
-[2026-12-05 11:51:03] chat luong mac dinh: 720p -> q=1 auto=NO
-[2026-12-05 11:51:03] build q=1 HLS remux itag=298 audio=a140 c=VISIONOS (thu duong TS truoc)
-[2026-12-05 11:51:03] hls proxy started on 127.0.0.1:18090
-[2026-12-05 11:51:03] hls open OK session=1 video segs=19 audio segs=10 duration=97.0s vTimescale=59619 aTimescale=44100
-[2026-12-05 11:51:03] HLS open OK q=1 playlist=http://127.0.0.1:18090/1/p.m3u8
-[2026-12-05 11:51:03] crumb: handover xong — HLS session 1 q=1 at 0.0s
-[2026-12-05 11:51:03] sabr TVHTML5 /player khong co SABR URL (playability UNPLAYABLE) — thu ANDROID
-[2026-12-05 11:51:04] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=1 itag=298 hls=YES)
-[2026-12-05 11:51:04] sabr mo session ANDROID SABR OK (du phong)
-[2026-12-05 11:51:04] watchNext p51qTSVKU-4: 12 goi y, 0 chuong
-[2026-12-05 11:51:05] first frame at 0.5s (q=1 itag=298 hls=YES)
-[2026-12-05 11:51:05] related: 12 video (OK)
-[2026-12-05 11:51:05] back: thu nho mini player — 🇻🇳Nói Từ Trên Nhịp. (3 LEVEL) | Trò Chơi Giải Trí Cuối Tuần - phiên bản SIÊU LÍU LƯỠI
-[2026-12-05 11:51:05] mini player: hien the mini — 🇻🇳Nói Từ Trên Nhịp. (3 LEVEL) | Trò Chơi Giải Trí Cuối Tuần - phiên bản SIÊU LÍU LƯỠI
-[2026-12-05 11:51:05] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:05] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:05] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:06] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:06] watch panels: 0 chuong, 16 binh luan (co ma dang)
-[2026-12-05 11:51:06] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:06] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:06] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:06] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:06] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:06] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:07] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:07] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:07] sabr PO solver status: scriptsLoaded
-[2026-12-05 11:51:07] dislikes: 11
-[2026-12-05 11:51:07] sponsorblock: video khong co doan bo qua
-[2026-12-05 11:51:07] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:07] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:07] thumb: thanh cong 55, that bai 5 (tong 60)
-[2026-12-05 11:51:07] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:07] sabr PO token: Create tra HTTP 403 (key co the bi khoa)
-[2026-12-05 11:51:07] sabr PO token: challenge khong giai duoc
-[2026-12-05 11:51:07] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:07] sabr PO token: khong san sang (qua 70s hoac BotGuard loi) — thu SABR khong token
-[2026-12-05 11:51:08] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:08] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:08] SABR gan vao HLS session 1 (itag 298)
-[2026-12-05 11:51:08] mini player: nhan lai p51qTSVKU-4 (hls YES)
-[2026-12-05 11:51:08] first frame at 3.7s (q=1 itag=298 hls=YES)
-[2026-12-05 11:51:08] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:08] related: 12 video (OK)
-[2026-12-05 11:51:08] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:08] MEMORY WARNING — bo nho trong 21 MB — xa session cu + cache thumb
-[2026-12-05 11:51:08] memory — evict HLS sessions cu, giu session 1
-[2026-12-05 11:51:08] thumb cache cleared (memory warning)
-[2026-12-05 11:51:08] thumb: thanh cong 75, that bai 5 (tong 80)
-[2026-12-05 11:51:08] thumb disk cache: da tia ve 200 file
-[2026-12-05 11:51:08] watch panels: 0 chuong, 16 binh luan (co ma dang)
-[2026-12-05 11:51:08] sabr SABR URL: https://rr10---sn-42u-nboz6.googlevideo.com/videoplayback?expire=1796467864&ei=OJgTa5CsGb6YvcAP_7mbeQ&ip=2405%3A4803%3A5...
-[2026-12-05 11:51:09] sabr SABR error part: sabr.no_video_selected
-[2026-12-05 11:51:09] hls audio 5 SABR loi — thu Direct
-[2026-12-05 11:51:09] sabr SABR cookie moi: 34 byte (backoff 0ms)
-[2026-12-05 11:51:09] hls audio 6 SABR loi — thu Direct
-[2026-12-05 11:51:09] hls SABR tat trong session 1 (loi 2 segment lien tiep) — chi dung Direct
-[2026-12-05 11:51:10] player layout landscape: view={{0, 0}, {568, 320}} container={{0, 0}, {568, 320}} controlBar={{0, 256}, {568, 64}}
-[2026-12-05 11:51:38] long press 2x: bat
-[2026-12-05 11:51:38] long press 2x: tat
-[2026-12-05 11:52:40] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
-[2026-12-05 11:52:40] vao nen — background task bat dau (phat am thanh tiep tuc)
-[2026-12-05 11:52:40] vao nen v1.17.29: video rate=1.00 audio rate=-1.00 userPaused=NO hls=YES pip=khong (phat nen BAT — khong pause)
-[2026-12-05 11:52:41] nen+1s player: video rate=0.00 audio rate=-1.00 pip=TAT audioSession=song
-[2026-12-05 11:52:42] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=1 itag=298 hls=YES)
-[2026-12-05 11:52:43] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone7-2/T1796446170.txt","sha":"66335ce420544535d8f7eff8d49abd404d703647"}
-[2026-12-05 11:52:44] nen+3s: state=2 bgConLai=-1s
-[2026-12-05 11:52:44] nen+3s player: video rate=0.00 audio rate=-1.00 pip=TAT audioSession=song
-[2026-12-05 11:52:46] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=1 itag=298 hls=YES)
-[2026-12-05 11:52:51] nen+10s: state=0 bgConLai=-1s
-[2026-12-05 11:52:56] playback STALL >12s at 0.8s (q=1 itag=298 hls=YES) — kich hoat fallback
-[2026-12-05 11:52:56] crumb: handover bat dau — fallback q=1 itag=298 hls=YES err=Video bị kẹt, không tải được dữ liệu.
-[2026-12-05 11:52:56] playback FAILED/STALL q=1 itag=298 hls=YES via DIRECT err=TubePro code=20 desc=Video bị kẹt, không tải được dữ liệu. underlying=(null)
-[2026-12-05 11:52:56] proxy started on 127.0.0.1:18080
-[2026-12-05 11:52:56] build q=1 dual videoItag=298 audio=a140 via PROXY c=VISIONOS
-[2026-12-05 11:52:56] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 0.9s)
-[2026-12-05 11:52:57] ready: video tracks=1 audio tracks=0 videoSize=1280x720 (q=1 itag=298 hls=NO)
-[2026-12-05 11:52:57] proxy dual write EPIPE x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-05 11:52:57] first frame at 0.9s (q=1 itag=298 hls=NO)
-[2026-12-05 11:53:30] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
-[2026-12-05 11:53:30] vao nen — background task bat dau (phat am thanh tiep tuc)
-[2026-12-05 11:53:30] vao nen v1.17.29: video rate=1.00 audio rate=1.00 userPaused=NO hls=NO pip=khong (phat nen BAT — khong pause)
-[2026-12-05 11:53:31] nen+1s player: video rate=0.00 audio rate=1.00 pip=TAT audioSession=song
-[2026-12-05 11:53:32] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone7-2/T1796446170.txt","sha":"7239a87da21a1dfb92d7f2e177c7d36052f44dd4"}
-[2026-12-05 11:53:33] nen+3s: state=0 bgConLai=-1s
-[2026-12-05 11:53:37] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
-[2026-12-05 11:53:37] vao nen — background task bat dau (phat am thanh tiep tuc)
-[2026-12-05 11:53:37] vao nen v1.17.29: video rate=0.00 audio rate=0.00 userPaused=YES hls=NO pip=khong (phat nen BAT — khong pause)
-[2026-12-05 11:53:38] nen+1s player: video rate=0.00 audio rate=0.00 pip=TAT audioSession=song
-[2026-12-05 11:53:39] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone7-2/T1796446170.txt","sha":"800d65f400196586bc08b82ca4d109a58a190d49"}
-[2026-12-05 11:53:40] nen+10s: state=2 bgConLai=177s
-[2026-12-05 11:53:40] nen+10s player: video rate=0.00 audio rate=0.00 pip=TAT audioSession=song
-[2026-12-05 11:53:40] nen+3s: state=2 bgConLai=177s
-[2026-12-05 11:53:40] nen+3s player: video rate=0.00 audio rate=0.00 pip=TAT audioSession=song
-[2026-12-05 11:53:47] nen+10s: state=2 bgConLai=170s
-[2026-12-05 11:53:47] nen+10s player: video rate=0.00 audio rate=0.00 pip=TAT audioSession=song
-[2026-12-05 11:56:33] background task het han — dung tai nen
-[2026-12-05 11:56:33] background task re-arm lan 1 (phat nen van BAT)
-[2026-12-05 12:54:14] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
-[2026-12-05 12:54:14] vao nen — background task bat dau (phat am thanh tiep tuc)
-[2026-12-05 12:54:14] ready: video tracks=1 audio tracks=0 videoSize=1280x720 (q=1 itag=298 hls=NO)
-[2026-12-05 12:54:14] gian doan am thanh BAT DAU - video rate=0.00 (cho het gian doan)
-[2026-12-05 12:54:17] nen+3s: state=0 bgConLai=-1s
-[2026-12-05 12:54:18] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone7-2/T1796446170.txt","sha":"57e1f17ce3bbcf67bc2618461501b9aceefa24c2"}
-[2026-12-05 12:54:20] back: thu nho mini player — 🇻🇳Nói Từ Trên Nhịp. (3 LEVEL) | Trò Chơi Giải Trí Cuối Tuần - phiên bản SIÊU LÍU LƯỠI
-[2026-12-05 12:54:20] mini player: hien the mini — 🇻🇳Nói Từ Trên Nhịp. (3 LEVEL) | Trò Chơi Giải Trí Cuối Tuần - phiên bản SIÊU LÍU LƯỠI
-[2026-12-05 12:54:22] mini player: da dung
-[2026-12-05 12:54:25] nen+10s: state=0 bgConLai=-1s
-[2026-12-05 12:54:27] search 'trò chơi': 20 video + 0 kenh
-[2026-12-05 12:54:27] thumb disk cache: da tia ve 200 file
-[2026-12-05 12:54:27] thumb disk cache: da tia ve 200 file
-[2026-12-05 12:54:30] thumb disk cache: da tia ve 200 file
-[2026-12-05 12:54:30] thumb disk cache: da tia ve 200 file
-[2026-12-05 12:54:30] thumb disk cache: da tia ve 200 file
-[2026-12-05 12:54:30] thumb disk cache: da tia ve 200 file
-[2026-12-05 12:54:32] thumb disk cache: da tia ve 200 file
-[2026-12-05 12:54:32] thumb disk cache: da tia ve 200 file
-[2026-12-05 12:54:38] thumb disk cache: da tia ve 200 file
-[2026-12-05 12:54:38] thumb disk cache: da tia ve 200 file
-[2026-12-05 12:54:39] thumb: thanh cong 95, that bai 5 (tong 100)
-[2026-12-05 12:54:41] search 'trò chơi': 20 video + 0 kenh
-[2026-12-05 12:54:41] thumb disk cache: da tia ve 200 file
-[2026-12-05 12:54:42] thumb disk cache: da tia ve 200 file
-[2026-12-05 12:54:44] search 'tin tức': 20 video + 0 kenh
+eo + 0 kenh
 [2026-12-05 12:54:44] thumb disk cache: da tia ve 200 file
 [2026-12-05 12:54:44] thumb disk cache: da tia ve 200 file
 [2026-12-05 12:54:45] thumb disk cache: da tia ve 200 file
@@ -5223,3 +4957,271 @@ DIRECT err=TubePro code=20 desc=Video bị kẹt, không tải được dữ li�
 [2026-12-18 13:20:14] trang kenh UC-hBzpSJFWNLJJBfAbBr1sg: /browse tra 25 video (ten=TD3TV)
 [2026-12-18 13:20:15] trang kenh UCFKux_Nnxx2bOLZsoAk0-pw: /browse tra 25 video (ten=Sean Le TV)
 [2026-12-18 13:20:15] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
+[2026-12-18 13:20:15] vao nen — background task bat dau (phat am thanh tiep tuc)
+[2026-12-18 13:20:15] trang kenh UCs_qVVbQ0Oc-IuN-3JKWRZw: /browse tra 25 video (ten=N10tv)
+[2026-12-18 13:20:15] trang kenh UCvYFSeCfS-LDuaSw70ca1eg: /browse tra 4 video (ten=Den's Doodle Days)
+[2026-12-18 13:20:15] trang kenh UC9ozrP7Yu8ohjExSP5Bun0Q: /browse tra 25 video (ten=Hello Jadoo Việt Nam)
+[2026-12-18 13:20:15] trang kenh UCott96qGP5ADmsB_yNQMvDA: /browse tra 25 video (ten=Muse Việt Nam)
+[2026-12-18 13:20:15] trang kenh UC-rPPmlodJhrnSdtuywMVJA: /browse tra 25 video (ten=NEWGATES ANIME)
+[2026-12-18 13:20:18] nen+3s: state=2 bgConLai=177s
+[2026-12-18 13:20:19] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone7-2/T1797574792.txt","sha":"0adb4f576118a7f6844d85d2214c535216d65d12"}
+[2026-12-18 13:20:25] nen+10s: state=2 bgConLai=169s
+[2026-12-18 13:21:15] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:15] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:16] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:16] thumb: thanh cong 20, that bai 0 (tong 20)
+[2026-12-18 13:21:16] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:16] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:17] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:17] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:17] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:17] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:21] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:21] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:21] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:21] thumb: thanh cong 40, that bai 0 (tong 40)
+[2026-12-18 13:21:22] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:22] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:22] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:23] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:25] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:25] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:25] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:26] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:26] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:26] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:27] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:27] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:27] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:27] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:28] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:28] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:28] thumb: thanh cong 60, that bai 0 (tong 60)
+[2026-12-18 13:21:28] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:28] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:29] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:29] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:29] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:29] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:29] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:29] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:29] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:21:44] feed shown: 0 videos (search)
+[2026-12-18 13:22:09] search 'pi xóm bên': 19 video + 1 kenh
+[2026-12-18 13:22:09] thumb FAILED av_UCTBQhpz4f11UcbGNpHdf6Ug (unsupported URL) — thu lai 1 lan
+[2026-12-18 13:22:09] thumb FAILED av_UCTBQhpz4f11UcbGNpHdf6Ug (that bai 1/71)
+[2026-12-18 13:22:10] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:22:10] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:22:24] dislikes: 2
+[2026-12-18 13:22:24] sponsorblock: video khong co doan bo qua
+[2026-12-18 13:22:24] fetchStreams MeRWHcFR5VI: LUOT 1/8 VISIONOS (VD=CgtsQUw4b2Rn, daDangNhap=NO, pot=-)
+[2026-12-18 13:22:24] fetchWatchdog reset luot 1 (da cho 0s, cua so moi 120s, cap 150s)
+[2026-12-18 13:22:25] visitorData CAP NHAT tu /player MeRWHcFR5VI (cu: CgtsQUw4b2Rn -> moi: CgtsQUw4b2Rn)
+[2026-12-18 13:22:25] hlsManifestUrl CAP NHAT cho MeRWHcFR5VI (duong cuoi D6)
+[2026-12-18 13:22:25] streams: chon audio '' (trackId , cach dau-tien, vung vi)
+[2026-12-18 13:22:25] audio tracks: 4 ban — chon Bản âm thanh 139 (itag 139) | Bản âm thanh 139(139), Bản âm thanh 139(139), Bản âm thanh 140(140), Bản âm thanh 140(140)
+[2026-12-18 13:22:25] fetchStreams MeRWHcFR5VI: VISIONOS khong co progressive — lay them itag 18 tu ANDROID
+[2026-12-18 13:22:25] fetchStreams MeRWHcFR5VI: ANDROID cung khong tra progressive — stream VISIONOS khong co luoi cuoi 18
+[2026-12-18 13:22:25] fetchStreams MeRWHcFR5VI c=VISIONOS keys=(
+    a140,
+    "a140-index",
+    "a140-init",
+    audioItag,
+    audioTracks,
+    captionTracks,
+    v133,
+    "v133-index",
+    "v133-init",
+    v134,
+    "v134-index",
+    "v134-init",
+    v135,
+    "v135-index",
+    "v135-init",
+    v136,
+    "v136-index",
+    "v136-init",
+    v137,
+    "v137-index",
+    "v137-init",
+    v160,
+    "v160-index",
+    "v160-init"
+) duration=1310
+[2026-12-18 13:22:25] chat luong mac dinh: 720p -> q=1 auto=NO
+[2026-12-18 13:22:25] build q=1 HLS remux itag=136 audio=a140 c=VISIONOS (thu duong TS truoc)
+[2026-12-18 13:22:25] hls proxy started on 127.0.0.1:18090
+[2026-12-18 13:22:25] hls open OK session=1 video segs=246 audio segs=132 duration=1310.3s vTimescale=15360 aTimescale=44100
+[2026-12-18 13:22:25] HLS open OK q=1 playlist=http://127.0.0.1:18090/1/p.m3u8
+[2026-12-18 13:22:25] crumb: handover xong — HLS session 1 q=1 at 0.0s
+[2026-12-18 13:22:26] sabr TVHTML5 /player khong co SABR URL (playability UNPLAYABLE) — thu ANDROID
+[2026-12-18 13:22:26] sabr mo session ANDROID SABR OK (du phong)
+[2026-12-18 13:22:26] watchNext MeRWHcFR5VI: 12 goi y, 8 chuong
+[2026-12-18 13:22:26] first frame at 0.2s (q=1 itag=136 hls=YES)
+[2026-12-18 13:22:27] related: 12 video (OK)
+[2026-12-18 13:22:27] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:22:27] thumb: thanh cong 79, that bai 1 (tong 80)
+[2026-12-18 13:22:27] player layout landscape: view={{0, 0}, {568, 320}} container={{0, 0}, {568, 320}} controlBar={{0, 256}, {568, 64}}
+[2026-12-18 13:22:27] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=1 itag=136 hls=YES)
+[2026-12-18 13:22:27] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:22:27] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:22:27] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:22:28] watch panels: 8 chuong, 7 binh luan (co ma dang)
+[2026-12-18 13:22:28] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:22:28] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:22:28] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:22:28] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:22:28] sabr PO solver status: scriptsLoaded
+[2026-12-18 13:22:28] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:22:28] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:22:28] sabr PO token: Create tra HTTP 403 (key co the bi khoa)
+[2026-12-18 13:22:28] sabr PO token: challenge khong giai duoc
+[2026-12-18 13:22:28] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:22:29] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:22:29] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:22:29] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:22:29] sabr PO token: khong san sang (qua 70s hoac BotGuard loi) — thu SABR khong token
+[2026-12-18 13:22:29] SABR gan vao HLS session 1 (itag 136)
+[2026-12-18 13:22:29] sabr SABR URL: https://rr5---sn-42u-nbosz.googlevideo.com/videoplayback?expire=1797596546&ei=ItEka8qXG_Ho2roP3qmvsAI&ip=2405%3A4802%3Aa...
+[2026-12-18 13:22:29] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:22:29] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:22:30] sabr SABR cookie moi: 50 byte (backoff 0ms)
+[2026-12-18 13:22:30] sabr SABR segment 36433ms: server tra segment khac startMs (lay segment phu hop nhat)
+[2026-12-18 13:22:30] hls segment 7 video qua SABR (756557 byte)
+[2026-12-18 13:22:30] sabr SABR cookie moi: 34 byte (backoff 0ms)
+[2026-12-18 13:22:30] hls audio 3 SABR loi — thu Direct
+[2026-12-18 13:22:30] sabr SABR cookie moi: 34 byte (backoff 0ms)
+[2026-12-18 13:22:30] hls audio 4 SABR loi — thu Direct
+[2026-12-18 13:22:30] hls SABR tat trong session 1 (loi 2 segment lien tiep) — chi dung Direct
+[2026-12-18 13:22:30] hls fetch HTTP 403 range 6665221-7022590 rr5---sn-42u-nbosz.googlevideo.com itag=136 ip=2405:4802:a31d:6820:cde9... exp=1797596544
+[2026-12-18 13:22:31] hls 403 — dang lay link /player moi cho MeRWHcFR5VI
+[2026-12-18 13:22:31] fetchStreams MeRWHcFR5VI: LUOT 1/8 VISIONOS (VD=CgtsQUw4b2Rn, daDangNhap=NO, pot=-)
+[2026-12-18 13:22:32] hlsManifestUrl CAP NHAT cho MeRWHcFR5VI (duong cuoi D6)
+[2026-12-18 13:22:32] streams: chon audio '' (trackId , cach dau-tien, vung vi)
+[2026-12-18 13:22:32] audio tracks: 4 ban — chon Bản âm thanh 139 (itag 139) | Bản âm thanh 139(139), Bản âm thanh 139(139), Bản âm thanh 140(140), Bản âm thanh 140(140)
+[2026-12-18 13:22:32] fetchStreams MeRWHcFR5VI: VISIONOS khong co progressive — lay them itag 18 tu ANDROID
+[2026-12-18 13:22:32] fetchStreams MeRWHcFR5VI: ANDROID cung khong tra progressive — stream VISIONOS khong co luoi cuoi 18
+[2026-12-18 13:22:32] hls refreshed video URL itag=136 ip=2405%3A4802%3Aa31d%3A6820%3Acde9%3A1d69%3A5dba%3A98ba
+[2026-12-18 13:22:32] hls refreshed audio URL a140
+[2026-12-18 13:22:32] hls fetch HTTP 403 range 6665221-7022590 rr5---sn-42u-nbosz.googlevideo.com itag=136 ip=2405:4802:a31d:6820:cde9... exp=1797596551
+[2026-12-18 13:22:32] hls 403 — thu host du phong rr5---sn-ajhoaq-5p.googlevideo.com itag=136 ip=2405:4802:a31d:6820:cde9... exp=1797596551
+[2026-12-18 13:22:32] hls fetch HTTP 403 range 6665221-7022590 rr5---sn-ajhoaq-5p.googlevideo.com itag=136 ip=2405:4802:a31d:6820:cde9... exp=1797596551
+[2026-12-18 13:22:32] hls 403 — bo qua buoc WARP (ham chua len; khong cho bat tay giua luc phat)
+[2026-12-18 13:22:32] hls 403 WALL fragment 6665221-7022590 (lien tiep 1) — rr5---sn-42u-nbosz.googlevideo.com itag=136 ip=2405:4802:a31d:6820:cde9... exp=1797596551
+[2026-12-18 13:22:32] hls session 1 DEAD (403 wall) — khong tai them fragment
+[2026-12-18 13:22:32] hls session dead (YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn...) — kich hoat fallback (q=1 itag=136)
+[2026-12-18 13:22:32] crumb: handover bat dau — fallback q=1 itag=136 hls=YES err=YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn...
+[2026-12-18 13:22:32] playback FAILED/STALL q=1 itag=136 hls=YES via DIRECT err=TubePro code=21 desc=YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn... underlying=(null)
+[2026-12-18 13:22:32] proxy started on 127.0.0.1:18080
+[2026-12-18 13:22:33] build q=1 dual videoItag=136 audio=a140 via PROXY c=VISIONOS
+[2026-12-18 13:22:33] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 6.2s)
+[2026-12-18 13:22:33] ready: video tracks=1 audio tracks=0 videoSize=1280x720 (q=1 itag=136 hls=NO)
+[2026-12-18 13:22:33] first frame at 6.2s (q=1 itag=136 hls=NO)
+[2026-12-18 13:22:33] proxy dual write EPIPE x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-18 13:23:39] playback STALL >12s at 58.6s (q=1 itag=136 hls=NO) — kich hoat fallback
+[2026-12-18 13:23:39] crumb: handover bat dau — fallback q=1 itag=136 hls=NO err=Video bị kẹt, không tải được dữ liệu.
+[2026-12-18 13:23:39] playback FAILED/STALL q=1 itag=136 hls=NO via PROXY err=TubePro code=20 desc=Video bị kẹt, không tải được dữ liệu. underlying=(null)
+[2026-12-18 13:23:39] build q=2 dual videoItag=134 audio=a140 via PROXY c=VISIONOS
+[2026-12-18 13:23:39] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 58.6s)
+[2026-12-18 13:23:39] ready: video tracks=1 audio tracks=0 videoSize=640x360 (q=2 itag=134 hls=NO)
+[2026-12-18 13:23:39] first frame at 58.6s (q=2 itag=134 hls=NO)
+[2026-12-18 13:23:39] proxy dual write EPIPE x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-18 13:24:01] playback STALL >12s at 60.3s (q=2 itag=134 hls=NO) — kich hoat fallback
+[2026-12-18 13:24:01] crumb: handover bat dau — fallback q=2 itag=134 hls=NO err=Video bị kẹt, không tải được dữ liệu.
+[2026-12-18 13:24:01] playback FAILED/STALL q=2 itag=134 hls=NO via PROXY err=TubePro code=20 desc=Video bị kẹt, không tải được dữ liệu. underlying=(null)
+[2026-12-18 13:24:01] build q=2 dual videoItag=135 audio=a140 via PROXY c=VISIONOS
+[2026-12-18 13:24:01] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 60.3s)
+[2026-12-18 13:24:01] ready: video tracks=1 audio tracks=0 videoSize=854x480 (q=2 itag=135 hls=NO)
+[2026-12-18 13:24:01] proxy dual write EPIPE x2 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-18 13:24:01] first frame at 0.1s (q=2 itag=135 hls=NO)
+[2026-12-18 13:24:14] dislikes: 2
+[2026-12-18 13:24:14] sponsorblock: video khong co doan bo qua
+[2026-12-18 13:24:14] fetchStreams _E-d_nauxGI: LUOT 1/8 VISIONOS (VD=CgtsQUw4b2Rn, daDangNhap=NO, pot=-)
+[2026-12-18 13:24:14] fetchWatchdog reset luot 1 (da cho 0s, cua so moi 120s, cap 150s)
+[2026-12-18 13:24:14] hlsManifestUrl CAP NHAT cho _E-d_nauxGI (duong cuoi D6)
+[2026-12-18 13:24:14] streams: chon audio '' (trackId , cach dau-tien, vung vi)
+[2026-12-18 13:24:14] audio tracks: 4 ban — chon Bản âm thanh 139 (itag 139) | Bản âm thanh 139(139), Bản âm thanh 139(139), Bản âm thanh 140(140), Bản âm thanh 140(140)
+[2026-12-18 13:24:14] fetchStreams _E-d_nauxGI: VISIONOS khong co progressive — lay them itag 18 tu ANDROID
+[2026-12-18 13:24:14] fetchStreams _E-d_nauxGI: ANDROID cung khong tra progressive — stream VISIONOS khong co luoi cuoi 18
+[2026-12-18 13:24:14] fetchStreams _E-d_nauxGI c=VISIONOS keys=(
+    a140,
+    "a140-index",
+    "a140-init",
+    audioItag,
+    audioTracks,
+    captionTracks,
+    v133,
+    "v133-index",
+    "v133-init",
+    v134,
+    "v134-index",
+    "v134-init",
+    v135,
+    "v135-index",
+    "v135-init",
+    v136,
+    "v136-index",
+    "v136-init",
+    v137,
+    "v137-index",
+    "v137-init",
+    v160,
+    "v160-index",
+    "v160-init"
+) duration=1270
+[2026-12-18 13:24:14] chat luong mac dinh: 720p -> q=1 auto=NO
+[2026-12-18 13:24:14] build q=1 HLS remux itag=136 audio=a140 c=VISIONOS (thu duong TS truoc)
+[2026-12-18 13:24:14] hls open OK session=2 video segs=232 audio segs=128 duration=1269.8s vTimescale=15360 aTimescale=44100
+[2026-12-18 13:24:14] HLS open OK q=1 playlist=http://127.0.0.1:18090/2/p.m3u8
+[2026-12-18 13:24:14] crumb: handover xong — HLS session 2 q=1 at 0.0s
+[2026-12-18 13:24:15] sabr TVHTML5 /player khong co SABR URL (playability UNPLAYABLE) — thu ANDROID
+[2026-12-18 13:24:15] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=1 itag=136 hls=YES)
+[2026-12-18 13:24:15] sabr mo session ANDROID SABR OK (du phong)
+[2026-12-18 13:24:15] first frame at 0.1s (q=1 itag=136 hls=YES)
+[2026-12-18 13:24:16] sabr PO token: Create tra HTTP 403 (key co the bi khoa)
+[2026-12-18 13:24:16] sabr PO token: challenge khong giai duoc
+[2026-12-18 13:24:16] sabr PO token: khong san sang (qua 70s hoac BotGuard loi) — thu SABR khong token
+[2026-12-18 13:24:16] SABR gan vao HLS session 2 (itag 136)
+[2026-12-18 13:24:16] sabr SABR URL: https://rr1---sn-42u-nbozd.googlevideo.com/videoplayback?expire=1797596655&ei=j9Eka8r-CYSMvcAPm__f6A0&ip=2405%3A4802%3Aa...
+[2026-12-18 13:24:17] sabr SABR cookie moi: 50 byte (backoff 0ms)
+[2026-12-18 13:24:17] sabr SABR segment 19969ms: server tra segment khac startMs (lay segment phu hop nhat)
+[2026-12-18 13:24:17] watchNext _E-d_nauxGI: 12 goi y, 8 chuong
+[2026-12-18 13:24:17] related: 12 video (OK)
+[2026-12-18 13:24:17] sabr SABR cookie moi: 34 byte (backoff 0ms)
+[2026-12-18 13:24:17] hls segment 5 video SABR loi — thu Direct
+[2026-12-18 13:24:17] sabr SABR cookie moi: 34 byte (backoff 0ms)
+[2026-12-18 13:24:17] hls audio 2 SABR loi — thu Direct
+[2026-12-18 13:24:17] hls SABR tat trong session 2 (loi 2 segment lien tiep) — chi dung Direct
+[2026-12-18 13:24:18] watch panels: 8 chuong, 3 binh luan (co ma dang)
+[2026-12-18 13:24:18] thumb: thanh cong 99, that bai 1 (tong 100)
+[2026-12-18 13:24:18] thumb disk cache: da tia ve 200 file
+[2026-12-18 13:24:18] hls fetch HTTP 403 range 7099164-7253958 rr1---sn-42u-nbozd.googlevideo.com itag=136 ip=2405:4802:a31d:6820:cde9... exp=1797596654
+[2026-12-18 13:24:19] hls 403 — dang lay link /player moi cho _E-d_nauxGI
+[2026-12-18 13:24:19] fetchStreams _E-d_nauxGI: LUOT 1/8 VISIONOS (VD=CgtsQUw4b2Rn, daDangNhap=NO, pot=-)
+[2026-12-18 13:24:19] hlsManifestUrl CAP NHAT cho _E-d_nauxGI (duong cuoi D6)
+[2026-12-18 13:24:19] streams: chon audio '' (trackId , cach dau-tien, vung vi)
+[2026-12-18 13:24:19] audio tracks: 4 ban — chon Bản âm thanh 139 (itag 139) | Bản âm thanh 139(139), Bản âm thanh 139(139), Bản âm thanh 140(140), Bản âm thanh 140(140)
+[2026-12-18 13:24:19] fetchStreams _E-d_nauxGI: VISIONOS khong co progressive — lay them itag 18 tu ANDROID
+[2026-12-18 13:24:20] fetchStreams _E-d_nauxGI: ANDROID cung khong tra progressive — stream VISIONOS khong co luoi cuoi 18
+[2026-12-18 13:24:20] hls refreshed video URL itag=136 ip=2405%3A4802%3Aa31d%3A6820%3Acde9%3A1d69%3A5dba%3A98ba
+[2026-12-18 13:24:20] hls refreshed audio URL a140
+[2026-12-18 13:24:20] hls fetch HTTP 403 range 7099164-7253958 rr1---sn-42u-nbozd.googlevideo.com itag=136 ip=2405:4802:a31d:6820:cde9... exp=1797596659
+[2026-12-18 13:24:20] hls 403 — thu host du phong rr1---sn-ojhoai-5a.googlevideo.com itag=136 ip=2405:4802:a31d:6820:cde9... exp=1797596659
+[2026-12-18 13:24:21] hls fetch HTTP 403 range 7099164-7253958 rr1---sn-ojhoai-5a.googlevideo.com itag=136 ip=2405:4802:a31d:6820:cde9... exp=1797596659
+[2026-12-18 13:24:21] hls 403 — bo qua buoc WARP (ham chua len; khong cho bat tay giua luc phat)
+[2026-12-18 13:24:21] hls 403 WALL fragment 7099164-7253958 (lien tiep 1) — rr1---sn-42u-nbozd.googlevideo.com itag=136 ip=2405:4802:a31d:6820:cde9... exp=1797596659
+[2026-12-18 13:24:21] hls session 2 DEAD (403 wall) — khong tai them fragment
+[2026-12-18 13:24:21] hls session dead (YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn...) — kich hoat fallback (q=1 itag=136)
+[2026-12-18 13:24:21] crumb: handover bat dau — fallback q=1 itag=136 hls=YES err=YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn...
+[2026-12-18 13:24:21] playback FAILED/STALL q=1 itag=136 hls=YES via DIRECT err=TubePro code=21 desc=YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn... underlying=(null)
+[2026-12-18 13:24:21] build q=1 dual videoItag=136 audio=a140 via PROXY c=VISIONOS
+[2026-12-18 13:24:21] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 5.7s)
+[2026-12-18 13:24:21] ready: video tracks=1 audio tracks=0 videoSize=1280x720 (q=1 itag=136 hls=NO)
+[2026-12-18 13:24:21] proxy dual write EPIPE x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-18 13:24:21] first frame at 5.7s (q=1 itag=136 hls=NO)
+[2026-12-18 13:25:29] playback STALL >12s at 59.2s (q=1 itag=136 hls=NO) — kich hoat fallback
+[2026-12-18 13:25:29] crumb: handover bat dau — fallback q=1 itag=136 hls=NO err=Video bị kẹt, không tải được dữ liệu.
+[2026-12-18 13:25:29] playback FAILED/STALL q=1 itag=136 hls=NO via PROXY err=TubePro code=20 desc=Video bị kẹt, không tải được dữ liệu. underlying=(null)
+[2026-12-18 13:25:29] build q=2 dual videoItag=134 audio=a140 via PROXY c=VISIONOS
+[2026-12-18 13:25:29] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 59.2s)
+[2026-12-18 13:25:29] app vao nen v1.17.29: phatNen=BAT (bg task chua co)
