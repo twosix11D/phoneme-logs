@@ -1,0 +1,870 @@
+[2026-12-18 11:35:51] Zalegacy 2.3.45 khoi dong (session Z***8551, may iPhone4,1)
+[2026-12-18 11:35:51] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-18 11:35:51] KHOI DONG: bat dau nap du lieu local
+[2026-12-18 11:35:51] KHOI DONG: nap du lieu local xong: 0 hoi thoai, 0 ban
+[2026-12-18 11:35:51] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-18 11:35:51] KHOI DONG: da dung tab bar
+[2026-12-18 11:35:51] Khoi phuc: khong co phien luu, hien man QR
+[2026-12-18 11:35:51] QR: bat dau dang nhap (buoc 1/6: lay trang id.zalo.me)
+[2026-12-18 11:35:52] RAM: khoi dong 11.0 MB (resident)
+[2026-12-18 11:35:52] QR: buoc 1 xong, login version=***1423.
+[2026-12-18 11:35:52] QR: buoc 2 xong (logininfo HTTP 200)
+[2026-12-18 11:35:52] QR: da tao ma, het han sau 60s
+[2026-12-18 11:35:53] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-18 11:35:53] AUDIO-BG: kich hoat audio session loi: The operation couldn’t be completed. (OSStatus error ***7684.) [OSStatus ***7684]
+[2026-12-18 11:35:54] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-18 11:35:54] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=9.9s
+[2026-12-18 11:35:54] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 11:35:54] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 11:35:54] VOIP-SOCKET prune: 0 socket chet (adopted=0)
+[2026-12-18 11:35:54] AUDIO-BG: kich hoat audio session loi: The operation couldn’t be completed. (OSStatus error ***7684.) [OSStatus ***7684]
+[2026-12-18 11:35:54] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-18 11:35:54] App xuong nen — gui log
+[2026-12-18 11:37:21] AUDIO-BG: giu nguyen (khong phat)
+[2026-12-18 11:37:21] QR: buoc 4 raw: {"error_code":8,"error_message":"Thành công","data":null}
+[2026-12-18 11:37:21] QR: buoc 4 tra 8 (chua quet / server ban) — goi lai cho quet (lan 1)
+[2026-12-18 11:37:23] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone4-1/Z***8551.txt","sha":"1bb68241f3d7584ffc1d715f1f7e895bacb13bc4"}
+[2026-12-18 11:37:42] QR: buoc 4 raw: {"error_code":8,"error_message":"Thành công","data":null}
+[2026-12-18 11:37:42] QR: buoc 4 tra 8 (chua quet / server ban) — goi lai cho quet (lan 2)
+[2026-12-18 11:37:49] QR: buoc 4 raw: {"error_code":0,"error_message":"","data":{"avatar":"https://s120-ava-talk.zadn.vn/6/1/8/2/2/120/016920edf397b6066c9dddef65753ddb.jpg","display_name":"Tiến Lộc","chatUid":"***5231"}}
+[2026-12-18 11:37:49] QR: da quet xong, ten=Tiến Lộc
+[2026-12-18 11:38:03] QR: buoc 5 raw: {"error_code":0,"error_message":"","data":{"chatUid":"***5231"}}
+[2026-12-18 11:38:03] QR: buoc 5 khong co url (error_code=0) — dung checkSession mac dinh (nhu zca-js)
+[2026-12-18 11:38:03] QR: xac nhan xong (buoc 5/6)
+[2026-12-18 11:38:04] QR: buoc 6a xong (checkSession HTTP 200)
+[2026-12-18 11:38:04] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,_zlang,zpsid,zpw_sek)
+[2026-12-18 11:38:04] Dang nhap xong: ten=Tiến Lộc avatar=co
+[2026-12-18 11:38:04] QR: imei <cat> da tao (uuid-md5)
+[2026-12-18 11:38:04] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,_zlang,zpsid,zpw_sek)
+[2026-12-18 11:38:04] CTX: goi getServerInfo host=https://wpa.chat.zalo.me (sp_mtn=-1 bkt=-1)
+[2026-12-18 11:38:04] CTX: getServerInfo HTTP 200, 63335 byte
+[2026-12-18 11:38:04] LP: host tu getServerInfo: ctrs_new=https://ws4-ctl.chat.zalo.me chts_new=https://lp9-msg.chat.zalo.me (dang dung lp_control=https://ws4-ctl.chat.zalo.me)
+[2026-12-18 11:38:04] CTX: getServerInfo truoc phien xong, dr_config sp_mtn=1 bkt=27
+[2026-12-18 11:38:04] CTX: goi getLoginInfo host=https://wpa.chat.zalo.me (zcid co, enk <cat>, cookie <cat> co, ten: zpw_sek(.chat.zalo.me), __zi(.zalo.me), _zlang(.zalo.me), zpsid(.zalo.me), zpw_sek(.zalo.me))
+[2026-12-18 11:38:04] CTX: getLoginInfo HTTP 200, 36792 byte
+[2026-12-18 11:38:04] LP: host tu getLoginInfo: ctrs_new=https://ws4-ctl.chat.zalo.me chts_new=https://lp3-msg.chat.zalo.me fallback_LP=https://hws.chat.zalo.me
+[2026-12-18 11:38:04] CTX: getLoginInfo xong: uid=***5231 secretKey=co serviceMap=co wsUrls=7
+[2026-12-18 11:38:04] CTX: goi getServerInfo host=https://wpa.chat.zalo.me (sp_mtn=1 bkt=27)
+[2026-12-18 11:38:04] CTX: getServerInfo HTTP 200, 63336 byte
+[2026-12-18 11:38:04] LP: host tu getServerInfo: ctrs_new=https://ws3-ctl.chat.zalo.me chts_new=https://lp3-msg.chat.zalo.me (dang dung lp_control=https://ws3-ctl.chat.zalo.me)
+[2026-12-18 11:38:04] CTX: getServerInfo xong, ping_interval=180000 ms
+[2026-12-18 11:38:04] QR: context xong (secretKey/serviceMap/wsUrls co du)
+[2026-12-18 11:38:04] Dang nhap xong: ten=Tiến Lộc — vao man chinh ngay (WS mo sau)
+[2026-12-18 11:38:04] Khoi phuc: da luu phien sau QR (uid=***5231, context du)
+[2026-12-18 11:38:04] MAN CHINH: dang dong man dang nhap
+[2026-12-18 11:38:04] API: tai danh sach ban be + nhom
+[2026-12-18 11:38:04] LP: vong lp_control bat dau (host=https://ws3-ctl.chat.zalo.me, kieu=30, queue=4,5,14,17,18,19,20,603_1,603_0,604_0, timeout=15s, loi nghi 5s)
+[2026-12-18 11:38:04] WS: co 7 wsUrls: 1:ws5-msg.chat.zalo.me, 2:ws3-msg.chat.zalo.me, 3:ws12-msg.chat.zalo.me, 4:ws2-msg.chat.zalo.me, 5:ws8-msg.chat.zalo.me, 6:ws4-msg.chat.zalo.me, 7:ws1-msg.chat.zalo.me
+[2026-12-18 11:38:04] WS: thu URL 1/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws5-msg.chat.zalo.me:443 (path /?t=***4949&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 11:38:05] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.2s)
+[2026-12-18 11:38:05] WS: socket VoIP da gan co (fd=36)
+[2026-12-18 11:38:05] VOIP-SOCKET adopt fd=36 (stream giu mo, adopted=1)
+[2026-12-18 11:38:05] WS: gui handshake: GET /?t=***4949&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 11:38:05] VOIP-SOCKET DATA fd=36 (appState=mo)
+[2026-12-18 11:38:05] API: getfriends xong: 8 ban
+[2026-12-18 11:38:05] API: getlg xong: 5 nhom, dang lay ten nhom
+[2026-12-18 11:38:05] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 11:38:05] WS: listener da mo
+[2026-12-18 11:38:05] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 11:38:05] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 11:38:05] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 11:38:05] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 11:38:05] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 11:38:05] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 11:38:05] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 11:38:05] WS: ping moi 15000 ms
+[2026-12-18 11:38:05] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:05] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:05] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:05] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 1/7)
+[2026-12-18 11:38:05] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-18 11:38:05] VOIP-SOCKET drop fd=36 (rc=0, adopted con lai=0)
+[2026-12-18 11:38:05] WS: tim home shard VoIP (AUTHEN rong) — sang URL 2/7
+[2026-12-18 11:38:05] LP: giai ma response data = AES-zpw_enk <cat> dau — dinh dang that cua server)
+[2026-12-18 11:38:05] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-18 11:38:05] API: getmg-v2 xong (ten nhom)
+[2026-12-18 11:38:05] WS: thu URL 2/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***5456&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 11:38:05] API: danh sach xong: 13 hoi thoai, 8 ban
+[2026-12-18 11:38:05] API: dong bo xong: 13 hoi thoai (8 co avatar, 0 co tin cuoi), 8 ban
+[2026-12-18 11:38:05] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-18 11:38:05] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-18 11:38:05] MAN CHINH: da mo (dismiss xong)
+[2026-12-18 11:38:05] API: tai danh sach ban be + nhom
+[2026-12-18 11:38:05] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.2s)
+[2026-12-18 11:38:05] WS: socket VoIP da gan co (fd=26)
+[2026-12-18 11:38:05] VOIP-SOCKET adopt fd=26 (stream giu mo, adopted=1)
+[2026-12-18 11:38:05] WS: gui handshake: GET /?t=***5456&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 11:38:05] VOIP-SOCKET DATA fd=26 (appState=mo)
+[2026-12-18 11:38:05] API: getfriends xong: 8 ban
+[2026-12-18 11:38:05] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 11:38:05] API: getlg xong: 5 nhom, dang lay ten nhom
+[2026-12-18 11:38:05] WS: listener da mo
+[2026-12-18 11:38:05] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 11:38:05] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 11:38:05] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 11:38:05] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 11:38:05] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 11:38:05] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 11:38:05] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 11:38:05] WS: ping moi 15000 ms
+[2026-12-18 11:38:05] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:05] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:05] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-18 11:38:05] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:05] API: getmg-v2 xong (ten nhom)
+[2026-12-18 11:38:05] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 2/7)
+[2026-12-18 11:38:05] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-18 11:38:05] API: danh sach xong: 13 hoi thoai, 8 ban
+[2026-12-18 11:38:05] API: dong bo xong: 13 hoi thoai (8 co avatar, 0 co tin cuoi), 8 ban
+[2026-12-18 11:38:05] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-18 11:38:05] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-18 11:38:05] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-18 11:38:05] VOIP-SOCKET drop fd=26 (rc=0, adopted con lai=0)
+[2026-12-18 11:38:05] WS: tim home shard VoIP (AUTHEN rong) — sang URL 3/7
+[2026-12-18 11:38:05] WS: thu URL 3/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws12-msg.chat.zalo.me:443 (path /?t=***5982&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 11:38:06] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 11:38:06] WS: socket VoIP da gan co (fd=48)
+[2026-12-18 11:38:06] VOIP-SOCKET adopt fd=48 (stream giu mo, adopted=1)
+[2026-12-18 11:38:06] API: loi moi xong: den 0, da gui 0, goi y 0
+[2026-12-18 11:38:06] WS: gui handshake: GET /?t=***5982&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 11:38:06] API: loi moi xong: den 0, da gui 0, goi y 0
+[2026-12-18 11:38:06] POLL: dang tra ve keys=groupMsgs,lastActionIdOther,msgs,pageMsgs,clearUnreads,lastActionId,more,clearUnreadsReact
+[2026-12-18 11:38:06] VOIP-SOCKET DATA fd=48 (appState=mo)
+[2026-12-18 11:38:06] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 11:38:06] WS: listener da mo
+[2026-12-18 11:38:06] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 11:38:06] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 11:38:06] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 11:38:06] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 11:38:06] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 11:38:06] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 11:38:06] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 11:38:06] WS: ping moi 15000 ms
+[2026-12-18 11:38:06] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:06] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:06] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:06] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 3/7)
+[2026-12-18 11:38:06] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-18 11:38:06] VOIP-SOCKET drop fd=48 (rc=0, adopted con lai=0)
+[2026-12-18 11:38:06] WS: tim home shard VoIP (AUTHEN rong) — sang URL 4/7
+[2026-12-18 11:38:06] WS: thu URL 4/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws2-msg.chat.zalo.me:443 (path /?t=***6281&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 11:38:06] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 11:38:06] WS: socket VoIP da gan co (fd=33)
+[2026-12-18 11:38:06] VOIP-SOCKET adopt fd=33 (stream giu mo, adopted=1)
+[2026-12-18 11:38:06] WS: gui handshake: GET /?t=***6281&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 11:38:06] VOIP-SOCKET DATA fd=33 (appState=mo)
+[2026-12-18 11:38:06] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 11:38:06] WS: listener da mo
+[2026-12-18 11:38:06] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 11:38:06] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 11:38:06] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 11:38:06] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 11:38:06] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 11:38:06] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 11:38:06] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 11:38:06] WS: ping moi 15000 ms
+[2026-12-18 11:38:06] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:06] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:06] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:06] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 4/7)
+[2026-12-18 11:38:06] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-18 11:38:06] VOIP-SOCKET drop fd=33 (rc=0, adopted con lai=0)
+[2026-12-18 11:38:06] WS: tim home shard VoIP (AUTHEN rong) — sang URL 5/7
+[2026-12-18 11:38:06] WS: thu URL 5/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws8-msg.chat.zalo.me:443 (path /?t=***6550&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 11:38:06] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 11:38:06] WS: socket VoIP da gan co (fd=29)
+[2026-12-18 11:38:06] VOIP-SOCKET adopt fd=29 (stream giu mo, adopted=1)
+[2026-12-18 11:38:06] WS: gui handshake: GET /?t=***6550&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 11:38:06] VOIP-SOCKET DATA fd=29 (appState=mo)
+[2026-12-18 11:38:06] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 11:38:06] WS: listener da mo
+[2026-12-18 11:38:06] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 11:38:06] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 11:38:06] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 11:38:06] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 11:38:06] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 11:38:06] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 11:38:06] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 11:38:06] WS: ping moi 15000 ms
+[2026-12-18 11:38:06] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:06] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:06] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:06] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 5/7)
+[2026-12-18 11:38:06] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-18 11:38:06] VOIP-SOCKET drop fd=29 (rc=0, adopted con lai=0)
+[2026-12-18 11:38:06] WS: tim home shard VoIP (AUTHEN rong) — sang URL 6/7
+[2026-12-18 11:38:06] WS: thu URL 6/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws4-msg.chat.zalo.me:443 (path /?t=***6825&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 11:38:06] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 11:38:06] WS: socket VoIP da gan co (fd=29)
+[2026-12-18 11:38:06] VOIP-SOCKET adopt fd=29 (stream giu mo, adopted=1)
+[2026-12-18 11:38:06] WS: gui handshake: GET /?t=***6825&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 11:38:06] VOIP-SOCKET DATA fd=29 (appState=mo)
+[2026-12-18 11:38:07] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 11:38:07] WS: listener da mo
+[2026-12-18 11:38:07] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 11:38:07] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 11:38:07] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 11:38:07] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 11:38:07] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 11:38:07] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 11:38:07] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 11:38:07] WS: ping moi 15000 ms
+[2026-12-18 11:38:07] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:07] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:07] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:07] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 6/7)
+[2026-12-18 11:38:07] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-18 11:38:07] VOIP-SOCKET drop fd=29 (rc=0, adopted con lai=0)
+[2026-12-18 11:38:07] WS: tim home shard VoIP (AUTHEN rong) — sang URL 7/7
+[2026-12-18 11:38:07] WS: thu URL 7/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws1-msg.chat.zalo.me:443 (path /?t=***7104&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 11:38:07] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 11:38:07] WS: socket VoIP da gan co (fd=26)
+[2026-12-18 11:38:07] VOIP-SOCKET adopt fd=26 (stream giu mo, adopted=1)
+[2026-12-18 11:38:07] WS: gui handshake: GET /?t=***7104&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 11:38:07] VOIP-SOCKET DATA fd=26 (appState=mo)
+[2026-12-18 11:38:07] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 11:38:07] WS: listener da mo
+[2026-12-18 11:38:07] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 11:38:07] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 11:38:07] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 11:38:07] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 11:38:07] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 11:38:07] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 11:38:07] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 11:38:07] WS: ping moi 15000 ms
+[2026-12-18 11:38:07] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:07] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:07] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 11:38:07] WS: het 1 vong tim home shard (7 shard, khong shard nao liet ke 604) — o lai shard hien tai (hanh vi 2.1.7)
+[2026-12-18 11:38:07] WS: recv v=1 cmd=610 subCmd=1
+[2026-12-18 11:38:07] WS: cmd 610 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-18 11:38:07] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-18 11:38:07] WS: pull offline cmd 603 subCmd 1 tra ve 0 control (cursor=(khong co), more=0)
+[2026-12-18 11:38:07] WS: recv v=1 cmd=611 subCmd=1
+[2026-12-18 11:38:07] WS: cmd 611 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-18 11:38:17] API: tai danh sach ban be + nhom
+[2026-12-18 11:38:17] API: getfriends xong: 0 ban
+[2026-12-18 11:38:17] API: getlg xong: 5 nhom, dang lay ten nhom
+[2026-12-18 11:38:17] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-18 11:38:17] API: getmg-v2 xong (ten nhom)
+[2026-12-18 11:38:17] API: danh sach xong: 13 hoi thoai, 0 ban
+[2026-12-18 11:38:17] API: dong bo xong: 13 hoi thoai (8 co avatar, 0 co tin cuoi), 0 ban
+[2026-12-18 11:38:17] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-18 11:38:17] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-18 11:38:17] API: loi moi xong: den 0, da gui 0, goi y 0
+[2026-12-18 11:38:19] API: loi moi xong: den 0, da gui 0, goi y 0
+[2026-12-18 11:38:21] LP: poll #2 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:38:36] LP: poll #3 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:38:37] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 11:38:37] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 11:38:48] API: tai danh sach ban be + nhom
+[2026-12-18 11:38:49] API: getfriends xong: 8 ban
+[2026-12-18 11:38:49] API: getlg xong: 5 nhom, dang lay ten nhom
+[2026-12-18 11:38:49] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-18 11:38:49] API: getmg-v2 xong (ten nhom)
+[2026-12-18 11:38:49] API: danh sach xong: 13 hoi thoai, 8 ban
+[2026-12-18 11:38:49] API: dong bo xong: 13 hoi thoai (8 co avatar, 0 co tin cuoi), 8 ban
+[2026-12-18 11:38:49] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-18 11:38:49] Avatar: tai 1 anh, loi 0 (tu dia: 0)
+[2026-12-18 11:38:49] API: loi moi xong: den 0, da gui 0, goi y 0
+[2026-12-18 11:38:52] LP: poll #4 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:38:56] CHAT: mo doan thread=***7235 ten='マドゥンd' (uid minh=***5231)
+[2026-12-18 11:38:56] CHAT: hien thread=***7235 ten='マドゥンd' soTin=0 tinDau=''
+[2026-12-18 11:38:56] WS: xin lich su cu (cmd 510) thread=***7235 reqId=req_6
+[2026-12-18 11:38:56] CHAT: mo hoi thoai xong sau 69ms — tong 0 tin, hien 0 tin gan nhat
+[2026-12-18 11:38:56] WS: recv v=1 cmd=510 subCmd=1
+[2026-12-18 11:38:56] WS: lich su cu 1-1: 0 tin
+[2026-12-18 11:38:56] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***7235 (dang cho: 1)
+[2026-12-18 11:38:56] Chat: lich su cu da gop: 0 tin (thread ***7235, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 0 tin khong ro thread)
+[2026-12-18 11:38:56] WS: da nhan lich su cu: 0 tin (thread ***7235)
+[2026-12-18 11:39:04] LIST: dong 0 ten='Nhóm ***5138' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:04] LIST: dong 1 ten='Nhóm ***4871' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:04] LIST: dong 2 ten='Nhóm ***4909' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:04] LIST: dong 3 ten='Nhóm ***7253' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:04] LIST: dong 4 ten='Nhóm ***0373' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:04] LIST: dong 5 ten='Lan' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:04] LIST: dong 6 ten='Lê Nhạn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:04] LIST: dong 7 ten='Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:04] LIST: dong 8 ten='Quốc Huy' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:04] LIST: dong 9 ten='Tính' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:04] LIST: dong 10 ten='Vu Nhat Giang' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:04] LIST: dong 11 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:04] LIST: dong 12 ten='マドゥンd' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:06] CHAT: mo doan thread=***7235 ten='マドゥンd' (uid minh=***5231)
+[2026-12-18 11:39:06] CHAT: hien thread=***7235 ten='マドゥンd' soTin=0 tinDau=''
+[2026-12-18 11:39:06] WS: xin lich su cu (cmd 510) thread=***7235 reqId=req_7
+[2026-12-18 11:39:06] CHAT: mo hoi thoai xong sau 36ms — tong 0 tin, hien 0 tin gan nhat
+[2026-12-18 11:39:06] WS: recv v=1 cmd=510 subCmd=1
+[2026-12-18 11:39:06] WS: lich su cu 1-1: 0 tin
+[2026-12-18 11:39:06] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***7235 (dang cho: 1)
+[2026-12-18 11:39:06] Chat: lich su cu da gop: 0 tin (thread ***7235, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 0 tin khong ro thread)
+[2026-12-18 11:39:06] WS: da nhan lich su cu: 0 tin (thread ***7235)
+[2026-12-18 11:39:07] LP: poll #5 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:39:07] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 11:39:07] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 11:39:10] API: loi moi xong: den 0, da gui 0, goi y 0
+[2026-12-18 11:39:16] LIST: dong 0 ten='Nhóm ***5138' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:16] LIST: dong 1 ten='Nhóm ***4871' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:16] LIST: dong 2 ten='Nhóm ***4909' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:16] LIST: dong 3 ten='Nhóm ***7253' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:16] LIST: dong 4 ten='Nhóm ***0373' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:16] LIST: dong 5 ten='Lan' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:16] LIST: dong 6 ten='Lê Nhạn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:16] LIST: dong 7 ten='Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:16] LIST: dong 8 ten='Quốc Huy' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:16] LIST: dong 9 ten='Tính' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:16] LIST: dong 10 ten='Vu Nhat Giang' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:16] LIST: dong 11 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:16] LIST: dong 12 ten='マドゥンd' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:39:17] CHAT: mo doan thread=***7235 ten='マドゥンd' (uid minh=***5231)
+[2026-12-18 11:39:17] CHAT: hien thread=***7235 ten='マドゥンd' soTin=0 tinDau=''
+[2026-12-18 11:39:17] WS: xin lich su cu (cmd 510) thread=***7235 reqId=req_8
+[2026-12-18 11:39:17] CHAT: mo hoi thoai xong sau 42ms — tong 0 tin, hien 0 tin gan nhat
+[2026-12-18 11:39:17] WS: recv v=1 cmd=510 subCmd=1
+[2026-12-18 11:39:17] WS: lich su cu 1-1: 0 tin
+[2026-12-18 11:39:17] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***7235 (dang cho: 1)
+[2026-12-18 11:39:17] Chat: lich su cu da gop: 0 tin (thread ***7235, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 0 tin khong ro thread)
+[2026-12-18 11:39:17] WS: da nhan lich su cu: 0 tin (thread ***7235)
+[2026-12-18 11:39:22] LP: poll #6 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:39:31] Gui tin: thread=***7235 nhom=khong dai=23
+[2026-12-18 11:39:31] WS: recv v=1 cmd=501 subCmd=0
+[2026-12-18 11:39:31] Nhan tin: 1 tin 1-1 (cmd 501) msgType=[0]
+[2026-12-18 11:39:31] CHAT: hien thread=***7235 ten='マドゥンd' soTin=1 tinDau='Nhắn qua zalo iphone 4s'
+[2026-12-18 11:39:31] Gui tin: ok msgId=?
+[2026-12-18 11:39:31] CHAT: avatar hien thi (co URL, tu cache, uid thu 1 trong phien chat)
+[2026-12-18 11:39:34] WS: recv v=1 cmd=502 subCmd=0
+[2026-12-18 11:39:35] WS: cmd 502 subCmd 0 keys=encrypt,data,error_message,error_code dataKeys=groupMsgs,eesession,msgs,pageMsgs,groupSeens,clearUnreads,seens,more,delivereds
+[2026-12-18 11:39:37] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 11:39:37] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 11:39:37] LP: poll #7 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:39:53] LP: poll #8 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:39:56] WS: recv v=1 cmd=502 subCmd=0
+[2026-12-18 11:39:56] WS: cmd 502 subCmd 0 keys=encrypt,data,error_message,error_code dataKeys=groupMsgs,eesession,msgs,pageMsgs,groupSeens,clearUnreads,seens,more,delivereds
+[2026-12-18 11:39:58] CALL: ghi nhan dang callId so/len10 cho cuoc hien tai (tong 1 dang)
+[2026-12-18 11:39:58] CALL: goi di thoai 1-1 -> マドゥンd (***7235) dang=so/len10
+[2026-12-18 11:39:59] CALL: da mo man cuoc goi
+[2026-12-18 11:39:59] CALL: requestcall (401) callee=***7235 dang=so/len10 typeRequest=1
+[2026-12-18 11:39:59] CALL: requestcall OK: sessId=co servers=6 rtpIP=171.244.25.117:4200 rtcpIP=171.244.25.117:4200 keys=rtcpIP,id,settings,zrtc_config,protocol,showDebugInfo,rtpIP,ts,status,fromId,fec,servers,video,sessId,msg,changeZRTP,toId
+[2026-12-18 11:39:59] CALL: requestcall ids: fromId=co (u32=0x1b48e3bf) toId=co (u32=0x137b6cf6) sessLen=154
+[2026-12-18 11:39:59] CALL: requestcall cfg: protocol=3 changeZRTP={
+    enable = 0;
+    threshold = 5;
+} video={
+    enable = 1;
+} zrtc_config keys=[farEndAgc,audioNack,encodeFpsNormalThreshold,audioEchoLevel,vieSuspendBwKbit,voiceDetect,agcGain,lowMicMinLvl,vieEffectType,audioJitterMax,audioEchoCancellation,agcMode,vieHevcDecoder,audioGainControl,minAudioDelayMs,autoAgc,maxBitrate,FECTimeCheck,jitterOptimize,aecmInternalRouting,frameDropper,audioChannel,fallbackServers,maxDurCheckNoRecord,qpMax,vieHevcEncEnable,selectedServer,keyFrameIntervalMs,lossPkgRatePoor,appLog,vieFastStartPer,gccEarlyCall,bwProfiles,increaseBwStepByStep,increaseBwIntervalMs,hwVideoEncoder,dynamicDevice,agcMaxLevel,codecMaxFps,maxHeight,bweSendSideHighLoss,bweSendSideHighRttMs,srtpKey,autoAgcMaxGain,maxVideoDelayMs,startMicLevel,socketReset,numberAudioDeviceReset,vidBwHoldToInc,videoNack,audioVDLevel,audQualityEst,audioHwEngine,selectServer2Side,audioNoiseSuppression,audioEncodeWorker,hevcCoef,maxWidth,bweSendSideLowRttMs,audioHighPassFilter,audioVoiceDetection,vidBwHldToIncThreshold,audFECTP,maxFT,vieMaxDecodeTimeMs,h264Decoder,mobileNwMaxBitrate,newRating,audioBitrate,audioFastAccelarate,startupBitrate,opusComplex,lowMicMaxLvl,minVideoDelayMs,nwPipe,x264Preset,numSelectedServer,maxPacketSize,startAudioInConnecting,audioNSLevel,audioEchoRouting,gccMode,qpMin,vidBweMinResetMs,selectedServerNum,checkLevelNoRecord,aecForMobile,supportTCP,preConnectExpire,encodeMaxReset,minBitrate,durationCheckNoReportSec,audioDeviceLayer,poorSignalTime,audioEngine,maxAudioDelayMs,micSource,timebaseEncoding,decreaseBwIntervalMs,audioSampleRate,bweSendSideLowLoss,calcAudQuality,timeCheckNoRecord,cacheType,gccAudio,feedFpsToBwe,partnerIP,zone,turnOffCameraBadNw,checkLevelAudioDeviceReset,renderFpsLow] settings keys=[checkTimeOut,rangeRating,sizeEchoBeforeCall,periodEchoBeforeCall,voipFTimeWifi,p2pCheckPkgRec,p2pReNegotiate,congestThreshold,voipFTime3G,rangeRemoteRating,logDebug,supportDetectCongestion,echoLossThreshold,dynamicFptime,p2p,dynamicBitrate,supportResumeCall,ping,voipResetTime,checkPkgRec,echoLossIncallThreshold,fromNoti,rangeRtt,supportCallBusy,checkPkgSent,traceroute]
+[2026-12-18 11:39:59] CALL: zrtc_config: forceTCP=- supportTCP=0 protocol=- useTCP=- tcpPort=- enableTCP=- enableTcp=- enableChangeZRTP=-
+[2026-12-18 11:39:59] ZRTC: join params dang=so/len10 callIdSo=co sessLen=154 callee=NO video=NO
+[2026-12-18 11:39:59] ZRTC: dang noi relay (7 candidates, goi di, thoai) dang=so/len10
+[2026-12-18 11:39:59] ZRTC: bat dau noi (6 candidates, thoai, timeout 4000ms)
+[2026-12-18 11:39:59] CALL-RAW: goi tho #1 kind=1 transport=udp candidate=0 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=1 la=0
+[2026-12-18 11:39:59] ZRTC: da noi relay (udp candidate 0/6 171.244.25.117:4200, sau join 28ms, resCode loi 0 x0, localUdpPort=64654 publicP2P=KHONG)
+[2026-12-18 11:39:59] ZRTC: VIDEO duong truyen 2.3.22 ‚Äî chot relay candidate 0/6 (udp), dong transport con lai ngay
+[2026-12-18 11:39:59] CALL: ZRTC DA NOI (udp) candidate=0/6 relayDaChon=co dang=so/len10 sauInvite=-1ms prejoinLuot=0 localUdpPort=64654 publicP2P=KHONG
+[2026-12-18 11:39:59] CALL: request (416) invite callee=***7235 dang=so/len10 session=co
+[2026-12-18 11:39:59] CALL-RAW: goi tho #2 kind=1 transport=udp candidate=0 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=2 la=0
+[2026-12-18 11:39:59] CALL-RAW: goi tho #3 kind=1 transport=udp candidate=4 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=3 la=0
+[2026-12-18 11:39:59] CALL-RAW: goi tho #4 kind=1 transport=udp candidate=4 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=4 la=0
+[2026-12-18 11:39:59] CALL-RAW: goi tho #5 kind=1 transport=udp candidate=0 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=5 la=0
+[2026-12-18 11:39:59] CALL: invite OK — doi phuong dang do chuong (cho voip answer/reject, toi da 45s)
+[2026-12-18 11:40:00] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-18 11:40:00] WS: control act_type=voip act=ring_ring dang=so/len10 keys=act_type,act,data
+[2026-12-18 11:40:00] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-18 11:40:00] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-18 11:40:00] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-18 11:40:00] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-18 11:40:00] LP: voip act=ring_ring ts=***8802 tuoi=-2s params=co uidN=co
+[2026-12-18 11:40:00] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-18 11:40:00] LP: poll #9 ok kieu=30 lastActionId=***5583 qs={14:***5583,17:***9391,18:***9391,19:***0443,20:***1906,4:***5583,5:***5583,603_0:***5583,603_1:***5583,604_0:***5583} controls=1 voip=1 khac={}
+[2026-12-18 11:40:00] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-18 11:40:00] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-18 11:40:00] CALL WS: voip act=ring_ring caller=co nhom=khong dang=so/len10 video=NO
+[2026-12-18 11:40:00] CALL WS: nhan act=ring_ring dang=so/len10 nhom=khong
+[2026-12-18 11:40:00] CALL WS: ring_ring ve duoc (dang=so/len10) — WS dang song luc nay; answer cung ve duoc qua duong WS nay
+[2026-12-18 11:40:04] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-18 11:40:04] WS: control act_type=voip act=answer dang=so/len10 keys=act_type,act,data
+[2026-12-18 11:40:04] CALL: phan biet thoai/video [WS] ext.callType params=0 top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=YES -> chot THOAI theo extendData.callType=0(khong bang chung video chac khac)
+[2026-12-18 11:40:04] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-18 11:40:04] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-18 11:40:04] CALL-DIAG [WS] extendData params{jsonstr{callType=0,fromNoti=0,gccAudio=0,gccMode=0,gccSVLR=0,negoVidQual=1,newZrtc=1,p2p=arr[10],packetMode=2,platform=1,sP2P=0,serverAddr=arr[1],spTcp=0,srtcp=0,srtpMode=0,supportCallBusy=1,supportHevcDecode=0,tpType=0,uptime=5201,video=codec}} top{-}
+[2026-12-18 11:40:04] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-18 11:40:04] CALL-DIAG [WS] invite-flags supportCallBusy params=1 top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-18 11:40:04] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo extendData.callType=0(khong bang chung video chac khac))
+[2026-12-18 11:40:04] CALL WS: voip act=answer caller=co nhom=khong dang=so/len10 video=NO
+[2026-12-18 11:40:04] CALL WS: nhan act=answer dang=so/len10 nhom=khong
+[2026-12-18 11:40:04] CALL: answer that dang=so/len10 status=0 khoaData=ts,uidN,params,status,uidFrom,callId,codec
+[2026-12-18 11:40:04] CALL: doi phuong DA NGHE (dang=so/len10) — gui answerack, bat audio (ZRTC da noi tu truoc invite)
+[2026-12-18 11:40:04] CALL: answerack (408) callee=***7235 dang=so/len10
+[2026-12-18 11:40:04] CALL-VIDEO: gui conf isOnCam=0 isOnMic=1 (dang=so/len10)
+[2026-12-18 11:40:04] LP: voip act=answer ts=***8806 tuoi=-2s params=co uidN=co
+[2026-12-18 11:40:04] LP: poll #10 ok kieu=30 lastActionId=***5583 qs={14:***5583,17:***9391,18:***9391,19:***0443,20:***3620,4:***5583,5:***5583,603_0:***5583,603_1:***5583,604_0:***5583} controls=1 voip=1 khac={}
+[2026-12-18 11:40:04] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-18 11:40:04] WS: control act_type=voip act=mute_audio dang=so/len10 keys=act_type,act,data
+[2026-12-18 11:40:04] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-18 11:40:04] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-18 11:40:04] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-18 11:40:04] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-18 11:40:04] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-18 11:40:04] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-18 11:40:04] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-18 11:40:04] CALL WS: voip act=mute_audio caller=co nhom=khong dang=so/len10 video=NO
+[2026-12-18 11:40:05] LP: voip act=mute_audio ts=***8806 tuoi=-1s params=co uidN=co
+[2026-12-18 11:40:05] LP: poll #11 ok kieu=30 lastActionId=***5583 qs={14:***5583,17:***9391,18:***9391,19:***0443,20:***0814,4:***5583,5:***5583,603_0:***5583,603_1:***5583,604_0:***5583} controls=1 voip=1 khac={}
+[2026-12-18 11:40:05] CALL-RAW: goi tho #34 kind=2 transport=udp candidate=0 len=39 PT=112 audioTho=1 videoTho=0 rtcpTho=0 controlTho=33 la=0
+[2026-12-18 11:40:05] CALL-MEDIA: goi audio dau tien len=38 byte0=0x80 PT=112
+[2026-12-18 11:40:05] CALL-MEDIA: nhan audio RTP dau tien tu doi phuong
+[2026-12-18 11:40:05] CALL-AUDIO: da chay (VoiceProcessingIO 16kHz mono, Opus 24kbps, ssrc=***2740)
+[2026-12-18 11:40:05] ZRTC: setVideoEnabled=0 (control media-state/video gui ngay)
+[2026-12-18 11:40:05] CALL-AUDIO: mic render chay (inNumberFrames=256/lan goi)
+[2026-12-18 11:40:05] CALL-MEDIA: audio da bat (thoai)
+[2026-12-18 11:40:05] CALL-MEDIA: gui audio RTP dau tien len relay
+[2026-12-18 11:40:05] AUDIO-BG: khong bat som (congTac=BAT, dangGoi=co, dangPhat=khong)
+[2026-12-18 11:40:05] CALL: answerack OK: 
+[2026-12-18 11:40:05] CALL WS: nhan act=mute_audio dang=so/len10 nhom=khong
+[2026-12-18 11:40:05] CALL: voip act=mute_audio chua xu ly (dang=so/len10) khoaData=ts,uidN,params,status,uidFrom,callId,codec — chi log
+[2026-12-18 11:40:05] CALL-VIDEO: conf tra error_code=0
+[2026-12-18 11:40:05] ZRTC: setVideoEnabled=0 (control media-state/video gui ngay)
+[2026-12-18 11:40:07] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 11:40:07] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 11:40:07] AUDIO-BG: giu nguyen (khong phat)
+[2026-12-18 11:40:07] CALL-MEDIA: thong ke audio tx=100 rx=101 PHAT=101 mic=126 (loi mic 0) underrun=85 renderLoi=0 jbGap=-1 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.2 MB | tho raw=147 audioTho=101 videoTho=0 rtcpTho=0 controlTho=43 la=3 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:09] CALL-AUDIO: jitter buffer RESYNC — goi ve vuot truoc 17, nhay toi seq=12469
+[2026-12-18 11:40:09] CALL-AUDIO: loa ngoai BAT
+[2026-12-18 11:40:09] CALL-MEDIA: thong ke audio tx=179 rx=200 PHAT=180 mic=224 (loi mic 0) underrun=143 renderLoi=0 jbGap=2 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.3 MB | tho raw=252 audioTho=200 videoTho=0 rtcpTho=0 controlTho=47 la=5 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:11] CALL-MEDIA: thong ke audio tx=279 rx=300 PHAT=280 mic=349 (loi mic 0) underrun=143 renderLoi=0 jbGap=2 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=360 audioTho=300 videoTho=0 rtcpTho=2 controlTho=51 la=7 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:13] CALL-MEDIA: thong ke audio tx=379 rx=401 PHAT=380 mic=474 (loi mic 0) underrun=143 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=468 audioTho=401 videoTho=0 rtcpTho=3 controlTho=55 la=9 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:15] CALL-MEDIA: thong ke audio tx=479 rx=501 PHAT=480 mic=599 (loi mic 0) underrun=143 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=574 audioTho=501 videoTho=0 rtcpTho=3 controlTho=59 la=11 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:17] CALL-MEDIA: thong ke audio tx=579 rx=601 PHAT=580 mic=724 (loi mic 0) underrun=143 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=681 audioTho=601 videoTho=0 rtcpTho=4 controlTho=63 la=13 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:19] CALL-MEDIA: thong ke audio tx=679 rx=701 PHAT=680 mic=849 (loi mic 0) underrun=143 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=788 audioTho=701 videoTho=0 rtcpTho=5 controlTho=67 la=15 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:20] LP: poll #12 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:40:21] CALL-MEDIA: thong ke audio tx=779 rx=801 PHAT=780 mic=974 (loi mic 0) underrun=143 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=895 audioTho=801 videoTho=0 rtcpTho=6 controlTho=71 la=17 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:23] CALL-MEDIA: thong ke audio tx=879 rx=899 PHAT=880 mic=1099 (loi mic 0) underrun=143 renderLoi=0 jbGap=1 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=999 audioTho=899 videoTho=0 rtcpTho=7 controlTho=75 la=18 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:25] CALL-MEDIA: thong ke audio tx=979 rx=999 PHAT=980 mic=1224 (loi mic 0) underrun=147 renderLoi=0 jbGap=2 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=1105 audioTho=999 videoTho=0 rtcpTho=7 controlTho=79 la=20 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:27] CALL-MEDIA: thong ke audio tx=1079 rx=1099 PHAT=1080 mic=1349 (loi mic 0) underrun=147 renderLoi=0 jbGap=2 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=1212 audioTho=1099 videoTho=0 rtcpTho=8 controlTho=83 la=22 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:29] CALL-MEDIA: thong ke audio tx=1179 rx=1200 PHAT=1180 mic=1474 (loi mic 0) underrun=147 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=1320 audioTho=1200 videoTho=0 rtcpTho=9 controlTho=87 la=24 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:31] CALL-MEDIA: thong ke audio tx=1279 rx=1300 PHAT=1280 mic=1599 (loi mic 0) underrun=147 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.2 MB | tho raw=1427 audioTho=1300 videoTho=0 rtcpTho=10 controlTho=91 la=26 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:33] CALL-MEDIA: thong ke audio tx=1379 rx=1400 PHAT=1380 mic=1724 (loi mic 0) underrun=147 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.2 MB | tho raw=1534 audioTho=1400 videoTho=0 rtcpTho=11 controlTho=95 la=28 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:35] CALL-MEDIA: thong ke audio tx=1479 rx=1500 PHAT=1480 mic=1849 (loi mic 0) underrun=147 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=1642 audioTho=1500 videoTho=0 rtcpTho=13 controlTho=99 la=30 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:36] LP: poll #13 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:40:37] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 11:40:37] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 11:40:37] CALL-MEDIA: thong ke audio tx=1579 rx=1600 PHAT=1580 mic=1974 (loi mic 0) underrun=147 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=1749 audioTho=1600 videoTho=0 rtcpTho=14 controlTho=103 la=32 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:39] CALL-MEDIA: thong ke audio tx=1679 rx=1699 PHAT=1680 mic=2099 (loi mic 0) underrun=147 renderLoi=0 jbGap=2 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=1854 audioTho=1699 videoTho=0 rtcpTho=14 controlTho=107 la=34 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:39] CALL: an lop phu man goi (cham vao video)
+[2026-12-18 11:40:41] CALL-MEDIA: thong ke audio tx=1779 rx=1799 PHAT=1780 mic=2224 (loi mic 0) underrun=147 renderLoi=0 jbGap=2 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=1961 audioTho=1799 videoTho=0 rtcpTho=15 controlTho=111 la=36 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:43] CALL-MEDIA: thong ke audio tx=1879 rx=1900 PHAT=1880 mic=2349 (loi mic 0) underrun=147 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=2069 audioTho=1900 videoTho=0 rtcpTho=16 controlTho=115 la=38 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:45] CALL-MEDIA: thong ke audio tx=1979 rx=2000 PHAT=1980 mic=2474 (loi mic 0) underrun=147 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=2176 audioTho=2000 videoTho=0 rtcpTho=17 controlTho=119 la=40 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:46] AUDIO-BG: khong bat som (congTac=BAT, dangGoi=co, dangPhat=khong)
+[2026-12-18 11:40:46] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=(lon — chua tinh)
+[2026-12-18 11:40:46] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 11:40:46] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 11:40:46] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-18 11:40:46] AUDIO-BG: khong bat (congTac=BAT, dangGoi=co, dangPhat=khong)
+[2026-12-18 11:40:46] App xuong nen — gui log
+[2026-12-18 11:40:46] AUDIO-BG: giu nguyen (khong phat)
+[2026-12-18 11:40:47] CALL-MEDIA: thong ke audio tx=2079 rx=2100 PHAT=2080 mic=2599 (loi mic 0) underrun=147 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.9 MB | tho raw=2283 audioTho=2100 videoTho=0 rtcpTho=18 controlTho=123 la=42 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:49] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone4-1/Z***8551.txt","sha":"a85f26ffdde7d8199465f8be740f66bc696068ba"}
+[2026-12-18 11:40:49] CALL-MEDIA: thong ke audio tx=2179 rx=2200 PHAT=2180 mic=2724 (loi mic 0) underrun=147 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.5 MB | tho raw=2389 audioTho=2200 videoTho=0 rtcpTho=18 controlTho=127 la=44 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:51] LP: poll #14 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:40:51] CALL-MEDIA: thong ke audio tx=2279 rx=2300 PHAT=2280 mic=2849 (loi mic 0) underrun=147 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.2 MB | tho raw=2496 audioTho=2300 videoTho=0 rtcpTho=19 controlTho=131 la=46 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:53] CALL-MEDIA: thong ke audio tx=2379 rx=2399 PHAT=2380 mic=2974 (loi mic 0) underrun=147 renderLoi=0 jbGap=2 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.8 MB | tho raw=2602 audioTho=2399 videoTho=0 rtcpTho=20 controlTho=135 la=48 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:55] CALL-MEDIA: thong ke audio tx=2479 rx=2495 PHAT=2480 mic=3099 (loi mic 0) underrun=150 renderLoi=0 jbGap=-2 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.4 MB | tho raw=2705 audioTho=2495 videoTho=0 rtcpTho=21 controlTho=139 la=50 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:57] CALL-MEDIA: thong ke audio tx=2579 rx=2597 PHAT=2580 mic=3224 (loi mic 0) underrun=181 renderLoi=0 jbGap=0 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.2 MB | tho raw=2813 audioTho=2597 videoTho=0 rtcpTho=21 controlTho=143 la=52 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:40:59] CALL-MEDIA: thong ke audio tx=2679 rx=2700 PHAT=2680 mic=3349 (loi mic 0) underrun=184 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.4 MB | tho raw=2923 audioTho=2700 videoTho=0 rtcpTho=22 controlTho=147 la=54 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:01] CALL-MEDIA: thong ke audio tx=2779 rx=2800 PHAT=2780 mic=3474 (loi mic 0) underrun=184 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.4 MB | tho raw=3031 audioTho=2800 videoTho=0 rtcpTho=24 controlTho=151 la=56 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:03] CALL-MEDIA: thong ke audio tx=2879 rx=2900 PHAT=2880 mic=3599 (loi mic 0) underrun=184 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.4 MB | tho raw=3138 audioTho=2900 videoTho=0 rtcpTho=25 controlTho=155 la=58 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:05] CALL-MEDIA: thong ke audio tx=2979 rx=3000 PHAT=2980 mic=3724 (loi mic 0) underrun=184 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.4 MB | tho raw=3244 audioTho=3000 videoTho=0 rtcpTho=25 controlTho=159 la=60 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:06] LP: poll #15 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:41:07] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 11:41:07] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 11:41:07] CALL-MEDIA: thong ke audio tx=3079 rx=3100 PHAT=3080 mic=3849 (loi mic 0) underrun=184 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.4 MB | tho raw=3351 audioTho=3100 videoTho=0 rtcpTho=26 controlTho=163 la=62 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:09] CALL-MEDIA: thong ke audio tx=3179 rx=3199 PHAT=3180 mic=3974 (loi mic 0) underrun=184 renderLoi=0 jbGap=2 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.1 MB | tho raw=3457 audioTho=3199 videoTho=0 rtcpTho=27 controlTho=167 la=64 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:11] CALL-MEDIA: thong ke audio tx=3279 rx=3299 PHAT=3280 mic=4099 (loi mic 0) underrun=184 renderLoi=0 jbGap=2 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.5 MB | tho raw=3563 audioTho=3299 videoTho=0 rtcpTho=27 controlTho=171 la=66 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:11] CALL: hien lop phu man goi (cham vao video)
+[2026-12-18 11:41:13] CALL-AUDIO: jitter buffer RESYNC — goi ve vuot truoc 17, nhay toi seq=15667
+[2026-12-18 11:41:13] CALL-AUDIO: loa ngoai TAT
+[2026-12-18 11:41:13] CALL-MEDIA: thong ke audio tx=3360 rx=3400 PHAT=3361 mic=4201 (loi mic 0) underrun=184 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.5 MB | tho raw=3671 audioTho=3400 videoTho=0 rtcpTho=28 controlTho=175 la=68 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:15] CALL-MEDIA: thong ke audio tx=3460 rx=3500 PHAT=3461 mic=4326 (loi mic 0) underrun=184 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.3 MB | tho raw=3778 audioTho=3500 videoTho=0 rtcpTho=29 controlTho=179 la=70 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:16] CALL: an lop phu man goi (cham vao video)
+[2026-12-18 11:41:17] CALL-MEDIA: thong ke audio tx=3560 rx=3600 PHAT=3561 mic=4451 (loi mic 0) underrun=184 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.9 MB | tho raw=3885 audioTho=3600 videoTho=0 rtcpTho=30 controlTho=183 la=72 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:19] CALL-MEDIA: thong ke audio tx=3660 rx=3699 PHAT=3661 mic=4576 (loi mic 0) underrun=185 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.9 MB | tho raw=3990 audioTho=3699 videoTho=0 rtcpTho=30 controlTho=187 la=74 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:21] CALL-MEDIA: thong ke audio tx=3760 rx=3799 PHAT=3761 mic=4701 (loi mic 0) underrun=185 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.5 MB | tho raw=4097 audioTho=3799 videoTho=0 rtcpTho=31 controlTho=191 la=76 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:22] LP: poll #16 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:41:23] CALL-MEDIA: thong ke audio tx=3860 rx=3898 PHAT=3861 mic=4826 (loi mic 0) underrun=185 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.4 MB | tho raw=4203 audioTho=3898 videoTho=0 rtcpTho=32 controlTho=195 la=78 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:25] CALL-MEDIA: thong ke audio tx=3960 rx=3998 PHAT=3961 mic=4951 (loi mic 0) underrun=185 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.3 MB | tho raw=4310 audioTho=3998 videoTho=0 rtcpTho=33 controlTho=199 la=80 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:27] CALL-MEDIA: thong ke audio tx=4060 rx=4099 PHAT=4061 mic=5076 (loi mic 0) underrun=185 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.4 MB | tho raw=4417 audioTho=4099 videoTho=0 rtcpTho=33 controlTho=203 la=82 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:28] CALL: hien lop phu man goi (cham vao video)
+[2026-12-18 11:41:29] CALL-MEDIA: thong ke audio tx=4160 rx=4199 PHAT=4161 mic=5201 (loi mic 0) underrun=185 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 26.7 MB | tho raw=4524 audioTho=4199 videoTho=0 rtcpTho=34 controlTho=207 la=84 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:31] CALL-MEDIA: thong ke audio tx=4260 rx=4296 PHAT=4261 mic=5326 (loi mic 0) underrun=195 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.0 MB | tho raw=4628 audioTho=4296 videoTho=0 rtcpTho=35 controlTho=211 la=86 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:33] CALL-MEDIA: thong ke audio tx=4360 rx=4398 PHAT=4361 mic=5451 (loi mic 0) underrun=199 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.0 MB | tho raw=4736 audioTho=4398 videoTho=0 rtcpTho=35 controlTho=215 la=88 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:35] CALL-MEDIA: thong ke audio tx=4460 rx=4498 PHAT=4461 mic=5576 (loi mic 0) underrun=199 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.0 MB | tho raw=4843 audioTho=4498 videoTho=0 rtcpTho=36 controlTho=219 la=90 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:37] LP: poll #17 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:41:37] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 11:41:37] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 11:41:37] CALL-MEDIA: thong ke audio tx=4560 rx=4598 PHAT=4561 mic=5701 (loi mic 0) underrun=199 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.1 MB | tho raw=4949 audioTho=4598 videoTho=0 rtcpTho=36 controlTho=223 la=92 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:39] CALL-MEDIA: thong ke audio tx=4660 rx=4697 PHAT=4661 mic=5826 (loi mic 0) underrun=199 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.1 MB | tho raw=5055 audioTho=4697 videoTho=0 rtcpTho=37 controlTho=227 la=94 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:41] CALL-MEDIA: thong ke audio tx=4760 rx=4798 PHAT=4761 mic=5951 (loi mic 0) underrun=199 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.1 MB | tho raw=5163 audioTho=4798 videoTho=0 rtcpTho=38 controlTho=231 la=96 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:42] CALL: an lop phu man goi (cham vao video)
+[2026-12-18 11:41:43] CALL: hien lop phu man goi (cham vao video)
+[2026-12-18 11:41:43] CALL-MEDIA: thong ke audio tx=4860 rx=4897 PHAT=4861 mic=6076 (loi mic 0) underrun=199 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.1 MB | tho raw=5269 audioTho=4897 videoTho=0 rtcpTho=39 controlTho=235 la=98 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:45] CALL-MEDIA: thong ke audio tx=4960 rx=4998 PHAT=4961 mic=6201 (loi mic 0) underrun=199 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.1 MB | tho raw=5377 audioTho=4998 videoTho=0 rtcpTho=40 controlTho=239 la=100 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:47] CALL-MEDIA: thong ke audio tx=5060 rx=5098 PHAT=5061 mic=6326 (loi mic 0) underrun=199 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.1 MB | tho raw=5483 audioTho=5098 videoTho=0 rtcpTho=40 controlTho=243 la=102 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:49] CALL-MEDIA: thong ke audio tx=5160 rx=5198 PHAT=5161 mic=6451 (loi mic 0) underrun=199 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.1 MB | tho raw=5590 audioTho=5198 videoTho=0 rtcpTho=41 controlTho=247 la=104 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:51] CALL-MEDIA: thong ke audio tx=5260 rx=5298 PHAT=5261 mic=6576 (loi mic 0) underrun=199 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.1 MB | tho raw=5697 audioTho=5298 videoTho=0 rtcpTho=42 controlTho=251 la=106 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:52] LP: poll #18 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:41:53] CALL-MEDIA: thong ke audio tx=5360 rx=5390 PHAT=5361 mic=6701 (loi mic 0) underrun=213 renderLoi=0 jbGap=2 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.2 MB | tho raw=5799 audioTho=5391 videoTho=0 rtcpTho=45 controlTho=255 la=108 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:55] CALL-MEDIA: thong ke audio tx=5460 rx=5492 PHAT=5461 mic=6826 (loi mic 0) underrun=217 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.2 MB | tho raw=5907 audioTho=5492 videoTho=0 rtcpTho=46 controlTho=259 la=110 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:57] CALL-MEDIA: thong ke audio tx=5560 rx=5593 PHAT=5561 mic=6951 (loi mic 0) underrun=217 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.2 MB | tho raw=6014 audioTho=5593 videoTho=0 rtcpTho=46 controlTho=263 la=112 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:41:59] CALL-MEDIA: thong ke audio tx=5660 rx=5693 PHAT=5661 mic=7076 (loi mic 0) underrun=217 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.2 MB | tho raw=6121 audioTho=5693 videoTho=0 rtcpTho=47 controlTho=267 la=114 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:01] CALL-MEDIA: thong ke audio tx=5760 rx=5793 PHAT=5761 mic=7201 (loi mic 0) underrun=217 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.2 MB | tho raw=6228 audioTho=5793 videoTho=0 rtcpTho=48 controlTho=271 la=116 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:03] CALL-MEDIA: thong ke audio tx=5860 rx=5893 PHAT=5861 mic=7326 (loi mic 0) underrun=217 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.2 MB | tho raw=6335 audioTho=5893 videoTho=0 rtcpTho=49 controlTho=275 la=118 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:05] CALL-MEDIA: thong ke audio tx=5960 rx=5993 PHAT=5961 mic=7451 (loi mic 0) underrun=217 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.2 MB | tho raw=6442 audioTho=5993 videoTho=0 rtcpTho=50 controlTho=279 la=120 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:07] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 11:42:07] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 11:42:07] CALL-MEDIA: thong ke audio tx=6060 rx=6093 PHAT=6061 mic=7576 (loi mic 0) underrun=217 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.2 MB | tho raw=6548 audioTho=6093 videoTho=0 rtcpTho=50 controlTho=283 la=122 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:07] LP: poll #19 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:42:09] CALL-MEDIA: thong ke audio tx=6160 rx=6192 PHAT=6161 mic=7701 (loi mic 0) underrun=217 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.3 MB | tho raw=6654 audioTho=6192 videoTho=0 rtcpTho=51 controlTho=287 la=124 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:11] CALL-MEDIA: thong ke audio tx=6260 rx=6293 PHAT=6261 mic=7826 (loi mic 0) underrun=217 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.3 MB | tho raw=6762 audioTho=6293 videoTho=0 rtcpTho=52 controlTho=291 la=126 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:13] CALL-MEDIA: thong ke audio tx=6360 rx=6393 PHAT=6361 mic=7951 (loi mic 0) underrun=217 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.3 MB | tho raw=6869 audioTho=6393 videoTho=0 rtcpTho=53 controlTho=295 la=128 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:15] CALL-MEDIA: thong ke audio tx=6460 rx=6493 PHAT=6461 mic=8076 (loi mic 0) underrun=217 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.3 MB | tho raw=6976 audioTho=6493 videoTho=0 rtcpTho=54 controlTho=299 la=130 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:17] CALL-MEDIA: thong ke audio tx=6560 rx=6593 PHAT=6561 mic=8201 (loi mic 0) underrun=217 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.3 MB | tho raw=7083 audioTho=6593 videoTho=0 rtcpTho=55 controlTho=303 la=132 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:19] CALL-MEDIA: thong ke audio tx=6660 rx=6693 PHAT=6661 mic=8326 (loi mic 0) underrun=217 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.3 MB | tho raw=7189 audioTho=6693 videoTho=0 rtcpTho=55 controlTho=307 la=134 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:21] CALL-MEDIA: thong ke audio tx=6760 rx=6793 PHAT=6761 mic=8451 (loi mic 0) underrun=217 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.3 MB | tho raw=7296 audioTho=6793 videoTho=0 rtcpTho=56 controlTho=311 la=136 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:23] LP: poll #20 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:42:23] CALL-MEDIA: thong ke audio tx=6860 rx=6892 PHAT=6861 mic=8576 (loi mic 0) underrun=217 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.4 MB | tho raw=7402 audioTho=6892 videoTho=0 rtcpTho=57 controlTho=315 la=138 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:25] CALL-MEDIA: thong ke audio tx=6960 rx=6992 PHAT=6961 mic=8701 (loi mic 0) underrun=217 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.4 MB | tho raw=7508 audioTho=6992 videoTho=0 rtcpTho=57 controlTho=319 la=140 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:27] CALL-MEDIA: thong ke audio tx=7060 rx=7090 PHAT=7061 mic=8826 (loi mic 0) underrun=220 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.4 MB | tho raw=7613 audioTho=7090 videoTho=0 rtcpTho=58 controlTho=323 la=142 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:29] CALL-MEDIA: thong ke audio tx=7160 rx=7191 PHAT=7161 mic=8951 (loi mic 0) underrun=220 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.4 MB | tho raw=7721 audioTho=7191 videoTho=0 rtcpTho=59 controlTho=327 la=144 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:31] CALL-MEDIA: thong ke audio tx=7260 rx=7291 PHAT=7261 mic=9076 (loi mic 0) underrun=220 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.4 MB | tho raw=7828 audioTho=7291 videoTho=0 rtcpTho=60 controlTho=331 la=146 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:33] CALL-MEDIA: thong ke audio tx=7360 rx=7391 PHAT=7361 mic=9201 (loi mic 0) underrun=220 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.4 MB | tho raw=7934 audioTho=7391 videoTho=0 rtcpTho=60 controlTho=335 la=148 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:35] CALL-MEDIA: thong ke audio tx=7460 rx=7491 PHAT=7461 mic=9326 (loi mic 0) underrun=220 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.4 MB | tho raw=8041 audioTho=7491 videoTho=0 rtcpTho=61 controlTho=339 la=150 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:37] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 11:42:37] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 11:42:37] CALL-MEDIA: thong ke audio tx=7560 rx=7591 PHAT=7561 mic=9451 (loi mic 0) underrun=220 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.5 MB | tho raw=8148 audioTho=7591 videoTho=0 rtcpTho=62 controlTho=343 la=152 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:38] LP: poll #21 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:42:39] CALL-MEDIA: thong ke audio tx=7660 rx=7690 PHAT=7661 mic=9576 (loi mic 0) underrun=220 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.5 MB | tho raw=8253 audioTho=7690 videoTho=0 rtcpTho=62 controlTho=347 la=154 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:41] CALL-MEDIA: thong ke audio tx=7760 rx=7790 PHAT=7761 mic=9701 (loi mic 0) underrun=220 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.5 MB | tho raw=8360 audioTho=7790 videoTho=0 rtcpTho=63 controlTho=351 la=156 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:43] CALL-MEDIA: thong ke audio tx=7860 rx=7891 PHAT=7861 mic=9826 (loi mic 0) underrun=220 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.5 MB | tho raw=8468 audioTho=7891 videoTho=0 rtcpTho=64 controlTho=355 la=158 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:45] CALL-MEDIA: thong ke audio tx=7960 rx=7991 PHAT=7961 mic=9951 (loi mic 0) underrun=220 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.5 MB | tho raw=8575 audioTho=7991 videoTho=0 rtcpTho=65 controlTho=359 la=160 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:46] AUDIO-BG: khong bat som (congTac=BAT, dangGoi=co, dangPhat=khong)
+[2026-12-18 11:42:46] DIAG-VOIP xuong nen: appState=1 | backgroundTimeRemaining=(lon — chua tinh)
+[2026-12-18 11:42:47] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 11:42:47] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 11:42:47] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-18 11:42:47] AUDIO-BG: khong bat (congTac=BAT, dangGoi=co, dangPhat=khong)
+[2026-12-18 11:42:47] App xuong nen — gui log
+[2026-12-18 11:42:47] CALL-MEDIA: thong ke audio tx=8060 rx=8091 PHAT=8061 mic=10076 (loi mic 0) underrun=220 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.0 MB | tho raw=8682 audioTho=8091 videoTho=0 rtcpTho=66 controlTho=363 la=162 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:49] CALL-MEDIA: thong ke audio tx=8160 rx=8191 PHAT=8161 mic=10201 (loi mic 0) underrun=220 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.5 MB | tho raw=8789 audioTho=8191 videoTho=0 rtcpTho=67 controlTho=367 la=164 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:50] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone4-1/Z***8551.txt","sha":"b23a67dbe5b1670c38c02f0733bbdf3f3bacca53"}
+[2026-12-18 11:42:51] CALL-MEDIA: thong ke audio tx=8260 rx=8291 PHAT=8261 mic=10326 (loi mic 0) underrun=220 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 27.7 MB | tho raw=8896 audioTho=8291 videoTho=0 rtcpTho=68 controlTho=371 la=166 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:53] LP: poll #22 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:42:53] CALL-MEDIA: thong ke audio tx=8360 rx=8390 PHAT=8361 mic=10451 (loi mic 0) underrun=220 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.3 MB | tho raw=9001 audioTho=8390 videoTho=0 rtcpTho=68 controlTho=375 la=168 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:55] CALL-MEDIA: thong ke audio tx=8460 rx=8491 PHAT=8461 mic=10576 (loi mic 0) underrun=220 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.4 MB | tho raw=9109 audioTho=8491 videoTho=0 rtcpTho=69 controlTho=379 la=170 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:57] CALL-MEDIA: thong ke audio tx=8560 rx=8591 PHAT=8561 mic=10701 (loi mic 0) underrun=220 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.4 MB | tho raw=9216 audioTho=8591 videoTho=0 rtcpTho=70 controlTho=383 la=172 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:42:59] CALL-MEDIA: thong ke audio tx=8660 rx=8691 PHAT=8661 mic=10826 (loi mic 0) underrun=220 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.4 MB | tho raw=9323 audioTho=8691 videoTho=0 rtcpTho=71 controlTho=387 la=174 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:01] CALL-MEDIA: thong ke audio tx=8760 rx=8791 PHAT=8761 mic=10951 (loi mic 0) underrun=220 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.4 MB | tho raw=9430 audioTho=8791 videoTho=0 rtcpTho=72 controlTho=391 la=176 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:03] CALL-MEDIA: thong ke audio tx=8860 rx=8891 PHAT=8861 mic=11076 (loi mic 0) underrun=220 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.4 MB | tho raw=9537 audioTho=8891 videoTho=0 rtcpTho=73 controlTho=395 la=178 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:05] CALL-MEDIA: thong ke audio tx=8960 rx=8991 PHAT=8961 mic=11201 (loi mic 0) underrun=220 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.4 MB | tho raw=9645 audioTho=8991 videoTho=0 rtcpTho=75 controlTho=399 la=180 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:07] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 11:43:07] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 11:43:07] CALL-MEDIA: thong ke audio tx=9060 rx=9091 PHAT=9061 mic=11326 (loi mic 0) underrun=220 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.5 MB | tho raw=9752 audioTho=9091 videoTho=0 rtcpTho=76 controlTho=403 la=182 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:09] LP: poll #23 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:43:09] CALL-MEDIA: thong ke audio tx=9160 rx=9189 PHAT=9161 mic=11451 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.5 MB | tho raw=9856 audioTho=9189 videoTho=0 rtcpTho=76 controlTho=407 la=184 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:11] CALL-MEDIA: thong ke audio tx=9260 rx=9290 PHAT=9261 mic=11576 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.5 MB | tho raw=9964 audioTho=9290 videoTho=0 rtcpTho=77 controlTho=411 la=186 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:13] CALL-MEDIA: thong ke audio tx=9360 rx=9390 PHAT=9361 mic=11701 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.5 MB | tho raw=10071 audioTho=9390 videoTho=0 rtcpTho=78 controlTho=415 la=188 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:15] CALL-MEDIA: thong ke audio tx=9460 rx=9490 PHAT=9461 mic=11826 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.5 MB | tho raw=10178 audioTho=9490 videoTho=0 rtcpTho=79 controlTho=419 la=190 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:17] CALL-MEDIA: thong ke audio tx=9560 rx=9590 PHAT=9561 mic=11951 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.5 MB | tho raw=10284 audioTho=9590 videoTho=0 rtcpTho=79 controlTho=423 la=192 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:19] CALL-MEDIA: thong ke audio tx=9660 rx=9690 PHAT=9661 mic=12076 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.5 MB | tho raw=10391 audioTho=9690 videoTho=0 rtcpTho=80 controlTho=427 la=194 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:21] CALL-MEDIA: thong ke audio tx=9760 rx=9790 PHAT=9761 mic=12201 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.5 MB | tho raw=10498 audioTho=9790 videoTho=0 rtcpTho=81 controlTho=431 la=196 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:23] CALL-MEDIA: thong ke audio tx=9860 rx=9889 PHAT=9861 mic=12326 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.6 MB | tho raw=10604 audioTho=9889 videoTho=0 rtcpTho=82 controlTho=435 la=198 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:24] LP: poll #24 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:43:25] CALL-MEDIA: thong ke audio tx=9960 rx=9989 PHAT=9961 mic=12451 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.6 MB | tho raw=10711 audioTho=9989 videoTho=0 rtcpTho=83 controlTho=439 la=200 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:27] CALL-MEDIA: thong ke audio tx=10060 rx=10090 PHAT=10061 mic=12576 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.6 MB | tho raw=10819 audioTho=10090 videoTho=0 rtcpTho=84 controlTho=443 la=202 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:29] CALL-MEDIA: thong ke audio tx=10160 rx=10190 PHAT=10161 mic=12701 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.6 MB | tho raw=10927 audioTho=10190 videoTho=0 rtcpTho=86 controlTho=447 la=204 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:31] CALL-MEDIA: thong ke audio tx=10260 rx=10290 PHAT=10261 mic=12826 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.6 MB | tho raw=11033 audioTho=10290 videoTho=0 rtcpTho=86 controlTho=451 la=206 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:33] CALL-MEDIA: thong ke audio tx=10360 rx=10390 PHAT=10361 mic=12951 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.6 MB | tho raw=11140 audioTho=10390 videoTho=0 rtcpTho=87 controlTho=455 la=208 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:35] CALL-MEDIA: thong ke audio tx=10460 rx=10490 PHAT=10461 mic=13076 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.7 MB | tho raw=11247 audioTho=10490 videoTho=0 rtcpTho=88 controlTho=459 la=210 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:37] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 11:43:37] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 11:43:37] CALL-MEDIA: thong ke audio tx=10560 rx=10590 PHAT=10561 mic=13201 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.7 MB | tho raw=11354 audioTho=10590 videoTho=0 rtcpTho=89 controlTho=463 la=212 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:39] LP: poll #25 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:43:39] CALL-MEDIA: thong ke audio tx=10660 rx=10689 PHAT=10661 mic=13326 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.7 MB | tho raw=11459 audioTho=10689 videoTho=0 rtcpTho=89 controlTho=467 la=214 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:41] CALL-MEDIA: thong ke audio tx=10760 rx=10790 PHAT=10761 mic=13451 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.7 MB | tho raw=11567 audioTho=10790 videoTho=0 rtcpTho=90 controlTho=471 la=216 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:43] CALL-MEDIA: thong ke audio tx=10860 rx=10890 PHAT=10861 mic=13576 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.7 MB | tho raw=11675 audioTho=10890 videoTho=0 rtcpTho=92 controlTho=475 la=218 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:45] CALL-MEDIA: thong ke audio tx=10960 rx=10990 PHAT=10961 mic=13701 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.7 MB | tho raw=11782 audioTho=10990 videoTho=0 rtcpTho=93 controlTho=479 la=220 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:47] CALL-MEDIA: thong ke audio tx=11060 rx=11090 PHAT=11061 mic=13826 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.8 MB | tho raw=11888 audioTho=11090 videoTho=0 rtcpTho=93 controlTho=483 la=222 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:49] CALL-MEDIA: thong ke audio tx=11160 rx=11190 PHAT=11161 mic=13951 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.7 MB | tho raw=11995 audioTho=11190 videoTho=0 rtcpTho=94 controlTho=487 la=224 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:51] CALL-MEDIA: thong ke audio tx=11260 rx=11290 PHAT=11261 mic=14076 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.8 MB | tho raw=12101 audioTho=11290 videoTho=0 rtcpTho=94 controlTho=491 la=226 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:53] CALL-MEDIA: thong ke audio tx=11360 rx=11389 PHAT=11361 mic=14201 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.8 MB | tho raw=12207 audioTho=11389 videoTho=0 rtcpTho=95 controlTho=495 la=228 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:54] LP: poll #26 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:43:55] CALL-MEDIA: thong ke audio tx=11460 rx=11489 PHAT=11461 mic=14326 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.8 MB | tho raw=12314 audioTho=11489 videoTho=0 rtcpTho=96 controlTho=499 la=230 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:57] CALL-MEDIA: thong ke audio tx=11560 rx=11589 PHAT=11561 mic=14451 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.8 MB | tho raw=12421 audioTho=11590 videoTho=0 rtcpTho=96 controlTho=503 la=232 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:43:59] CALL-MEDIA: thong ke audio tx=11660 rx=11690 PHAT=11661 mic=14576 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.8 MB | tho raw=12528 audioTho=11690 videoTho=0 rtcpTho=97 controlTho=507 la=234 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:01] CALL-MEDIA: thong ke audio tx=11760 rx=11790 PHAT=11761 mic=14701 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.9 MB | tho raw=12635 audioTho=11790 videoTho=0 rtcpTho=98 controlTho=511 la=236 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:03] CALL-MEDIA: thong ke audio tx=11860 rx=11890 PHAT=11861 mic=14826 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.9 MB | tho raw=12741 audioTho=11890 videoTho=0 rtcpTho=98 controlTho=515 la=238 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:05] CALL-MEDIA: thong ke audio tx=11960 rx=11990 PHAT=11961 mic=14951 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.9 MB | tho raw=12848 audioTho=11990 videoTho=0 rtcpTho=99 controlTho=519 la=240 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:07] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 11:44:07] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 11:44:07] CALL-MEDIA: thong ke audio tx=12060 rx=12090 PHAT=12061 mic=15076 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.9 MB | tho raw=12956 audioTho=12090 videoTho=0 rtcpTho=101 controlTho=523 la=242 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:09] CALL-MEDIA: thong ke audio tx=12160 rx=12189 PHAT=12161 mic=15201 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.9 MB | tho raw=13062 audioTho=12189 videoTho=0 rtcpTho=102 controlTho=527 la=244 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:10] LP: poll #27 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:44:11] CALL-MEDIA: thong ke audio tx=12260 rx=12290 PHAT=12261 mic=15326 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.9 MB | tho raw=13170 audioTho=12290 videoTho=0 rtcpTho=103 controlTho=531 la=246 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:13] CALL-MEDIA: thong ke audio tx=12360 rx=12390 PHAT=12361 mic=15451 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 28.9 MB | tho raw=13276 audioTho=12390 videoTho=0 rtcpTho=103 controlTho=535 la=248 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:15] CALL-MEDIA: thong ke audio tx=12460 rx=12490 PHAT=12461 mic=15576 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.0 MB | tho raw=13383 audioTho=12490 videoTho=0 rtcpTho=104 controlTho=539 la=250 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:17] CALL-MEDIA: thong ke audio tx=12560 rx=12590 PHAT=12561 mic=15701 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.0 MB | tho raw=13490 audioTho=12590 videoTho=0 rtcpTho=105 controlTho=543 la=252 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:19] CALL-MEDIA: thong ke audio tx=12660 rx=12690 PHAT=12661 mic=15826 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.0 MB | tho raw=13596 audioTho=12690 videoTho=0 rtcpTho=106 controlTho=547 la=253 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:21] CALL-MEDIA: thong ke audio tx=12760 rx=12790 PHAT=12761 mic=15951 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.0 MB | tho raw=13703 audioTho=12790 videoTho=0 rtcpTho=107 controlTho=551 la=255 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:23] CALL-MEDIA: thong ke audio tx=12860 rx=12890 PHAT=12861 mic=16076 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.0 MB | tho raw=13809 audioTho=12890 videoTho=0 rtcpTho=107 controlTho=555 la=257 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:25] LP: poll #28 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:44:25] CALL-MEDIA: thong ke audio tx=12960 rx=12989 PHAT=12961 mic=16201 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.0 MB | tho raw=13915 audioTho=12989 videoTho=0 rtcpTho=108 controlTho=559 la=259 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:27] CALL-MEDIA: thong ke audio tx=13060 rx=13089 PHAT=13061 mic=16326 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=14022 audioTho=13089 videoTho=0 rtcpTho=109 controlTho=563 la=261 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:29] CALL-MEDIA: thong ke audio tx=13160 rx=13190 PHAT=13161 mic=16451 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=14129 audioTho=13190 videoTho=0 rtcpTho=109 controlTho=567 la=263 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:31] CALL-MEDIA: thong ke audio tx=13260 rx=13290 PHAT=13261 mic=16576 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=14236 audioTho=13290 videoTho=0 rtcpTho=110 controlTho=571 la=265 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:33] CALL-MEDIA: thong ke audio tx=13360 rx=13390 PHAT=13361 mic=16701 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=14343 audioTho=13390 videoTho=0 rtcpTho=111 controlTho=575 la=267 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:35] CALL-MEDIA: thong ke audio tx=13460 rx=13490 PHAT=13461 mic=16826 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=14449 audioTho=13490 videoTho=0 rtcpTho=111 controlTho=579 la=269 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:37] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 11:44:37] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 11:44:37] CALL-MEDIA: thong ke audio tx=13560 rx=13590 PHAT=13561 mic=16951 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=14557 audioTho=13590 videoTho=0 rtcpTho=113 controlTho=583 la=271 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:39] CALL-MEDIA: thong ke audio tx=13660 rx=13689 PHAT=13661 mic=17076 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.1 MB | tho raw=14663 audioTho=13689 videoTho=0 rtcpTho=114 controlTho=587 la=273 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:40] LP: poll #29 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:44:41] CALL-MEDIA: thong ke audio tx=13760 rx=13789 PHAT=13761 mic=17201 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.2 MB | tho raw=14769 audioTho=13789 videoTho=0 rtcpTho=114 controlTho=591 la=275 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:43] CALL-MEDIA: thong ke audio tx=13860 rx=13889 PHAT=13861 mic=17326 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.2 MB | tho raw=14876 audioTho=13889 videoTho=0 rtcpTho=115 controlTho=595 la=277 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:45] CALL-MEDIA: thong ke audio tx=13960 rx=13990 PHAT=13961 mic=17451 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.2 MB | tho raw=14984 audioTho=13990 videoTho=0 rtcpTho=116 controlTho=599 la=279 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:47] CALL-MEDIA: thong ke audio tx=14060 rx=14090 PHAT=14061 mic=17576 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.2 MB | tho raw=15090 audioTho=14090 videoTho=0 rtcpTho=116 controlTho=603 la=281 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:49] CALL-MEDIA: thong ke audio tx=14160 rx=14190 PHAT=14161 mic=17701 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.2 MB | tho raw=15198 audioTho=14190 videoTho=0 rtcpTho=118 controlTho=607 la=283 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:51] CALL-MEDIA: thong ke audio tx=14260 rx=14290 PHAT=14261 mic=17826 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.2 MB | tho raw=15304 audioTho=14290 videoTho=0 rtcpTho=118 controlTho=611 la=285 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:53] CALL-MEDIA: thong ke audio tx=14360 rx=14390 PHAT=14361 mic=17951 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.2 MB | tho raw=15411 audioTho=14390 videoTho=0 rtcpTho=119 controlTho=615 la=287 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:55] CALL-MEDIA: thong ke audio tx=14460 rx=14489 PHAT=14461 mic=18076 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.2 MB | tho raw=15516 audioTho=14489 videoTho=0 rtcpTho=119 controlTho=619 la=289 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:55] LP: poll #30 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:44:57] CALL-MEDIA: thong ke audio tx=14560 rx=14589 PHAT=14561 mic=18201 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.3 MB | tho raw=15623 audioTho=14589 videoTho=0 rtcpTho=120 controlTho=623 la=291 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:44:59] CALL-MEDIA: thong ke audio tx=14660 rx=14690 PHAT=14661 mic=18326 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.3 MB | tho raw=15731 audioTho=14690 videoTho=0 rtcpTho=121 controlTho=627 la=293 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:01] CALL-MEDIA: thong ke audio tx=14760 rx=14790 PHAT=14761 mic=18451 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.3 MB | tho raw=15839 audioTho=14790 videoTho=0 rtcpTho=123 controlTho=631 la=295 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:03] CALL-MEDIA: thong ke audio tx=14860 rx=14890 PHAT=14861 mic=18576 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.3 MB | tho raw=15946 audioTho=14890 videoTho=0 rtcpTho=124 controlTho=635 la=297 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:05] CALL-MEDIA: thong ke audio tx=14960 rx=14990 PHAT=14961 mic=18701 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.3 MB | tho raw=16053 audioTho=14990 videoTho=0 rtcpTho=125 controlTho=639 la=299 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:07] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 11:45:07] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 11:45:07] CALL-MEDIA: thong ke audio tx=15060 rx=15090 PHAT=15061 mic=18826 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.4 MB | tho raw=16159 audioTho=15090 videoTho=0 rtcpTho=125 controlTho=643 la=301 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:09] CALL-MEDIA: thong ke audio tx=15160 rx=15189 PHAT=15161 mic=18951 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.4 MB | tho raw=16265 audioTho=15189 videoTho=0 rtcpTho=126 controlTho=647 la=303 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:11] LP: poll #31 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:45:11] CALL-MEDIA: thong ke audio tx=15260 rx=15289 PHAT=15261 mic=19076 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.4 MB | tho raw=16372 audioTho=15289 videoTho=0 rtcpTho=127 controlTho=651 la=305 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:13] CALL-MEDIA: thong ke audio tx=15360 rx=15390 PHAT=15361 mic=19201 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.4 MB | tho raw=16479 audioTho=15390 videoTho=0 rtcpTho=127 controlTho=655 la=307 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:15] CALL-MEDIA: thong ke audio tx=15460 rx=15490 PHAT=15461 mic=19326 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.4 MB | tho raw=16586 audioTho=15490 videoTho=0 rtcpTho=128 controlTho=659 la=309 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:17] CALL-MEDIA: thong ke audio tx=15560 rx=15590 PHAT=15561 mic=19451 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.4 MB | tho raw=16693 audioTho=15590 videoTho=0 rtcpTho=129 controlTho=663 la=311 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:19] CALL-MEDIA: thong ke audio tx=15660 rx=15690 PHAT=15661 mic=19576 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.5 MB | tho raw=16800 audioTho=15690 videoTho=0 rtcpTho=130 controlTho=667 la=313 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:21] CALL-MEDIA: thong ke audio tx=15760 rx=15790 PHAT=15761 mic=19701 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.4 MB | tho raw=16907 audioTho=15790 videoTho=0 rtcpTho=131 controlTho=671 la=315 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:23] CALL-MEDIA: thong ke audio tx=15860 rx=15890 PHAT=15861 mic=19826 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.5 MB | tho raw=17013 audioTho=15890 videoTho=0 rtcpTho=131 controlTho=675 la=317 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:25] CALL-MEDIA: thong ke audio tx=15960 rx=15989 PHAT=15961 mic=19951 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.5 MB | tho raw=17119 audioTho=15989 videoTho=0 rtcpTho=132 controlTho=679 la=319 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:26] LP: poll #32 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:45:27] CALL-MEDIA: thong ke audio tx=16060 rx=16089 PHAT=16061 mic=20076 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.5 MB | tho raw=17226 audioTho=16089 videoTho=0 rtcpTho=133 controlTho=683 la=321 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:29] CALL-MEDIA: thong ke audio tx=16160 rx=16190 PHAT=16161 mic=20201 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.6 MB | tho raw=17334 audioTho=16190 videoTho=0 rtcpTho=134 controlTho=687 la=323 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:31] CALL-MEDIA: thong ke audio tx=16260 rx=16290 PHAT=16261 mic=20326 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.6 MB | tho raw=17440 audioTho=16290 videoTho=0 rtcpTho=134 controlTho=691 la=325 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:33] CALL-MEDIA: thong ke audio tx=16360 rx=16390 PHAT=16361 mic=20451 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.6 MB | tho raw=17548 audioTho=16390 videoTho=0 rtcpTho=136 controlTho=695 la=327 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:35] CALL-MEDIA: thong ke audio tx=16460 rx=16490 PHAT=16461 mic=20576 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.6 MB | tho raw=17654 audioTho=16490 videoTho=0 rtcpTho=136 controlTho=699 la=329 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:37] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 11:45:37] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 11:45:37] CALL-MEDIA: thong ke audio tx=16560 rx=16590 PHAT=16561 mic=20701 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.6 MB | tho raw=17761 audioTho=16590 videoTho=0 rtcpTho=137 controlTho=703 la=331 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:39] CALL-MEDIA: thong ke audio tx=16660 rx=16689 PHAT=16661 mic=20826 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.6 MB | tho raw=17866 audioTho=16689 videoTho=0 rtcpTho=137 controlTho=707 la=333 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:41] CALL-MEDIA: thong ke audio tx=16760 rx=16789 PHAT=16761 mic=20951 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.6 MB | tho raw=17974 audioTho=16789 videoTho=0 rtcpTho=139 controlTho=711 la=335 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:41] LP: poll #33 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:45:43] CALL-MEDIA: thong ke audio tx=16860 rx=16890 PHAT=16861 mic=21076 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.7 MB | tho raw=18081 audioTho=16890 videoTho=0 rtcpTho=139 controlTho=715 la=337 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:45] CALL-MEDIA: thong ke audio tx=16960 rx=16990 PHAT=16961 mic=21201 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.7 MB | tho raw=18188 audioTho=16990 videoTho=0 rtcpTho=140 controlTho=719 la=339 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:47] CALL-MEDIA: thong ke audio tx=17060 rx=17090 PHAT=17061 mic=21326 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.7 MB | tho raw=18295 audioTho=17090 videoTho=0 rtcpTho=141 controlTho=723 la=341 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:49] CALL-MEDIA: thong ke audio tx=17160 rx=17190 PHAT=17161 mic=21451 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.7 MB | tho raw=18401 audioTho=17190 videoTho=0 rtcpTho=141 controlTho=727 la=343 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:51] CALL-MEDIA: thong ke audio tx=17260 rx=17290 PHAT=17261 mic=21576 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.7 MB | tho raw=18508 audioTho=17290 videoTho=0 rtcpTho=142 controlTho=731 la=345 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:53] CALL-MEDIA: thong ke audio tx=17360 rx=17390 PHAT=17361 mic=21701 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.7 MB | tho raw=18615 audioTho=17390 videoTho=0 rtcpTho=143 controlTho=735 la=347 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:55] CALL-MEDIA: thong ke audio tx=17460 rx=17489 PHAT=17461 mic=21826 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.7 MB | tho raw=18720 audioTho=17489 videoTho=0 rtcpTho=143 controlTho=739 la=349 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:57] LP: poll #34 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:45:57] CALL-MEDIA: thong ke audio tx=17560 rx=17589 PHAT=17561 mic=21951 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.8 MB | tho raw=18827 audioTho=17589 videoTho=0 rtcpTho=144 controlTho=743 la=351 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:45:59] CALL-MEDIA: thong ke audio tx=17660 rx=17690 PHAT=17661 mic=22076 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.8 MB | tho raw=18935 audioTho=17690 videoTho=0 rtcpTho=145 controlTho=747 la=353 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:01] CALL-MEDIA: thong ke audio tx=17760 rx=17790 PHAT=17761 mic=22201 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.8 MB | tho raw=19042 audioTho=17790 videoTho=0 rtcpTho=146 controlTho=751 la=355 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:03] CALL-MEDIA: thong ke audio tx=17860 rx=17890 PHAT=17861 mic=22326 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.8 MB | tho raw=19149 audioTho=17890 videoTho=0 rtcpTho=147 controlTho=755 la=357 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:05] CALL-MEDIA: thong ke audio tx=17960 rx=17990 PHAT=17961 mic=22451 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.8 MB | tho raw=19256 audioTho=17990 videoTho=0 rtcpTho=148 controlTho=759 la=359 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:07] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 11:46:07] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 11:46:07] CALL-MEDIA: thong ke audio tx=18060 rx=18090 PHAT=18061 mic=22576 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.8 MB | tho raw=19364 audioTho=18090 videoTho=0 rtcpTho=150 controlTho=763 la=361 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:09] CALL-MEDIA: thong ke audio tx=18160 rx=18189 PHAT=18161 mic=22701 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.8 MB | tho raw=19470 audioTho=18189 videoTho=0 rtcpTho=151 controlTho=767 la=363 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:11] CALL-MEDIA: thong ke audio tx=18260 rx=18289 PHAT=18261 mic=22826 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.8 MB | tho raw=19577 audioTho=18289 videoTho=0 rtcpTho=152 controlTho=771 la=365 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:12] LP: poll #35 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:46:13] CALL-MEDIA: thong ke audio tx=18360 rx=18390 PHAT=18361 mic=22951 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.9 MB | tho raw=19685 audioTho=18390 videoTho=0 rtcpTho=153 controlTho=775 la=367 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:15] CALL-MEDIA: thong ke audio tx=18460 rx=18490 PHAT=18461 mic=23076 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.9 MB | tho raw=19791 audioTho=18490 videoTho=0 rtcpTho=153 controlTho=779 la=369 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:17] CALL-MEDIA: thong ke audio tx=18560 rx=18590 PHAT=18561 mic=23201 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.9 MB | tho raw=19898 audioTho=18590 videoTho=0 rtcpTho=154 controlTho=783 la=371 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:19] CALL-MEDIA: thong ke audio tx=18660 rx=18690 PHAT=18661 mic=23326 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.9 MB | tho raw=20004 audioTho=18690 videoTho=0 rtcpTho=154 controlTho=787 la=373 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:21] CALL-MEDIA: thong ke audio tx=18760 rx=18790 PHAT=18761 mic=23451 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.9 MB | tho raw=20112 audioTho=18790 videoTho=0 rtcpTho=156 controlTho=791 la=375 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:23] CALL-MEDIA: thong ke audio tx=18860 rx=18890 PHAT=18861 mic=23576 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.9 MB | tho raw=20219 audioTho=18890 videoTho=0 rtcpTho=157 controlTho=795 la=377 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:25] CALL-MEDIA: thong ke audio tx=18960 rx=18989 PHAT=18961 mic=23701 (loi mic 0) underrun=223 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.9 MB | tho raw=20325 audioTho=18989 videoTho=0 rtcpTho=158 controlTho=799 la=379 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:27] LP: poll #36 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:46:27] CALL-MEDIA: thong ke audio tx=19060 rx=19090 PHAT=19061 mic=23826 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.9 MB | tho raw=20432 audioTho=19090 videoTho=0 rtcpTho=158 controlTho=803 la=381 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:29] CALL-MEDIA: thong ke audio tx=19160 rx=19190 PHAT=19161 mic=23951 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 30.0 MB | tho raw=20539 audioTho=19190 videoTho=0 rtcpTho=159 controlTho=807 la=383 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:31] CALL-MEDIA: thong ke audio tx=19260 rx=19290 PHAT=19261 mic=24076 (loi mic 0) underrun=223 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 30.0 MB | tho raw=20646 audioTho=19290 videoTho=0 rtcpTho=160 controlTho=811 la=385 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:33] CALL-MEDIA: thong ke audio tx=19360 rx=19388 PHAT=19361 mic=24201 (loi mic 0) underrun=226 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 30.0 MB | tho raw=20751 audioTho=19388 videoTho=0 rtcpTho=161 controlTho=815 la=387 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:35] CALL-MEDIA: thong ke audio tx=19460 rx=19488 PHAT=19461 mic=24326 (loi mic 0) underrun=226 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 30.0 MB | tho raw=20857 audioTho=19488 videoTho=0 rtcpTho=161 controlTho=819 la=389 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:37] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 11:46:37] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 11:46:37] CALL-MEDIA: thong ke audio tx=19560 rx=19588 PHAT=19561 mic=24451 (loi mic 0) underrun=226 renderLoi=0 jbGap=5 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 30.0 MB | tho raw=20964 audioTho=19588 videoTho=0 rtcpTho=162 controlTho=823 la=391 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:39] CALL-MEDIA: thong ke audio tx=19660 rx=19687 PHAT=19661 mic=24576 (loi mic 0) underrun=226 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 30.0 MB | tho raw=21069 audioTho=19687 videoTho=0 rtcpTho=162 controlTho=827 la=393 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:41] CALL-MEDIA: thong ke audio tx=19760 rx=19786 PHAT=19761 mic=24701 (loi mic 0) underrun=226 renderLoi=0 jbGap=3 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 30.1 MB | tho raw=21175 audioTho=19786 videoTho=0 rtcpTho=163 controlTho=831 la=395 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:42] AUDIO-BG: giu nguyen (khong phat)
+[2026-12-18 11:46:43] LP: poll #37 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:46:43] CALL-MEDIA: thong ke audio tx=19860 rx=19887 PHAT=19861 mic=24826 (loi mic 0) underrun=239 renderLoi=0 jbGap=4 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 29.4 MB | tho raw=21283 audioTho=19887 videoTho=0 rtcpTho=164 controlTho=835 la=397 PTcuoi=112 (dang=so/len10)
+[2026-12-18 11:46:44] CALL: bam KET THUC — gui endcall/logendcall cho 1 dang callId
+[2026-12-18 11:46:44] CALL: endcall (409) dang=so/len10
+[2026-12-18 11:46:44] CALL: logendcall (406) lan 1 dang=so/len10 status=0 role=1 duration=399s
+[2026-12-18 11:46:44] CALL: xem truoc cuoc goi: 'Cuộc gọi thoại đi — 6 phút 39 giây' (thread=***7235 video=NO di daNghe=YES 399s)
+[2026-12-18 11:46:44] CALL: da reset trang thai goi (media/ZRTC/timer/watchdog da dung; man se dong sau 2.5s) — cuoc sau bat dau sach
+[2026-12-18 11:46:44] CALL: ket thuc (goi di) dang=so/len10 ly do=ended | media: tx=19882 rx=19905 PHAT=19883 mic=24853 (loi mic 0) video ve 0 goi / giai 0 khung | tho raw=21301 audioTho=19905 videoTho=0 rtcpTho=164 PTcuoi=112
+[2026-12-18 11:46:44] CALL: endcall dang=so/len10 OK:  (error_code=0)
+[2026-12-18 11:46:44] CALL: logendcall dang=so/len10 OK (lan 1)
+[2026-12-18 11:46:44] CALL: an lop phu man goi (cham vao video)
+[2026-12-18 11:46:45] WS: recv v=1 cmd=502 subCmd=0
+[2026-12-18 11:46:45] WS: cmd 502 subCmd 0 keys=encrypt,data,error_message,error_code dataKeys=groupMsgs,eesession,msgs,pageMsgs,groupSeens,clearUnreads,seens,more,delivereds
+[2026-12-18 11:46:45] CALL: hien lop phu man goi (cham vao video)
+[2026-12-18 11:46:47] CALL: da dong man cuoc goi
+[2026-12-18 11:46:48] DONATE: hien QR ung ho sau cuoc goi thanh cong 400s
+[2026-12-18 11:46:58] LP: poll #38 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-18 11:46:59] DONATE: De sau — nhac lai sau 7 ngay
+[2026-12-18 11:47:02] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-18 11:47:03] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-18 11:47:03] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=9.8s
+[2026-12-18 11:47:03] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 11:47:03] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 11:47:03] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-18 11:47:03] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-18 11:47:03] App xuong nen — gui log
+[2026-12-18 11:50:06] Zalegacy 2.3.45 khoi dong (session Z***9406, may iPhone4,1)
+[2026-12-18 11:50:06] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-18 11:50:06] KHOI DONG: bat dau nap du lieu local
+[2026-12-18 11:50:06] DU LIEU MAY: da nap 13 hoi thoai, 8 ban (tu lan truoc)
+[2026-12-18 11:50:06] KHOI DONG: nap du lieu local xong: 13 hoi thoai, 8 ban
+[2026-12-18 11:50:06] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-18 11:50:06] KHOI DONG: da dung tab bar
+[2026-12-18 11:50:06] LIST: dong 0 ten='マドゥンd' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:50:06] LIST: dong 1 ten='Nhóm ***5138' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:50:06] LIST: dong 2 ten='Nhóm ***4871' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:50:06] LIST: dong 3 ten='Nhóm ***4909' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:50:06] LIST: dong 4 ten='Nhóm ***7253' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:50:06] LIST: dong 5 ten='Nhóm ***0373' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:50:06] LIST: dong 6 ten='Lan' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:50:06] LIST: dong 7 ten='Lê Nhạn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:50:06] LIST: dong 8 ten='Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:50:06] LIST: dong 9 ten='Quốc Huy' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:50:06] LIST: dong 10 ten='Tính' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:50:06] LIST: dong 11 ten='Vu Nhat Giang' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:50:06] LIST: dong 12 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:50:07] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek)
+[2026-12-18 11:50:07] Khoi phuc: co phien luu (uid=***5231), kiem tra jr/userinfo
+[2026-12-18 11:55:14] Zalegacy 2.3.45 khoi dong (session Z***9714, may iPhone4,1)
+[2026-12-18 11:55:14] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-18 11:55:14] KHOI DONG: bat dau nap du lieu local
+[2026-12-18 11:55:14] DU LIEU MAY: da nap 13 hoi thoai, 8 ban (tu lan truoc)
+[2026-12-18 11:55:14] KHOI DONG: nap du lieu local xong: 13 hoi thoai, 8 ban
+[2026-12-18 11:55:14] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-18 11:55:15] KHOI DONG: da dung tab bar
+[2026-12-18 11:55:15] LIST: dong 0 ten='マドゥンd' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:55:15] LIST: dong 1 ten='Nhóm ***5138' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:55:15] LIST: dong 2 ten='Nhóm ***4871' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:55:15] LIST: dong 3 ten='Nhóm ***4909' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:55:15] LIST: dong 4 ten='Nhóm ***7253' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:55:15] LIST: dong 5 ten='Nhóm ***0373' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:55:15] LIST: dong 6 ten='Lan' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:55:15] LIST: dong 7 ten='Lê Nhạn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:55:15] LIST: dong 8 ten='Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:55:15] LIST: dong 9 ten='Quốc Huy' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:55:15] LIST: dong 10 ten='Tính' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:55:15] LIST: dong 11 ten='Vu Nhat Giang' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:55:15] LIST: dong 12 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 11:55:15] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek)
+[2026-12-18 11:55:15] Khoi phuc: co phien luu (uid=***5231), kiem tra jr/userinfo
+[2026-12-18 12:00:36] Zalegacy 2.3.45 khoi dong (session Z***0036, may iPhone4,1)
+[2026-12-18 12:00:36] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-18 12:00:36] KHOI DONG: bat dau nap du lieu local
+[2026-12-18 12:00:36] DU LIEU MAY: da nap 13 hoi thoai, 8 ban (tu lan truoc)
+[2026-12-18 12:00:36] KHOI DONG: nap du lieu local xong: 13 hoi thoai, 8 ban
+[2026-12-18 12:00:36] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-18 12:00:36] KHOI DONG: da dung tab bar
+[2026-12-18 12:00:37] LIST: dong 0 ten='マドゥンd' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:00:37] LIST: dong 1 ten='Nhóm ***5138' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:00:37] LIST: dong 2 ten='Nhóm ***4871' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:00:37] LIST: dong 3 ten='Nhóm ***4909' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:00:37] LIST: dong 4 ten='Nhóm ***7253' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:00:37] LIST: dong 5 ten='Nhóm ***0373' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:00:37] LIST: dong 6 ten='Lan' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:00:37] LIST: dong 7 ten='Lê Nhạn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:00:37] LIST: dong 8 ten='Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:00:37] LIST: dong 9 ten='Quốc Huy' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:00:37] LIST: dong 10 ten='Tính' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:00:37] LIST: dong 11 ten='Vu Nhat Giang' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:00:37] LIST: dong 12 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:00:37] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek)
+[2026-12-18 12:00:37] Khoi phuc: co phien luu (uid=***5231), kiem tra jr/userinfo
+[2026-12-18 12:06:12] Zalegacy 2.3.45 khoi dong (session Z***0372, may iPhone4,1)
+[2026-12-18 12:06:12] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-18 12:06:12] KHOI DONG: bat dau nap du lieu local
+[2026-12-18 12:06:12] DU LIEU MAY: da nap 13 hoi thoai, 8 ban (tu lan truoc)
+[2026-12-18 12:06:12] KHOI DONG: nap du lieu local xong: 13 hoi thoai, 8 ban
+[2026-12-18 12:06:12] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-18 12:06:13] KHOI DONG: da dung tab bar
+[2026-12-18 12:06:13] LIST: dong 0 ten='マドゥンd' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:06:13] LIST: dong 1 ten='Nhóm ***5138' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:06:13] LIST: dong 2 ten='Nhóm ***4871' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:06:13] LIST: dong 3 ten='Nhóm ***4909' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:06:13] LIST: dong 4 ten='Nhóm ***7253' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:06:13] LIST: dong 5 ten='Nhóm ***0373' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:06:13] LIST: dong 6 ten='Lan' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:06:13] LIST: dong 7 ten='Lê Nhạn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:06:13] LIST: dong 8 ten='Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:06:13] LIST: dong 9 ten='Quốc Huy' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:06:13] LIST: dong 10 ten='Tính' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:06:13] LIST: dong 11 ten='Vu Nhat Giang' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:06:13] LIST: dong 12 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 12:06:13] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek)
+[2026-12-18 12:06:13] Khoi phuc: co phien luu (uid=***5231), kiem tra jr/userinfo
+[2026-12-18 12:06:13] RAM: khoi dong 12.3 MB (resident)
+[2026-12-18 12:06:13] Khoi phuc: phien con han, ten=Tiến Lộc
+[2026-12-18 12:06:13] CTX: goi getServerInfo host=https://wpa.chat.zalo.me (sp_mtn=-1 bkt=-1)
+[2026-12-18 12:06:14] CTX: getServerInfo HTTP 200, 63336 byte
+[2026-12-18 12:06:14] LP: host tu getServerInfo: ctrs_new=https://ws4-ctl.chat.zalo.me chts_new=https://lp5-msg.chat.zalo.me (dang dung lp_control=https://ws4-ctl.chat.zalo.me)
+[2026-12-18 12:06:14] CTX: getServerInfo xong, ping_interval=180000 ms
+[2026-12-18 12:06:14] API: tai danh sach ban be + nhom
+[2026-12-18 12:06:14] LP: vong lp_control bat dau (host=https://ws4-ctl.chat.zalo.me, kieu=30, queue=4,5,14,17,18,19,20,603_1,603_0,604_0, timeout=15s, loi nghi 5s)
+[2026-12-18 12:06:14] WS: co 7 wsUrls: 1:ws5-msg.chat.zalo.me, 2:ws3-msg.chat.zalo.me, 3:ws12-msg.chat.zalo.me, 4:ws2-msg.chat.zalo.me, 5:ws8-msg.chat.zalo.me, 6:ws4-msg.chat.zalo.me, 7:ws1-msg.chat.zalo.me
+[2026-12-18 12:06:14] WS: thu URL 1/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws5-msg.chat.zalo.me:443 (path /?t=***4215&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 12:06:14] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.2s)
+[2026-12-18 12:06:14] WS: socket VoIP da gan co (fd=25)
+[2026-12-18 12:06:14] VOIP-SOCKET adopt fd=25 (stream giu mo, adopted=1)
+[2026-12-18 12:06:14] WS: gui handshake: GET /?t=***4215&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 12:06:14] VOIP-SOCKET DATA fd=25 (appState=mo)
+[2026-12-18 12:06:14] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 12:06:14] WS: listener da mo
+[2026-12-18 12:06:14] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 12:06:14] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 12:06:14] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 12:06:14] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 12:06:14] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 12:06:14] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 12:06:14] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-18 12:06:14] AUDIO-BG: kich hoat audio session loi: The operation couldn’t be completed. (OSStatus error ***7684.) [OSStatus ***7684]
+[2026-12-18 12:06:14] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 12:06:14] WS: ping moi 15000 ms
+[2026-12-18 12:06:14] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 12:06:14] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 12:06:14] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 12:06:14] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 1/7)
+[2026-12-18 12:06:14] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-18 12:06:14] LP: giai ma response data = AES-zpw_enk <cat> dau — dinh dang that cua server)
+[2026-12-18 12:06:14] LP: voip act=ring_ring ts=***8802 tuoi=1572s params=co uidN=co
+[2026-12-18 12:06:14] LP: voip act=answer ts=***8806 tuoi=1568s params=co uidN=co
+[2026-12-18 12:06:14] LP: voip act=mute_audio ts=***8806 tuoi=1568s params=co uidN=co
+[2026-12-18 12:06:14] LP: poll #1 ok kieu=30 lastActionId=***2685 qs={14:***5583,17:***9391,18:***9391,19:***0814,20:***0814,4:***2685,5:***5583,603_0:***5583,603_1:***5583,604_0:***5583} controls=3 voip=3 khac={}
+[2026-12-18 12:06:14] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-18 12:06:14] VOIP-SOCKET drop fd=25 (rc=0, adopted con lai=0)
+[2026-12-18 12:06:14] WS: tim home shard VoIP (AUTHEN rong) — sang URL 2/7
+[2026-12-18 12:06:14] WS: thu URL 2/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***4889&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 12:06:14] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=9.8s
+[2026-12-18 12:06:14] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 12:06:14] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 12:06:14] VOIP-SOCKET prune: 0 socket chet (adopted=0)
+[2026-12-18 12:06:14] AUDIO-BG: kich hoat audio session loi: The operation couldn’t be completed. (OSStatus error ***7684.) [OSStatus ***7684]
+[2026-12-18 12:06:15] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-18 12:06:15] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.3s)
+[2026-12-18 12:06:15] App xuong nen — gui log
+[2026-12-18 12:06:15] WS: socket VoIP da gan co (fd=18)
+[2026-12-18 12:06:15] VOIP-SOCKET adopt fd=18 (stream giu mo, adopted=1)
