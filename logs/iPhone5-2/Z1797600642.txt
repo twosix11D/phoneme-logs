@@ -754,3 +754,620 @@
 [2026-12-18 20:31:09] AUDIO-BG: kich hoat audio session loi: The operation couldn’t be completed. (OSStatus error ***1140.) [OSStatus ***1140]
 [2026-12-18 20:31:09] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
 [2026-12-18 20:31:09] App xuong nen — gui log
+[2026-12-18 20:33:17] AUDIO-BG: giu nguyen (khong phat)
+[2026-12-18 20:33:21] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone5-2/Z***0642.txt","sha":"5f12d53e0c64bc3186bb9b79a3603bb1d72bbc6f"}
+[2026-12-18 20:33:41] QR: doi luong dang nhap sang mobile
+[2026-12-18 20:33:41] QR: da huy dang nhap
+[2026-12-18 20:33:41] QR: bat dau dang nhap (buoc 1/6: lay trang id.zalo.me)
+[2026-12-18 20:33:41] QR: buoc 1 xong, login version=***1423.
+[2026-12-18 20:33:41] QR: buoc 2 xong (logininfo HTTP 200)
+[2026-12-18 20:33:41] QR: da tao ma, het han sau 60s
+[2026-12-18 20:33:44] QR: buoc 4 raw: {"error_code":0,"error_message":"","data":{"avatar":"https://s120-ava-talk.zadn.vn/0/f/3/c/3/120/edb69a2de1d1c05706c34d0f0d855de2.jpg","display_name":"Luân Nguyễn","chatUid":"***0061"}}
+[2026-12-18 20:33:44] QR: da quet xong, ten=Luân Nguyễn
+[2026-12-18 20:33:59] QR: cho xac nhan 15 giay — chua thay xac nhan
+[2026-12-18 20:34:03] QR: buoc 5 raw: {"error_code":0,"error_message":"","data":{"chatUid":"***0061"}}
+[2026-12-18 20:34:03] QR: buoc 5 khong co url (error_code=0) — dung checkSession mac dinh (nhu zca-js)
+[2026-12-18 20:34:03] QR: xac nhan xong (buoc 5/6)
+[2026-12-18 20:34:04] QR: buoc 6a xong (checkSession HTTP 200)
+[2026-12-18 20:34:04] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,_zlang,zpsid,zpw_sek)
+[2026-12-18 20:34:04] Dang nhap xong: ten=Luân Nguyễn avatar=co
+[2026-12-18 20:34:04] QR: imei <cat> da tao (uuid-md5)
+[2026-12-18 20:34:04] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,_zlang,zpsid,zpw_sek)
+[2026-12-18 20:34:04] CTX: goi getServerInfo host=https://wpa.chat.zalo.me (sp_mtn=-1 bkt=-1)
+[2026-12-18 20:34:04] CTX: getServerInfo HTTP 200, 64260 byte
+[2026-12-18 20:34:04] LP: host tu getServerInfo: ctrs_new=https://ws1-ctl.chat.zalo.me chts_new=https://lp6-msg.chat.zalo.me (dang dung lp_control=https://ws1-ctl.chat.zalo.me)
+[2026-12-18 20:34:04] CTX: getServerInfo truoc phien xong, dr_config sp_mtn=1 bkt=10
+[2026-12-18 20:34:04] CTX: goi getLoginInfo host=https://wpa.chat.zalo.me (zcid co, enk <cat>, cookie <cat> co, ten: zpw_sek(.chat.zalo.me), __zi(.zalo.me), _zlang(.zalo.me), zpsid(.zalo.me), zpw_sek(.zalo.me))
+[2026-12-18 20:34:04] CTX: getLoginInfo HTTP 200, 36816 byte
+[2026-12-18 20:34:04] LP: host tu getLoginInfo: ctrs_new=https://ws1-ctl.chat.zalo.me chts_new=https://lp9-msg.chat.zalo.me fallback_LP=https://hws.chat.zalo.me
+[2026-12-18 20:34:04] CTX: getLoginInfo xong: uid=***0061 secretKey=co serviceMap=co wsUrls=7
+[2026-12-18 20:34:04] CTX: goi getServerInfo host=https://wpa.chat.zalo.me (sp_mtn=1 bkt=10)
+[2026-12-18 20:34:05] CTX: getServerInfo HTTP 200, 64260 byte
+[2026-12-18 20:34:05] LP: host tu getServerInfo: ctrs_new=https://ws4-ctl.chat.zalo.me chts_new=https://lp4-msg.chat.zalo.me (dang dung lp_control=https://ws4-ctl.chat.zalo.me)
+[2026-12-18 20:34:05] CTX: getServerInfo xong, ping_interval=180000 ms
+[2026-12-18 20:34:05] QR: context xong (secretKey/serviceMap/wsUrls co du)
+[2026-12-18 20:34:05] Dang nhap xong: ten=Luân Nguyễn — vao man chinh ngay (WS mo sau)
+[2026-12-18 20:34:05] Khoi phuc: da luu phien sau QR (uid=***0061, context du)
+[2026-12-18 20:34:05] MAN CHINH: dang dong man dang nhap
+[2026-12-18 20:34:05] API: tai danh sach ban be + nhom
+[2026-12-18 20:34:06] LP: vong lp_control bat dau (host=https://ws4-ctl.chat.zalo.me, kieu=30, queue=4,5,14,17,18,19,20,603_1,603_0,604_0, timeout=15s, loi nghi 5s)
+[2026-12-18 20:34:06] WS: co 7 wsUrls: 1:ws4-msg.chat.zalo.me, 2:ws3-msg.chat.zalo.me, 3:ws1-msg.chat.zalo.me, 4:ws2-msg.chat.zalo.me, 5:ws12-msg.chat.zalo.me, 6:ws5-msg.chat.zalo.me, 7:ws8-msg.chat.zalo.me
+[2026-12-18 20:34:06] WS: thu URL 1/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws4-msg.chat.zalo.me:443 (path /?t=***6036&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 20:34:06] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 20:34:06] WS: socket VoIP da gan co (fd=11)
+[2026-12-18 20:34:06] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-18 20:34:06] WS: gui handshake: GET /?t=***6036&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 20:34:06] VOIP-SOCKET DATA fd=11 (appState=mo)
+[2026-12-18 20:34:06] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 20:34:06] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 20:34:06] WS: listener da mo
+[2026-12-18 20:34:06] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 20:34:06] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 20:34:06] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 20:34:06] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 20:34:06] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 20:34:06] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 20:34:06] WS: ping moi 15000 ms
+[2026-12-18 20:34:06] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:06] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:06] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:06] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 1/7)
+[2026-12-18 20:34:06] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-18 20:34:06] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-18 20:34:06] WS: tim home shard VoIP (AUTHEN rong) — sang URL 2/7
+[2026-12-18 20:34:06] WS: thu URL 2/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***6292&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 20:34:06] LP: giai ma response data = AES-zpw_enk <cat> dau — dinh dang that cua server)
+[2026-12-18 20:34:06] API: getfriends xong: 61 ban
+[2026-12-18 20:34:06] API: getlg xong: 15 nhom, dang lay ten nhom
+[2026-12-18 20:34:06] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 20:34:06] WS: socket VoIP da gan co (fd=11)
+[2026-12-18 20:34:06] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-18 20:34:06] WS: gui handshake: GET /?t=***6292&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 20:34:06] VOIP-SOCKET DATA fd=11 (appState=mo)
+[2026-12-18 20:34:06] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 20:34:06] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 20:34:06] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 20:34:06] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-18 20:34:06] API: getmg-v2 xong (ten nhom)
+[2026-12-18 20:34:06] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 20:34:06] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 20:34:06] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 20:34:06] WS: ping moi 15000 ms
+[2026-12-18 20:34:06] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:06] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:06] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:06] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 2/7)
+[2026-12-18 20:34:06] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-18 20:34:06] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-18 20:34:06] API: danh sach xong: 76 hoi thoai, 61 ban
+[2026-12-18 20:34:06] WS: tim home shard VoIP (AUTHEN rong) — sang URL 3/7
+[2026-12-18 20:34:06] API: dong bo xong: 76 hoi thoai (61 co avatar, 0 co tin cuoi), 61 ban
+[2026-12-18 20:34:06] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-18 20:34:06] WS: thu URL 3/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws1-msg.chat.zalo.me:443 (path /?t=***6512&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 20:34:06] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-18 20:34:06] WS: listener da mo
+[2026-12-18 20:34:06] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 20:34:06] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 20:34:06] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-18 20:34:06] MAN CHINH: da mo (dismiss xong)
+[2026-12-18 20:34:06] API: tai danh sach ban be + nhom
+[2026-12-18 20:34:06] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 20:34:06] WS: socket VoIP da gan co (fd=11)
+[2026-12-18 20:34:06] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-18 20:34:06] WS: gui handshake: GET /?t=***6512&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 20:34:06] VOIP-SOCKET DATA fd=11 (appState=mo)
+[2026-12-18 20:34:06] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 20:34:06] WS: listener da mo
+[2026-12-18 20:34:06] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 20:34:06] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 20:34:06] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 20:34:06] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 20:34:06] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 20:34:06] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 20:34:06] API: getfriends xong: 61 ban
+[2026-12-18 20:34:06] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 20:34:06] WS: ping moi 15000 ms
+[2026-12-18 20:34:06] API: getlg xong: 15 nhom, dang lay ten nhom
+[2026-12-18 20:34:06] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:06] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:06] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:06] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 3/7)
+[2026-12-18 20:34:06] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-18 20:34:06] POLL: dang tra ve keys=groupMsgs,lastActionIdOther,msgs,pageMsgs,clearUnreads,lastActionId,more,clearUnreadsReact
+[2026-12-18 20:34:06] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-18 20:34:06] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-18 20:34:06] WS: tim home shard VoIP (AUTHEN rong) — sang URL 4/7
+[2026-12-18 20:34:06] WS: thu URL 4/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws2-msg.chat.zalo.me:443 (path /?t=***6842&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 20:34:06] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 20:34:06] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-18 20:34:06] API: getmg-v2 xong (ten nhom)
+[2026-12-18 20:34:06] WS: socket VoIP da gan co (fd=11)
+[2026-12-18 20:34:06] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-18 20:34:06] WS: gui handshake: GET /?t=***6842&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 20:34:06] API: danh sach xong: 76 hoi thoai, 61 ban
+[2026-12-18 20:34:06] LP: voip act=mute_audio ts=***0294 tuoi=552s params=co uidN=co
+[2026-12-18 20:34:06] API: dong bo xong: 76 hoi thoai (61 co avatar, 0 co tin cuoi), 61 ban
+[2026-12-18 20:34:06] LP: poll #2 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:06] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-18 20:34:06] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-18 20:34:06] VOIP-SOCKET DATA fd=11 (appState=mo)
+[2026-12-18 20:34:07] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-18 20:34:07] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 20:34:07] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 20:34:07] WS: listener da mo
+[2026-12-18 20:34:07] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 20:34:07] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 20:34:07] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 20:34:07] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 20:34:07] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 20:34:07] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-18 20:34:07] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 20:34:07] WS: ping moi 15000 ms
+[2026-12-18 20:34:07] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:07] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:07] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:07] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 4/7)
+[2026-12-18 20:34:07] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-18 20:34:07] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-18 20:34:07] WS: tim home shard VoIP (AUTHEN rong) — sang URL 5/7
+[2026-12-18 20:34:07] WS: thu URL 5/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws12-msg.chat.zalo.me:443 (path /?t=***7062&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 20:34:07] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 20:34:07] WS: socket VoIP da gan co (fd=11)
+[2026-12-18 20:34:07] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-18 20:34:07] WS: gui handshake: GET /?t=***7062&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 20:34:07] VOIP-SOCKET DATA fd=11 (appState=mo)
+[2026-12-18 20:34:07] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 20:34:07] WS: listener da mo
+[2026-12-18 20:34:07] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 20:34:07] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 20:34:07] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 20:34:07] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 20:34:07] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 20:34:07] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 20:34:07] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 20:34:07] WS: ping moi 15000 ms
+[2026-12-18 20:34:07] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:07] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:07] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:07] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 5/7)
+[2026-12-18 20:34:07] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-18 20:34:07] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-18 20:34:07] WS: tim home shard VoIP (AUTHEN rong) — sang URL 6/7
+[2026-12-18 20:34:07] WS: thu URL 6/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws5-msg.chat.zalo.me:443 (path /?t=***7273&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 20:34:07] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 20:34:07] WS: socket VoIP da gan co (fd=11)
+[2026-12-18 20:34:07] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-18 20:34:07] WS: gui handshake: GET /?t=***7273&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 20:34:07] VOIP-SOCKET DATA fd=11 (appState=mo)
+[2026-12-18 20:34:07] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 20:34:07] WS: listener da mo
+[2026-12-18 20:34:07] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 20:34:07] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 20:34:07] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 20:34:07] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 20:34:07] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 20:34:07] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 20:34:07] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 20:34:07] WS: ping moi 15000 ms
+[2026-12-18 20:34:07] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:07] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:07] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:07] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 6/7)
+[2026-12-18 20:34:07] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-18 20:34:07] VOIP-SOCKET drop fd=11 (rc=0, adopted con lai=0)
+[2026-12-18 20:34:07] WS: tim home shard VoIP (AUTHEN rong) — sang URL 7/7
+[2026-12-18 20:34:07] WS: thu URL 7/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws8-msg.chat.zalo.me:443 (path /?t=***7590&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 20:34:07] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 20:34:07] WS: socket VoIP da gan co (fd=11)
+[2026-12-18 20:34:07] VOIP-SOCKET adopt fd=11 (stream giu mo, adopted=1)
+[2026-12-18 20:34:07] WS: gui handshake: GET /?t=***7590&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 20:34:07] VOIP-SOCKET DATA fd=11 (appState=mo)
+[2026-12-18 20:34:07] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 20:34:07] WS: listener da mo
+[2026-12-18 20:34:07] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 20:34:07] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 20:34:07] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 20:34:07] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 20:34:07] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 20:34:07] LP: voip act=mute_audio ts=***0294 tuoi=553s params=co uidN=co
+[2026-12-18 20:34:07] LP: poll #3 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:07] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 20:34:07] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 20:34:07] WS: ping moi 15000 ms
+[2026-12-18 20:34:07] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:07] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:07] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 20:34:07] WS: het 1 vong tim home shard (7 shard, khong shard nao liet ke 604) — o lai shard hien tai (hanh vi 2.1.7)
+[2026-12-18 20:34:07] WS: recv v=1 cmd=610 subCmd=1
+[2026-12-18 20:34:07] WS: cmd 610 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-18 20:34:07] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-18 20:34:07] WS: pull offline cmd 603 subCmd 1 tra ve 1 control (cursor=(khong co), more=0)
+[2026-12-18 20:34:07] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-18 20:34:07] WS: recv v=1 cmd=611 subCmd=1
+[2026-12-18 20:34:07] WS: cmd 611 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-18 20:34:08] LP: voip act=mute_audio ts=***0294 tuoi=554s params=co uidN=co
+[2026-12-18 20:34:08] LP: poll #4 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:09] LP: voip act=mute_audio ts=***0294 tuoi=555s params=co uidN=co
+[2026-12-18 20:34:09] LP: poll #5 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:10] LP: voip act=mute_audio ts=***0294 tuoi=556s params=co uidN=co
+[2026-12-18 20:34:10] LP: poll #6 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:11] LP: voip act=mute_audio ts=***0294 tuoi=557s params=co uidN=co
+[2026-12-18 20:34:11] LP: poll #7 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:12] LP: voip act=mute_audio ts=***0294 tuoi=558s params=co uidN=co
+[2026-12-18 20:34:12] LP: poll #8 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:12] LP: voip act=mute_audio ts=***0294 tuoi=558s params=co uidN=co
+[2026-12-18 20:34:12] LP: poll #9 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:13] WS: recv v=1 cmd=621 subCmd=0
+[2026-12-18 20:34:13] WS: cmd 621 subCmd 0 chua xu ly — bo qua
+[2026-12-18 20:34:13] LP: voip act=mute_audio ts=***0294 tuoi=559s params=co uidN=co
+[2026-12-18 20:34:13] LP: poll #10 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:14] LP: voip act=mute_audio ts=***0294 tuoi=560s params=co uidN=co
+[2026-12-18 20:34:14] LP: poll #11 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:15] LP: voip act=mute_audio ts=***0294 tuoi=561s params=co uidN=co
+[2026-12-18 20:34:15] LP: poll #12 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:16] LP: voip act=mute_audio ts=***0294 tuoi=562s params=co uidN=co
+[2026-12-18 20:34:16] LP: poll #13 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:17] LP: voip act=mute_audio ts=***0294 tuoi=563s params=co uidN=co
+[2026-12-18 20:34:17] LP: poll #14 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:18] LP: voip act=mute_audio ts=***0294 tuoi=564s params=co uidN=co
+[2026-12-18 20:34:18] LP: poll #15 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:18] LP: voip act=mute_audio ts=***0294 tuoi=564s params=co uidN=co
+[2026-12-18 20:34:18] LP: poll #16 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:19] LP: voip act=mute_audio ts=***0294 tuoi=565s params=co uidN=co
+[2026-12-18 20:34:19] LP: poll #17 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:20] LP: voip act=mute_audio ts=***0294 tuoi=566s params=co uidN=co
+[2026-12-18 20:34:20] LP: poll #18 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:21] LP: voip act=mute_audio ts=***0294 tuoi=567s params=co uidN=co
+[2026-12-18 20:34:21] LP: poll #19 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:22] LP: voip act=mute_audio ts=***0294 tuoi=568s params=co uidN=co
+[2026-12-18 20:34:22] LP: poll #20 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:23] LP: voip act=mute_audio ts=***0294 tuoi=569s params=co uidN=co
+[2026-12-18 20:34:23] LP: poll #21 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:24] LP: voip act=mute_audio ts=***0294 tuoi=570s params=co uidN=co
+[2026-12-18 20:34:24] LP: poll #22 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:24] LP: voip act=mute_audio ts=***0294 tuoi=570s params=co uidN=co
+[2026-12-18 20:34:24] LP: poll #23 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:25] LP: voip act=mute_audio ts=***0294 tuoi=571s params=co uidN=co
+[2026-12-18 20:34:25] LP: poll #24 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:26] LP: voip act=mute_audio ts=***0294 tuoi=572s params=co uidN=co
+[2026-12-18 20:34:26] LP: poll #25 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:27] LP: voip act=mute_audio ts=***0294 tuoi=573s params=co uidN=co
+[2026-12-18 20:34:27] LP: poll #26 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:28] LP: voip act=mute_audio ts=***0294 tuoi=574s params=co uidN=co
+[2026-12-18 20:34:28] LP: poll #27 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:29] LP: voip act=mute_audio ts=***0294 tuoi=575s params=co uidN=co
+[2026-12-18 20:34:29] LP: poll #28 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:29] LP: voip act=mute_audio ts=***0294 tuoi=575s params=co uidN=co
+[2026-12-18 20:34:29] LP: poll #29 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:30] LP: voip act=mute_audio ts=***0294 tuoi=576s params=co uidN=co
+[2026-12-18 20:34:30] LP: poll #30 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:31] LP: voip act=mute_audio ts=***0294 tuoi=577s params=co uidN=co
+[2026-12-18 20:34:31] LP: poll #31 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:32] LP: voip act=mute_audio ts=***0294 tuoi=578s params=co uidN=co
+[2026-12-18 20:34:32] LP: poll #32 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:33] LP: voip act=mute_audio ts=***0294 tuoi=579s params=co uidN=co
+[2026-12-18 20:34:33] LP: poll #33 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:34] LP: voip act=mute_audio ts=***0294 tuoi=580s params=co uidN=co
+[2026-12-18 20:34:34] LP: poll #34 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:35] LP: voip act=mute_audio ts=***0294 tuoi=581s params=co uidN=co
+[2026-12-18 20:34:35] LP: poll #35 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:35] LP: voip act=mute_audio ts=***0294 tuoi=581s params=co uidN=co
+[2026-12-18 20:34:35] LP: poll #36 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:36] LP: voip act=mute_audio ts=***0294 tuoi=582s params=co uidN=co
+[2026-12-18 20:34:36] LP: poll #37 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:37] WS: recv v=1 cmd=501 subCmd=0
+[2026-12-18 20:34:37] Nhan tin: 1 tin 1-1 (cmd 501) msgType=[0]
+[2026-12-18 20:34:37] LP: voip act=mute_audio ts=***0294 tuoi=583s params=co uidN=co
+[2026-12-18 20:34:37] LP: poll #38 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:37] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 20:34:37] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 20:34:38] LP: voip act=mute_audio ts=***0294 tuoi=584s params=co uidN=co
+[2026-12-18 20:34:38] LP: poll #39 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:39] LP: voip act=mute_audio ts=***0294 tuoi=585s params=co uidN=co
+[2026-12-18 20:34:39] LP: poll #40 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:40] LP: voip act=mute_audio ts=***0294 tuoi=586s params=co uidN=co
+[2026-12-18 20:34:40] LP: poll #41 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:40] LP: voip act=mute_audio ts=***0294 tuoi=586s params=co uidN=co
+[2026-12-18 20:34:40] LP: poll #42 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:41] LP: voip act=mute_audio ts=***0294 tuoi=587s params=co uidN=co
+[2026-12-18 20:34:41] LP: poll #43 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:42] LP: voip act=mute_audio ts=***0294 tuoi=588s params=co uidN=co
+[2026-12-18 20:34:42] LP: poll #44 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:43] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-18 20:34:43] LP: voip act=mute_audio ts=***0294 tuoi=589s params=co uidN=co
+[2026-12-18 20:34:43] LP: poll #45 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:44] LP: voip act=mute_audio ts=***0294 tuoi=590s params=co uidN=co
+[2026-12-18 20:34:44] LP: poll #46 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:44] LIST: dong 0 ten='Nguyễn Văn Vang Ông Trùm Đầu Bạc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:34:44] LIST: dong 1 ten='Phạm Nhật Trường Sinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:34:44] LIST: dong 2 ten='Truc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:34:45] LP: voip act=mute_audio ts=***0294 tuoi=591s params=co uidN=co
+[2026-12-18 20:34:45] LP: poll #47 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:46] LP: voip act=mute_audio ts=***0294 tuoi=592s params=co uidN=co
+[2026-12-18 20:34:46] LP: poll #48 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:46] LP: voip act=mute_audio ts=***0294 tuoi=592s params=co uidN=co
+[2026-12-18 20:34:46] LP: poll #49 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:47] LP: voip act=mute_audio ts=***0294 tuoi=593s params=co uidN=co
+[2026-12-18 20:34:47] LP: poll #50 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:47] CHAT: mo doan thread=***9040 ten='Luân Nguyễn' (uid minh=***0061)
+[2026-12-18 20:34:47] WS: xin lich su cu (cmd 510) thread=***9040 reqId=req_5
+[2026-12-18 20:34:47] CHAT: tin 0 sender='Luân Nguyễn' (uidFrom=***9040 isMine=NO)
+[2026-12-18 20:34:47] CHAT: hien thread=***9040 ten='Luân Nguyễn' soTin=1 tinDau='[Tin nhắn thoại]'
+[2026-12-18 20:34:48] CHAT: mo hoi thoai xong sau 79ms — tong 1 tin, hien 1 tin gan nhat
+[2026-12-18 20:34:48] CHAT: avatar hien thi (co URL, tu cache, uid thu 1 trong phien chat)
+[2026-12-18 20:34:48] WS: recv v=1 cmd=510 subCmd=1
+[2026-12-18 20:34:48] WS: lich su cu 1-1: 1 tin
+[2026-12-18 20:34:48] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***9040 (dang cho: 1)
+[2026-12-18 20:34:48] Chat: lich su cu da gop: 1 tin (thread ***9040, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 0 tin khong ro thread)
+[2026-12-18 20:34:48] WS: da nhan lich su cu: 1 tin (thread ***9040)
+[2026-12-18 20:34:48] LP: voip act=mute_audio ts=***0294 tuoi=594s params=co uidN=co
+[2026-12-18 20:34:48] LP: poll #51 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:49] LP: voip act=mute_audio ts=***0294 tuoi=595s params=co uidN=co
+[2026-12-18 20:34:49] LP: poll #52 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:50] LP: voip act=mute_audio ts=***0294 tuoi=596s params=co uidN=co
+[2026-12-18 20:34:50] LP: poll #53 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:50] RAM: sau khi cuon chat 33.8 MB (resident)
+[2026-12-18 20:34:51] VOICE: dang tai tin thoai de nghe
+[2026-12-18 20:34:51] LP: voip act=mute_audio ts=***0294 tuoi=597s params=co uidN=co
+[2026-12-18 20:34:51] LP: poll #54 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:52] LP: voip act=mute_audio ts=***0294 tuoi=598s params=co uidN=co
+[2026-12-18 20:34:52] LP: poll #55 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:52] LP: voip act=mute_audio ts=***0294 tuoi=598s params=co uidN=co
+[2026-12-18 20:34:52] LP: poll #56 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:53] LP: voip act=mute_audio ts=***0294 tuoi=599s params=co uidN=co
+[2026-12-18 20:34:53] LP: poll #57 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:54] LP: voip act=mute_audio ts=***0294 tuoi=600s params=co uidN=co
+[2026-12-18 20:34:54] LP: poll #58 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:55] LP: voip act=mute_audio ts=***0294 tuoi=601s params=co uidN=co
+[2026-12-18 20:34:55] LP: poll #59 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:56] LP: voip act=mute_audio ts=***0294 tuoi=602s params=co uidN=co
+[2026-12-18 20:34:56] LP: poll #60 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:57] LP: voip act=mute_audio ts=***0294 tuoi=603s params=co uidN=co
+[2026-12-18 20:34:57] LP: poll #61 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:57] WS: recv v=1 cmd=504 subCmd=0
+[2026-12-18 20:34:57] WS: cmd 504 subCmd 0 chua xu ly — bo qua
+[2026-12-18 20:34:57] LP: voip act=mute_audio ts=***0294 tuoi=603s params=co uidN=co
+[2026-12-18 20:34:57] LP: poll #62 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:58] LP: voip act=mute_audio ts=***0294 tuoi=604s params=co uidN=co
+[2026-12-18 20:34:58] LP: poll #63 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***2633,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:34:59] LP: voip act=mute_audio ts=***0294 tuoi=605s params=co uidN=co
+[2026-12-18 20:34:59] LP: poll #64 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=2 voip=1 khac={fr:1}
+[2026-12-18 20:34:59] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-18 20:34:59] WS: control act_type=fr act=req_v2 dang=rong keys=act_type,data,ts,act
+[2026-12-18 20:35:00] LP: voip act=mute_audio ts=***0294 tuoi=606s params=co uidN=co
+[2026-12-18 20:35:00] LP: poll #65 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:01] LP: voip act=mute_audio ts=***0294 tuoi=607s params=co uidN=co
+[2026-12-18 20:35:01] LP: poll #66 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:02] LP: voip act=mute_audio ts=***0294 tuoi=608s params=co uidN=co
+[2026-12-18 20:35:02] LP: poll #67 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:02] WS: recv v=1 cmd=501 subCmd=0
+[2026-12-18 20:35:02] Nhan tin: 1 tin 1-1 (cmd 501) msgType=[0]
+[2026-12-18 20:35:03] LP: voip act=mute_audio ts=***0294 tuoi=609s params=co uidN=co
+[2026-12-18 20:35:03] LP: poll #68 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:03] LP: voip act=mute_audio ts=***0294 tuoi=609s params=co uidN=co
+[2026-12-18 20:35:03] LP: poll #69 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:04] LIST: dong 0 ten='Luân Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 1 ten='Nhóm ***2446' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 2 ten='Nhóm ***6678' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 3 ten='Nhóm ***4144' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 4 ten='Nhóm ***5716' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 5 ten='Nhóm ***2759' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 6 ten='Nhóm ***9891' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 7 ten='Nhóm ***4699' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 8 ten='Nhóm ***2734' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 9 ten='Nhóm ***4362' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 10 ten='Nhóm ***6496' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 11 ten='Nhóm ***9550' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 12 ten='Nhóm ***6434' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 13 ten='Nhóm ***8771' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 14 ten='Nhóm ***0132' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 15 ten='Nhóm ***4256' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 16 ten='Anh Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 17 ten='Bạch Yến' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 18 ten='Bich Phuong' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 19 ten='Bioq Mp Thuần Chay' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 20 ten='Bích Vũ' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 21 ten='Bùi Gioang' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 22 ten='Cao Nguyên Hương' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 23 ten='Cường Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 24 ten='Dominic Chánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 25 ten='Gấu' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 26 ten='Giáp' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 27 ten='Hà Thiên Ân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 28 ten='Hằng' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 29 ten='Hạnh Mỹ' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 30 ten='Hạnh Phúc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 31 ten='Hh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 32 ten='Ho Văn Dung' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 33 ten='Hoang Bien' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 34 ten='Hoàng Châu' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 35 ten='Hoàng Minh Đức' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 36 ten='Hoàng Văn Trọng' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 37 ten='Huy Heaven' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 38 ten='Jadetrân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 39 ten='Kh Hưn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 40 ten='Khánh Trang' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 41 ten='Khoa' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 42 ten='Lệ Em' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 43 ten='Linh Chi' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 44 ten='Linh Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 45 ten='Loanvu' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 46 ten='Mai Aka' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 47 ten='Minh Thu' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 48 ten='Mộc Lan' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 49 ten='Muộimuội' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 50 ten='Mỹ Quyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 51 ten='Mỹ Thắm' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 52 ten='Nguyễn Kiệt' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 53 ten='Nguyễn Luân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 54 ten='Nguyễn Thị Dinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 55 ten='Nguyễn Văn Chương' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 56 ten='Nguyễn Văn Vang Ông Trùm Đầu Bạc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 57 ten='Phạm Nhật Trường Sinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 58 ten='Phạm Văn Khoa' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 59 ten='Quỳnh Thi' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 60 ten='Thanh Hà' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 61 ten='That Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 62 ten='Thành Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 63 ten='Thành Tâm' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 64 ten='Thu Thảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 65 ten='Thục Nhàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 66 ten='Tiền Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 67 ten='To Nhu' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 68 ten='Trang Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 69 ten='Truc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 70 ten='Tuan Anh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 71 ten='Tuyết Mai' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 72 ten='Vũ Văn Đạo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 73 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 74 ten='Đinh Thị Thu Hiền' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LIST: dong 75 ten='Đình Tùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:04] LP: voip act=mute_audio ts=***0294 tuoi=610s params=co uidN=co
+[2026-12-18 20:35:04] LP: poll #70 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:05] LP: voip act=mute_audio ts=***0294 tuoi=611s params=co uidN=co
+[2026-12-18 20:35:05] LP: poll #71 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:06] LP: voip act=mute_audio ts=***0294 tuoi=612s params=co uidN=co
+[2026-12-18 20:35:06] LP: poll #72 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:07] LP: voip act=mute_audio ts=***0294 tuoi=613s params=co uidN=co
+[2026-12-18 20:35:07] LP: poll #73 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:07] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 20:35:07] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 20:35:08] LP: voip act=mute_audio ts=***0294 tuoi=614s params=co uidN=co
+[2026-12-18 20:35:08] LP: poll #74 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:09] LP: voip act=mute_audio ts=***0294 tuoi=615s params=co uidN=co
+[2026-12-18 20:35:09] LP: poll #75 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:09] LP: voip act=mute_audio ts=***0294 tuoi=615s params=co uidN=co
+[2026-12-18 20:35:09] LP: poll #76 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:10] LP: voip act=mute_audio ts=***0294 tuoi=616s params=co uidN=co
+[2026-12-18 20:35:10] LP: poll #77 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:11] LP: voip act=mute_audio ts=***0294 tuoi=617s params=co uidN=co
+[2026-12-18 20:35:11] LP: poll #78 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:12] LP: voip act=mute_audio ts=***0294 tuoi=618s params=co uidN=co
+[2026-12-18 20:35:12] LP: poll #79 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:13] LP: voip act=mute_audio ts=***0294 tuoi=619s params=co uidN=co
+[2026-12-18 20:35:13] LP: poll #80 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:13] WS: recv v=1 cmd=504 subCmd=0
+[2026-12-18 20:35:13] WS: cmd 504 subCmd 0 chua xu ly — bo qua
+[2026-12-18 20:35:14] LP: voip act=mute_audio ts=***0294 tuoi=620s params=co uidN=co
+[2026-12-18 20:35:14] LP: poll #81 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:15] LP: voip act=mute_audio ts=***0294 tuoi=620s params=co uidN=co
+[2026-12-18 20:35:15] LP: poll #82 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:15] CHAT: mo doan thread=***8135 ten='Nguyễn Văn Chương' (uid minh=***0061)
+[2026-12-18 20:35:15] CHAT: hien thread=***8135 ten='Nguyễn Văn Chương' soTin=0 tinDau=''
+[2026-12-18 20:35:15] WS: xin lich su cu (cmd 510) thread=***8135 reqId=req_7
+[2026-12-18 20:35:15] CHAT: mo hoi thoai xong sau 47ms — tong 0 tin, hien 0 tin gan nhat
+[2026-12-18 20:35:15] WS: recv v=1 cmd=510 subCmd=1
+[2026-12-18 20:35:15] WS: lich su cu 1-1: 2 tin
+[2026-12-18 20:35:15] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***8135 (dang cho: 1)
+[2026-12-18 20:35:15] Chat: lich su cu da gop: 0 tin (thread ***8135, them 0 moi, dinh tuyen 1 tin ve dung thread, bo 1 tin khong ro thread)
+[2026-12-18 20:35:15] WS: da nhan lich su cu: 2 tin (thread ***8135)
+[2026-12-18 20:35:15] LP: voip act=mute_audio ts=***0294 tuoi=621s params=co uidN=co
+[2026-12-18 20:35:15] LP: poll #83 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:16] LIST: dong 0 ten='Luân Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 1 ten='Nhóm ***2446' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 2 ten='Nhóm ***6678' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 3 ten='Nhóm ***4144' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 4 ten='Nhóm ***5716' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 5 ten='Nhóm ***2759' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 6 ten='Nhóm ***9891' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 7 ten='Nhóm ***4699' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 8 ten='Nhóm ***2734' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 9 ten='Nhóm ***4362' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 10 ten='Nhóm ***6496' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 11 ten='Nhóm ***9550' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 12 ten='Nhóm ***6434' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 13 ten='Nhóm ***8771' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 14 ten='Nhóm ***0132' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 15 ten='Nhóm ***4256' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 16 ten='Anh Thư' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 17 ten='Bạch Yến' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 18 ten='Bich Phuong' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 19 ten='Bioq Mp Thuần Chay' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 20 ten='Bích Vũ' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 21 ten='Bùi Gioang' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 22 ten='Cao Nguyên Hương' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 23 ten='Cường Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 24 ten='Dominic Chánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 25 ten='Gấu' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 26 ten='Giáp' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 27 ten='Hà Thiên Ân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 28 ten='Hằng' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 29 ten='Hạnh Mỹ' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 30 ten='Hạnh Phúc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LP: voip act=mute_audio ts=***0294 tuoi=622s params=co uidN=co
+[2026-12-18 20:35:16] LIST: dong 31 ten='Hh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 32 ten='Ho Văn Dung' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LP: poll #84 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:16] LIST: dong 33 ten='Hoang Bien' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 34 ten='Hoàng Châu' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 35 ten='Hoàng Minh Đức' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 36 ten='Hoàng Văn Trọng' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 37 ten='Huy Heaven' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 38 ten='Jadetrân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 39 ten='Kh Hưn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 40 ten='Khánh Trang' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 41 ten='Khoa' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 42 ten='Lệ Em' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 43 ten='Linh Chi' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 44 ten='Linh Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 45 ten='Loanvu' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 46 ten='Mai Aka' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 47 ten='Minh Thu' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 48 ten='Mộc Lan' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 49 ten='Muộimuội' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 50 ten='Mỹ Quyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 51 ten='Mỹ Thắm' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 52 ten='Nguyễn Kiệt' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 53 ten='Nguyễn Luân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 54 ten='Nguyễn Thị Dinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 55 ten='Nguyễn Văn Chương' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 56 ten='Nguyễn Văn Vang Ông Trùm Đầu Bạc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 57 ten='Phạm Nhật Trường Sinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 58 ten='Phạm Văn Khoa' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 59 ten='Quỳnh Thi' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 60 ten='Thanh Hà' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 61 ten='That Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 62 ten='Thành Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 63 ten='Thành Tâm' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 64 ten='Thu Thảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 65 ten='Thục Nhàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 66 ten='Tiền Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 67 ten='To Nhu' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 68 ten='Trang Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 69 ten='Truc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 70 ten='Tuan Anh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 71 ten='Tuyết Mai' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 72 ten='Vũ Văn Đạo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 73 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 74 ten='Đinh Thị Thu Hiền' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:16] LIST: dong 75 ten='Đình Tùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 20:35:17] LP: voip act=mute_audio ts=***0294 tuoi=623s params=co uidN=co
+[2026-12-18 20:35:17] LP: poll #85 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:18] LP: voip act=mute_audio ts=***0294 tuoi=624s params=co uidN=co
+[2026-12-18 20:35:18] LP: poll #86 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:19] LP: voip act=mute_audio ts=***0294 tuoi=625s params=co uidN=co
+[2026-12-18 20:35:19] LP: poll #87 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:20] LP: voip act=mute_audio ts=***0294 tuoi=626s params=co uidN=co
+[2026-12-18 20:35:20] LP: poll #88 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:20] LP: voip act=mute_audio ts=***0294 tuoi=626s params=co uidN=co
+[2026-12-18 20:35:20] LP: poll #89 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:21] LP: voip act=mute_audio ts=***0294 tuoi=627s params=co uidN=co
+[2026-12-18 20:35:21] LP: poll #90 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:22] LP: voip act=mute_audio ts=***0294 tuoi=628s params=co uidN=co
+[2026-12-18 20:35:22] LP: poll #91 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:23] LP: voip act=mute_audio ts=***0294 tuoi=629s params=co uidN=co
+[2026-12-18 20:35:23] LP: poll #92 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:24] LP: voip act=mute_audio ts=***0294 tuoi=630s params=co uidN=co
+[2026-12-18 20:35:24] LP: poll #93 ok kieu=30 lastActionId=***7278 qs={14:***9473,17:***9358,18:***9358,19:***7032,20:***2633,4:***7278,5:***9473,603_0:***9473,603_1:***9473,604_0:***9473} controls=1 voip=1 khac={}
+[2026-12-18 20:35:24] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-18 20:35:24] AUDIO-BG: kich hoat audio session loi: The operation couldn’t be completed. (OSStatus error ***1140.) [OSStatus ***1140]
+[2026-12-18 20:35:24] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-18 20:35:24] DIAG-VOIP xuong nen: appState=1 | backgroundTimeRemaining=9.9s
+[2026-12-18 20:35:24] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 20:35:24] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 20:35:24] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-18 20:35:24] AUDIO-BG: kich hoat audio session loi: The operation couldn’t be completed. (OSStatus error ***1140.) [OSStatus ***1140]
+[2026-12-18 20:35:24] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-18 20:35:24] App xuong nen — gui log
+[2026-12-18 20:35:37] WS: recv v=1 cmd=502 subCmd=0
+[2026-12-18 20:35:37] WS: cmd 502 subCmd 0 keys=encrypt,data,error_message,error_code dataKeys=groupMsgs,eesession,msgs,pageMsgs,groupSeens,clearUnreads,seens,more,delivereds
