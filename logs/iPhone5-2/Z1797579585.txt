@@ -1,0 +1,830 @@
+[2026-12-18 14:27:11] Zalegacy 2.3.45 khoi dong (session Z***8831, may iPhone5,2)
+[2026-12-18 14:27:11] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-18 14:27:11] KHOI DONG: bat dau nap du lieu local
+[2026-12-18 14:27:11] KHOI DONG: nap du lieu local xong: 0 hoi thoai, 0 ban
+[2026-12-18 14:27:11] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-18 14:27:11] KHOI DONG: da dung tab bar
+[2026-12-18 14:27:12] Khoi phuc: khong co phien luu, hien man QR
+[2026-12-18 14:27:12] QR: bat dau dang nhap (buoc 1/6: lay trang id.zalo.me)
+[2026-12-18 14:27:12] RAM: khoi dong 12.9 MB (resident)
+[2026-12-18 14:27:12] QR: buoc 1 xong, login version=***1423.
+[2026-12-18 14:27:12] QR: buoc 2 xong (logininfo HTTP 200)
+[2026-12-18 14:27:12] QR: da tao ma, het han sau 60s
+[2026-12-18 14:27:17] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone5-2/Z***8831.txt","sha":"46d8b444bb60150cd1f094291bfab1cc7bbb960f"}
+[2026-12-18 14:27:31] QR: buoc 4 raw: {"error_code":0,"error_message":"","data":{"avatar":"https://s120-ava-talk.zadn.vn/1/9/9/3/17/120/efe8dbeec667fbce6210ffdcc2e6d653.jpg","display_name":"Trần Phúc","chatUid":"***4538"}}
+[2026-12-18 14:27:31] QR: da quet xong, ten=Trần Phúc
+[2026-12-18 14:27:46] QR: cho xac nhan 15 giay — chua thay xac nhan
+[2026-12-18 14:27:49] QR: buoc 5 raw: {"error_code":0,"error_message":"","data":{"chatUid":"***4538"}}
+[2026-12-18 14:27:49] QR: buoc 5 khong co url (error_code=0) — dung checkSession mac dinh (nhu zca-js)
+[2026-12-18 14:27:49] QR: xac nhan xong (buoc 5/6)
+[2026-12-18 14:27:50] QR: buoc 6a xong (checkSession HTTP 200)
+[2026-12-18 14:27:50] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,_zlang,zpsid,zpw_sek)
+[2026-12-18 14:27:50] Dang nhap xong: ten=Trần Phúc avatar=co
+[2026-12-18 14:27:50] QR: imei <cat> da tao (uuid-md5)
+[2026-12-18 14:27:50] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,_zlang,zpsid,zpw_sek)
+[2026-12-18 14:27:50] CTX: goi getServerInfo host=https://wpa.chat.zalo.me (sp_mtn=-1 bkt=-1)
+[2026-12-18 14:27:51] CTX: getServerInfo HTTP 200, 63236 byte
+[2026-12-18 14:27:51] LP: host tu getServerInfo: ctrs_new=https://ws3-ctl.chat.zalo.me chts_new=https://lp6-msg.chat.zalo.me (dang dung lp_control=https://ws3-ctl.chat.zalo.me)
+[2026-12-18 14:27:51] CTX: getServerInfo truoc phien xong, dr_config sp_mtn=1 bkt=53
+[2026-12-18 14:27:51] CTX: goi getLoginInfo host=https://wpa.chat.zalo.me (zcid co, enk <cat>, cookie <cat> co, ten: zpw_sek(.chat.zalo.me), __zi(.zalo.me), _zlang(.zalo.me), zpsid(.zalo.me), zpw_sek(.zalo.me))
+[2026-12-18 14:27:51] CTX: getLoginInfo HTTP 200, 36816 byte
+[2026-12-18 14:27:51] LP: host tu getLoginInfo: ctrs_new=https://ws5-ctl.chat.zalo.me chts_new=https://lp5-msg.chat.zalo.me fallback_LP=https://hws.chat.zalo.me
+[2026-12-18 14:27:51] CTX: getLoginInfo xong: uid=***4538 secretKey=co serviceMap=co wsUrls=7
+[2026-12-18 14:27:51] CTX: goi getServerInfo host=https://wpa.chat.zalo.me (sp_mtn=1 bkt=53)
+[2026-12-18 14:27:51] CTX: getServerInfo HTTP 200, 63236 byte
+[2026-12-18 14:27:51] LP: host tu getServerInfo: ctrs_new=https://ws2-ctl.chat.zalo.me chts_new=https://lp4-msg.chat.zalo.me (dang dung lp_control=https://ws2-ctl.chat.zalo.me)
+[2026-12-18 14:27:51] CTX: getServerInfo xong, ping_interval=180000 ms
+[2026-12-18 14:27:51] QR: context xong (secretKey/serviceMap/wsUrls co du)
+[2026-12-18 14:27:51] Dang nhap xong: ten=Trần Phúc — vao man chinh ngay (WS mo sau)
+[2026-12-18 14:27:51] Khoi phuc: da luu phien sau QR (uid=***4538, context du)
+[2026-12-18 14:27:51] MAN CHINH: dang dong man dang nhap
+[2026-12-18 14:27:51] API: tai danh sach ban be + nhom
+[2026-12-18 14:27:51] LP: vong lp_control bat dau (host=https://ws2-ctl.chat.zalo.me, kieu=30, queue=4,5,14,17,18,19,20,603_1,603_0,604_0, timeout=15s, loi nghi 5s)
+[2026-12-18 14:27:51] WS: co 7 wsUrls: 1:ws8-msg.chat.zalo.me, 2:ws12-msg.chat.zalo.me, 3:ws3-msg.chat.zalo.me, 4:ws4-msg.chat.zalo.me, 5:ws2-msg.chat.zalo.me, 6:ws5-msg.chat.zalo.me, 7:ws1-msg.chat.zalo.me
+[2026-12-18 14:27:51] WS: thu URL 1/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws8-msg.chat.zalo.me:443 (path /?t=***1436&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 14:27:51] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 14:27:51] WS: socket VoIP da gan co (fd=31)
+[2026-12-18 14:27:51] VOIP-SOCKET adopt fd=31 (stream giu mo, adopted=1)
+[2026-12-18 14:27:51] WS: gui handshake: GET /?t=***1436&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 14:27:51] VOIP-SOCKET DATA fd=31 (appState=mo)
+[2026-12-18 14:27:51] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 14:27:51] WS: listener da mo
+[2026-12-18 14:27:51] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 14:27:51] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 14:27:51] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 14:27:51] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 14:27:51] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 14:27:51] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 14:27:51] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 14:27:51] WS: ping moi 15000 ms
+[2026-12-18 14:27:51] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:51] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:51] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:51] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 1/7)
+[2026-12-18 14:27:51] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-18 14:27:51] VOIP-SOCKET drop fd=31 (rc=0, adopted con lai=0)
+[2026-12-18 14:27:51] WS: tim home shard VoIP (AUTHEN rong) — sang URL 2/7
+[2026-12-18 14:27:51] API: getlg xong: 11 nhom, dang lay ten nhom
+[2026-12-18 14:27:51] WS: thu URL 2/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws12-msg.chat.zalo.me:443 (path /?t=***1751&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 14:27:51] LP: giai ma response data = AES-zpw_enk <cat> dau — dinh dang that cua server)
+[2026-12-18 14:27:51] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 14:27:51] API: getfriends xong: 58 ban
+[2026-12-18 14:27:51] WS: socket VoIP da gan co (fd=27)
+[2026-12-18 14:27:51] VOIP-SOCKET adopt fd=27 (stream giu mo, adopted=1)
+[2026-12-18 14:27:51] WS: gui handshake: GET /?t=***1751&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 14:27:51] API: danh sach xong: 69 hoi thoai, 58 ban
+[2026-12-18 14:27:51] API: dong bo xong: 69 hoi thoai (58 co avatar, 0 co tin cuoi), 58 ban
+[2026-12-18 14:27:51] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-18 14:27:51] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-18 14:27:51] VOIP-SOCKET DATA fd=27 (appState=mo)
+[2026-12-18 14:27:51] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-18 14:27:51] API: getmg-v2 xong (ten nhom)
+[2026-12-18 14:27:51] API: danh sach xong: 69 hoi thoai, 58 ban
+[2026-12-18 14:27:51] API: dong bo xong: 69 hoi thoai (58 co avatar, 0 co tin cuoi), 58 ban
+[2026-12-18 14:27:51] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-18 14:27:51] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-18 14:27:51] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 14:27:51] WS: listener da mo
+[2026-12-18 14:27:51] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 14:27:51] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 14:27:51] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 14:27:51] MAN CHINH: da mo (dismiss xong)
+[2026-12-18 14:27:51] API: tai danh sach ban be + nhom
+[2026-12-18 14:27:51] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 14:27:52] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 14:27:52] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 14:27:52] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 14:27:52] WS: ping moi 15000 ms
+[2026-12-18 14:27:52] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:52] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:52] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:52] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 2/7)
+[2026-12-18 14:27:52] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-18 14:27:52] VOIP-SOCKET drop fd=27 (rc=0, adopted con lai=0)
+[2026-12-18 14:27:52] WS: tim home shard VoIP (AUTHEN rong) — sang URL 3/7
+[2026-12-18 14:27:52] WS: thu URL 3/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***2043&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 14:27:52] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 14:27:52] WS: socket VoIP da gan co (fd=27)
+[2026-12-18 14:27:52] VOIP-SOCKET adopt fd=27 (stream giu mo, adopted=1)
+[2026-12-18 14:27:52] WS: gui handshake: GET /?t=***2043&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 14:27:52] VOIP-SOCKET DATA fd=27 (appState=mo)
+[2026-12-18 14:27:52] API: getlg xong: 11 nhom, dang lay ten nhom
+[2026-12-18 14:27:52] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 14:27:52] WS: listener da mo
+[2026-12-18 14:27:52] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 14:27:52] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 14:27:52] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 14:27:52] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-18 14:27:52] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 14:27:52] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-18 14:27:52] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 14:27:52] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 14:27:52] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 14:27:52] WS: ping moi 15000 ms
+[2026-12-18 14:27:52] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:52] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:52] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:52] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 3/7)
+[2026-12-18 14:27:52] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-18 14:27:52] VOIP-SOCKET drop fd=27 (rc=0, adopted con lai=0)
+[2026-12-18 14:27:52] API: getfriends xong: 58 ban
+[2026-12-18 14:27:52] WS: tim home shard VoIP (AUTHEN rong) — sang URL 4/7
+[2026-12-18 14:27:52] WS: thu URL 4/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws4-msg.chat.zalo.me:443 (path /?t=***2264&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 14:27:52] API: danh sach xong: 69 hoi thoai, 58 ban
+[2026-12-18 14:27:52] API: dong bo xong: 69 hoi thoai (58 co avatar, 0 co tin cuoi), 58 ban
+[2026-12-18 14:27:52] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-18 14:27:52] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-18 14:27:52] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-18 14:27:52] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-18 14:27:52] API: getmg-v2 xong (ten nhom)
+[2026-12-18 14:27:52] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 14:27:52] WS: socket VoIP da gan co (fd=27)
+[2026-12-18 14:27:52] VOIP-SOCKET adopt fd=27 (stream giu mo, adopted=1)
+[2026-12-18 14:27:52] API: danh sach xong: 69 hoi thoai, 58 ban
+[2026-12-18 14:27:52] API: dong bo xong: 69 hoi thoai (58 co avatar, 0 co tin cuoi), 58 ban
+[2026-12-18 14:27:52] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-18 14:27:52] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-18 14:27:52] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-18 14:27:52] WS: gui handshake: GET /?t=***2264&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 14:27:52] VOIP-SOCKET DATA fd=27 (appState=mo)
+[2026-12-18 14:27:52] POLL: dang tra ve keys=groupMsgs,lastActionIdOther,msgs,pageMsgs,clearUnreads,lastActionId,more,clearUnreadsReact
+[2026-12-18 14:27:52] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-18 14:27:52] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 14:27:52] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 14:27:52] WS: listener da mo
+[2026-12-18 14:27:52] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 14:27:52] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 14:27:52] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 14:27:52] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 14:27:52] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 14:27:52] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 14:27:52] WS: ping moi 15000 ms
+[2026-12-18 14:27:52] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:52] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:52] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:52] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 4/7)
+[2026-12-18 14:27:52] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-18 14:27:52] VOIP-SOCKET drop fd=27 (rc=0, adopted con lai=0)
+[2026-12-18 14:27:52] WS: tim home shard VoIP (AUTHEN rong) — sang URL 5/7
+[2026-12-18 14:27:52] WS: thu URL 5/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws2-msg.chat.zalo.me:443 (path /?t=***2518&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 14:27:52] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 14:27:52] WS: socket VoIP da gan co (fd=27)
+[2026-12-18 14:27:52] VOIP-SOCKET adopt fd=27 (stream giu mo, adopted=1)
+[2026-12-18 14:27:52] WS: gui handshake: GET /?t=***2518&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 14:27:52] VOIP-SOCKET DATA fd=27 (appState=mo)
+[2026-12-18 14:27:52] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 14:27:52] WS: listener da mo
+[2026-12-18 14:27:52] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 14:27:52] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 14:27:52] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 14:27:52] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 14:27:52] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 14:27:52] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 14:27:52] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 14:27:52] WS: ping moi 15000 ms
+[2026-12-18 14:27:52] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:52] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:52] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:52] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 5/7)
+[2026-12-18 14:27:52] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-18 14:27:52] VOIP-SOCKET drop fd=27 (rc=0, adopted con lai=0)
+[2026-12-18 14:27:52] WS: tim home shard VoIP (AUTHEN rong) — sang URL 6/7
+[2026-12-18 14:27:52] WS: thu URL 6/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws5-msg.chat.zalo.me:443 (path /?t=***2701&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 14:27:52] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 14:27:52] WS: socket VoIP da gan co (fd=27)
+[2026-12-18 14:27:52] VOIP-SOCKET adopt fd=27 (stream giu mo, adopted=1)
+[2026-12-18 14:27:52] WS: gui handshake: GET /?t=***2701&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 14:27:52] VOIP-SOCKET DATA fd=27 (appState=mo)
+[2026-12-18 14:27:52] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 14:27:52] WS: listener da mo
+[2026-12-18 14:27:52] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 14:27:52] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 14:27:52] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 14:27:52] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 14:27:52] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 14:27:52] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 14:27:52] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 14:27:52] WS: ping moi 15000 ms
+[2026-12-18 14:27:52] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:52] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:52] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:52] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 6/7)
+[2026-12-18 14:27:52] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-18 14:27:52] VOIP-SOCKET drop fd=27 (rc=0, adopted con lai=0)
+[2026-12-18 14:27:52] WS: tim home shard VoIP (AUTHEN rong) — sang URL 7/7
+[2026-12-18 14:27:52] WS: thu URL 7/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws1-msg.chat.zalo.me:443 (path /?t=***2904&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 14:27:53] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 14:27:53] WS: socket VoIP da gan co (fd=27)
+[2026-12-18 14:27:53] VOIP-SOCKET adopt fd=27 (stream giu mo, adopted=1)
+[2026-12-18 14:27:53] WS: gui handshake: GET /?t=***2904&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,app.event.zalo.me,zpsid,zpw_sek])
+[2026-12-18 14:27:53] VOIP-SOCKET DATA fd=27 (appState=mo)
+[2026-12-18 14:27:53] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 14:27:53] WS: listener da mo
+[2026-12-18 14:27:53] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 14:27:53] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 14:27:53] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 14:27:53] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 14:27:53] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 14:27:53] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 14:27:53] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 14:27:53] WS: ping moi 15000 ms
+[2026-12-18 14:27:53] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:53] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:53] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:27:53] WS: het 1 vong tim home shard (7 shard, khong shard nao liet ke 604) — o lai shard hien tai (hanh vi 2.1.7)
+[2026-12-18 14:27:53] WS: recv v=1 cmd=610 subCmd=1
+[2026-12-18 14:27:53] WS: cmd 610 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-18 14:27:53] WS: recv v=1 cmd=611 subCmd=1
+[2026-12-18 14:27:53] WS: cmd 611 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-18 14:27:53] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-18 14:27:53] WS: pull offline cmd 603 subCmd 1 tra ve 1 control (cursor=(khong co), more=0)
+[2026-12-18 14:27:53] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-18 14:27:56] WS: recv v=1 cmd=504 subCmd=0
+[2026-12-18 14:27:56] WS: cmd 504 subCmd 0 chua xu ly — bo qua
+[2026-12-18 14:27:56] WS: recv v=1 cmd=504 subCmd=0
+[2026-12-18 14:27:56] WS: cmd 504 subCmd 0 chua xu ly — bo qua
+[2026-12-18 14:28:00] WS: recv v=1 cmd=621 subCmd=0
+[2026-12-18 14:28:00] WS: cmd 621 subCmd 0 chua xu ly — bo qua
+[2026-12-18 14:28:06] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-18 14:28:17] LIST: dong 0 ten='Nhóm ***6632' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 1 ten='Nhóm ***3574' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 2 ten='Nhóm ***4999' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 3 ten='Nhóm ***6908' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 4 ten='Nhóm ***0697' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 5 ten='Nhóm ***4610' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 6 ten='Nhóm ***6950' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 7 ten='Nhóm ***4254' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 8 ten='Nhóm ***7735' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 9 ten='Nhóm ***5073' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 10 ten='Nhóm ***5777' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 11 ten='Anbv Lê Duẩn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 12 ten='Cô Ba' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 13 ten='Cường' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 14 ten='David Hiển' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 15 ten='F Store Chuyên Iphone Lock Và Quốc Tế' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 16 ten='Hai Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 17 ten='Hau Kha' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 18 ten='Hien Le' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 19 ten='Hoàng Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 20 ten='Hoàng Phúc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 21 ten='Kim Ngân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 22 ten='Kim Thoa' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 23 ten='Luân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 24 ten='Lucky' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 25 ten='Minhphung' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 26 ten='Moli Thảo Nguyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 27 ten='Mr T' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 28 ten='Mycall - Atuz' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 29 ten='Mycall Dungg' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 30 ten='Mycall Ron' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 31 ten='Ngân Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 32 ten='Ngô Tiến Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 33 ten='Nguyen Hien' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 34 ten='Nguyen Van Loc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 35 ten='Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 36 ten='Nguyễn Minh Tâm' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 37 ten='Nguyễn Ngọc Ngân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 38 ten='Nguyễn Nhật Sơn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 39 ten='Nguyễn Tấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 40 ten='Nguyễn Tấn Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 41 ten='Nguyễn Trọng Tín' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 42 ten='Nguyễn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 43 ten='Người Sau Cơn Mưa' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 44 ten='Nina Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 45 ten='Pham Van Thuan' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 46 ten='Quên Đi Quá Khứ' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 47 ten='Quốc Khải' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 48 ten='Quy' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 49 ten='Quỳnh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 50 ten='Sumi Võ' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 51 ten='Tân Châu' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 52 ten='Thang Hoang Phat' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 53 ten='Thanh Tuyền' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 54 ten='Thảo Nhi' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 55 ten='Thịnh Bc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 56 ten='Tiêu Chấn Nghĩa' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 57 ten='Tin Học Phát Triển' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 58 ten='Tin Hua' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 59 ten='Trần Phúc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 60 ten='Trần Thanh Liêm' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 61 ten='Trần Thanh Liêm' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 62 ten='Trung Gà' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 63 ten='Tuan Vo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 64 ten='Tuan Xam' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 65 ten='Út Vân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 66 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 67 ten='Điện Lạnh Trung Đức' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:17] LIST: dong 68 ten='Đỗ Thuý Liễu' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:28:23] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 14:28:23] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 14:28:24] CHAT: mo doan thread=***0701 ten='Kim Ngân' (uid minh=***4538)
+[2026-12-18 14:28:24] CHAT: hien thread=***0701 ten='Kim Ngân' soTin=0 tinDau=''
+[2026-12-18 14:28:24] WS: xin lich su cu (cmd 510) thread=***0701 reqId=req_5
+[2026-12-18 14:28:24] CHAT: mo hoi thoai xong sau 67ms — tong 0 tin, hien 0 tin gan nhat
+[2026-12-18 14:28:24] WS: recv v=1 cmd=510 subCmd=1
+[2026-12-18 14:28:24] WS: lich su cu 1-1: 0 tin
+[2026-12-18 14:28:24] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***0701 (dang cho: 1)
+[2026-12-18 14:28:24] Chat: lich su cu da gop: 0 tin (thread ***0701, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 0 tin khong ro thread)
+[2026-12-18 14:28:24] WS: da nhan lich su cu: 0 tin (thread ***0701)
+[2026-12-18 14:28:53] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 14:28:53] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 14:29:05] WS: recv v=1 cmd=502 subCmd=0
+[2026-12-18 14:29:05] WS: cmd 502 subCmd 0 keys=encrypt,data,error_message,error_code dataKeys=groupMsgs,eesession,msgs,pageMsgs,groupSeens,clearUnreads,seens,more,delivereds
+[2026-12-18 14:29:23] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 14:29:23] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 14:29:53] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 14:29:53] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 14:30:23] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 14:30:23] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 14:30:53] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 14:30:53] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 14:30:59] LP: poll #200 ok kieu=30 lastActionId=***9843 qs={14:***5405,17:***5824,18:***5824,19:***0493,20:***0493,4:***9843,5:***5405,603_0:***5405,603_1:***5405,604_0:***5405} controls=0 voip=0 khac={}
+[2026-12-18 14:31:23] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-18 14:31:23] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-18 14:31:40] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-18 14:31:41] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-18 14:31:41] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=9.4s
+[2026-12-18 14:31:41] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 14:31:41] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 14:31:41] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-18 14:31:41] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-18 14:31:41] App xuong nen — gui log
+[2026-12-18 14:36:56] Zalegacy 2.3.45 khoi dong (session Z***9416, may iPhone5,2)
+[2026-12-18 14:36:56] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-18 14:36:56] KHOI DONG: bat dau nap du lieu local
+[2026-12-18 14:36:56] DU LIEU MAY: da nap 69 hoi thoai, 58 ban (tu lan truoc)
+[2026-12-18 14:36:57] KHOI DONG: nap du lieu local xong: 69 hoi thoai, 58 ban
+[2026-12-18 14:36:57] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-18 14:36:57] KHOI DONG: da dung tab bar
+[2026-12-18 14:36:57] LIST: dong 0 ten='Nhóm ***6632' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 1 ten='Nhóm ***3574' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 2 ten='Nhóm ***4999' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 3 ten='Nhóm ***6908' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 4 ten='Nhóm ***0697' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 5 ten='Nhóm ***4610' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 6 ten='Nhóm ***6950' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 7 ten='Nhóm ***4254' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 8 ten='Nhóm ***7735' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 9 ten='Nhóm ***5073' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 10 ten='Nhóm ***5777' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 11 ten='Anbv Lê Duẩn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 12 ten='Cô Ba' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 13 ten='Cường' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 14 ten='David Hiển' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 15 ten='F Store Chuyên Iphone Lock Và Quốc Tế' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 16 ten='Hai Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 17 ten='Hau Kha' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 18 ten='Hien Le' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 19 ten='Hoàng Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 20 ten='Hoàng Phúc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 21 ten='Kim Ngân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 22 ten='Kim Thoa' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 23 ten='Luân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 24 ten='Lucky' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 25 ten='Minhphung' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 26 ten='Moli Thảo Nguyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 27 ten='Mr T' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 28 ten='Mycall - Atuz' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 29 ten='Mycall Dungg' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 30 ten='Mycall Ron' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 31 ten='Ngân Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 32 ten='Ngô Tiến Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 33 ten='Nguyen Hien' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 34 ten='Nguyen Van Loc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 35 ten='Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 36 ten='Nguyễn Minh Tâm' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 37 ten='Nguyễn Ngọc Ngân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 38 ten='Nguyễn Nhật Sơn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 39 ten='Nguyễn Tấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 40 ten='Nguyễn Tấn Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 41 ten='Nguyễn Trọng Tín' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 42 ten='Nguyễn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 43 ten='Người Sau Cơn Mưa' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 44 ten='Nina Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 45 ten='Pham Van Thuan' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 46 ten='Quên Đi Quá Khứ' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 47 ten='Quốc Khải' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 48 ten='Quy' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 49 ten='Quỳnh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 50 ten='Sumi Võ' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 51 ten='Tân Châu' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 52 ten='Thang Hoang Phat' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 53 ten='Thanh Tuyền' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 54 ten='Thảo Nhi' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 55 ten='Thịnh Bc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 56 ten='Tiêu Chấn Nghĩa' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 57 ten='Tin Học Phát Triển' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 58 ten='Tin Hua' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 59 ten='Trần Phúc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 60 ten='Trần Thanh Liêm' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 61 ten='Trần Thanh Liêm' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 62 ten='Trung Gà' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 63 ten='Tuan Vo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 64 ten='Tuan Xam' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 65 ten='Út Vân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 66 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 67 ten='Điện Lạnh Trung Đức' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] LIST: dong 68 ten='Đỗ Thuý Liễu' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:36:57] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,zpsid,zpw_sek,_zlang,app.event.zalo.me)
+[2026-12-18 14:36:57] Khoi phuc: co phien luu (uid=***4538), kiem tra jr/userinfo
+[2026-12-18 14:36:55] RAM: khoi dong 13.3 MB (resident)
+[2026-12-18 14:36:55] Khoi phuc: phien con han, ten=Trần Phúc
+[2026-12-18 14:36:55] CTX: goi getServerInfo host=https://wpa.chat.zalo.me (sp_mtn=-1 bkt=-1)
+[2026-12-18 14:36:55] CTX: getServerInfo HTTP 200, 63234 byte
+[2026-12-18 14:36:55] LP: host tu getServerInfo: ctrs_new=https://ws1-ctl.chat.zalo.me chts_new=https://lp8-msg.chat.zalo.me (dang dung lp_control=https://ws1-ctl.chat.zalo.me)
+[2026-12-18 14:36:55] CTX: getServerInfo xong, ping_interval=180000 ms
+[2026-12-18 14:36:55] API: tai danh sach ban be + nhom
+[2026-12-18 14:36:55] LP: vong lp_control bat dau (host=https://ws1-ctl.chat.zalo.me, kieu=30, queue=4,5,14,17,18,19,20,603_1,603_0,604_0, timeout=15s, loi nghi 5s)
+[2026-12-18 14:36:55] WS: co 7 wsUrls: 1:ws8-msg.chat.zalo.me, 2:ws12-msg.chat.zalo.me, 3:ws3-msg.chat.zalo.me, 4:ws4-msg.chat.zalo.me, 5:ws2-msg.chat.zalo.me, 6:ws5-msg.chat.zalo.me, 7:ws1-msg.chat.zalo.me
+[2026-12-18 14:36:55] WS: thu URL 1/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws8-msg.chat.zalo.me:443 (path /?t=***5518&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 14:36:55] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.2s)
+[2026-12-18 14:36:55] API: getlg xong: 11 nhom, dang lay ten nhom
+[2026-12-18 14:36:55] WS: socket VoIP da gan co (fd=20)
+[2026-12-18 14:36:55] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-18 14:36:55] WS: gui handshake: GET /?t=***5518&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,zpsid,zpw_sek,_zlang,app.event.zalo.me])
+[2026-12-18 14:36:55] VOIP-SOCKET DATA fd=20 (appState=mo)
+[2026-12-18 14:36:55] API: getfriends xong: 58 ban
+[2026-12-18 14:36:55] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 14:36:55] LP: giai ma response data = AES-zpw_enk <cat> dau — dinh dang that cua server)
+[2026-12-18 14:36:55] LP: voip act=request ts=***9114 tuoi=301s params=co uidN=co
+[2026-12-18 14:36:55] LP: voip request CU/stale-replay (tuoi=301s >20) -> bo qua, khong ring/prejoin
+[2026-12-18 14:36:55] API: danh sach xong: 69 hoi thoai, 58 ban
+[2026-12-18 14:36:55] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 14:36:55] LP: voip act=answer ts=***9130 tuoi=285s params=co uidN=co
+[2026-12-18 14:36:55] API: dong bo xong: 69 hoi thoai (58 co avatar, 0 co tin cuoi), 58 ban
+[2026-12-18 14:36:55] LP: voip act=answer_ack ts=***9131 tuoi=284s params=co uidN=co
+[2026-12-18 14:36:55] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 14:36:55] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-18 14:36:55] LP: voip act=end_call ts=***9211 tuoi=204s params=co uidN=co
+[2026-12-18 14:36:55] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 14:36:55] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-18 14:36:55] LP: voip cancel CU/stale-replay (tuoi=204s >45) -> bo qua, khong giet cuoc dang song
+[2026-12-18 14:36:55] LP: poll #1 ok kieu=30 lastActionId=***6232 qs={14:***5405,17:***5824,18:***5824,19:***9607,20:***9607,4:***6232,5:***5405,603_0:***5405,603_1:***5405,604_0:***5405} controls=5 voip=4 khac={transfer_sync2:1}
+[2026-12-18 14:36:55] WS: listener da mo
+[2026-12-18 14:36:55] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 14:36:55] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 14:36:55] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 14:36:55] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 14:36:55] WS: ping moi 15000 ms
+[2026-12-18 14:36:55] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:55] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-18 14:36:55] API: getmg-v2 xong (ten nhom)
+[2026-12-18 14:36:55] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:55] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:55] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 1/7)
+[2026-12-18 14:36:55] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-18 14:36:55] VOIP-SOCKET drop fd=20 (rc=0, adopted con lai=0)
+[2026-12-18 14:36:55] WS: tim home shard VoIP (AUTHEN rong) — sang URL 2/7
+[2026-12-18 14:36:55] WS: thu URL 2/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws12-msg.chat.zalo.me:443 (path /?t=***5991&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 14:36:56] API: danh sach xong: 69 hoi thoai, 58 ban
+[2026-12-18 14:36:56] API: dong bo xong: 69 hoi thoai (58 co avatar, 0 co tin cuoi), 58 ban
+[2026-12-18 14:36:56] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-18 14:36:56] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-18 14:36:56] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-18 14:36:56] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 14:36:56] WS: socket VoIP da gan co (fd=20)
+[2026-12-18 14:36:56] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-18 14:36:56] WS: gui handshake: GET /?t=***5991&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,zpsid,zpw_sek,_zlang,app.event.zalo.me])
+[2026-12-18 14:36:56] VOIP-SOCKET DATA fd=20 (appState=mo)
+[2026-12-18 14:36:56] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 14:36:56] WS: listener da mo
+[2026-12-18 14:36:56] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 14:36:56] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 14:36:56] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 14:36:56] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 14:36:56] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 14:36:56] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 14:36:56] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 14:36:56] WS: ping moi 15000 ms
+[2026-12-18 14:36:56] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:56] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:56] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:56] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 2/7)
+[2026-12-18 14:36:56] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-18 14:36:56] VOIP-SOCKET drop fd=20 (rc=0, adopted con lai=0)
+[2026-12-18 14:36:56] WS: tim home shard VoIP (AUTHEN rong) — sang URL 3/7
+[2026-12-18 14:36:56] WS: thu URL 3/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***6222&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 14:36:56] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-18 14:36:56] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-18 14:36:56] POLL: dang tra ve keys=groupMsgs,lastActionIdOther,msgs,pageMsgs,clearUnreads,lastActionId,more,clearUnreadsReact
+[2026-12-18 14:36:56] CALLMSG: tin 'Cuộc gọi' cua server (thread=***7667 isMine=NO msgType=0 ts=***6289) — dich thanh xem truoc phan biet duoc
+[2026-12-18 14:36:56] CALL-UI: mo-cho noi-dung: container frame={{0, 0}, {320, 568}} superview=UIWindow window=UIWindow subviews=2 card frame={{10, 114}, {300, 340}} cardBG=UIDeviceWhiteColorSpace 1 1 ten='Người Sau Cơn Mưa' nut1='Gọi lại' frame={{20, 226}, {120, 52}} nut2='Đóng' frame={{160, 226}, {120, 52}}
+[2026-12-18 14:36:56] CALL-UI: mo-cho window-hierarchy: windows=1 keyWindow=0x1f88cd00 delegateWindow=0x1f88cd00
+[2026-12-18 14:36:56] CALL-UI: mo-cho window[0]: class=UIWindow ptr=0x1f88cd00 key=YES hidden=NO alpha=1.00 level=0 frame={{0, 0}, {320, 568}}
+[2026-12-18 14:36:56] CALL-UI: mo-cho window-hierarchy: container hidden=NO alpha=1.00 window=0x1f88cd00 window==keyWindow?YES window==delegateWindow?YES index=1/2 superview=UIWindow
+[2026-12-18 14:36:56] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 14:36:56] WS: socket VoIP da gan co (fd=20)
+[2026-12-18 14:36:56] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-18 14:36:56] WS: gui handshake: GET /?t=***6222&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,zpsid,zpw_sek,_zlang,app.event.zalo.me])
+[2026-12-18 14:36:56] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 14:36:56] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 14:36:56] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 14:36:56] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 14:36:56] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 14:36:56] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 14:36:56] WS: ping moi 15000 ms
+[2026-12-18 14:36:56] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:56] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:56] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:56] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 3/7)
+[2026-12-18 14:36:56] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-18 14:36:56] VOIP-SOCKET drop fd=20 (rc=0, adopted con lai=0)
+[2026-12-18 14:36:56] WS: tim home shard VoIP (AUTHEN rong) — sang URL 4/7
+[2026-12-18 14:36:56] WS: thu URL 4/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws4-msg.chat.zalo.me:443 (path /?t=***6481&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 14:36:56] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 14:36:56] WS: socket VoIP da gan co (fd=20)
+[2026-12-18 14:36:56] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-18 14:36:56] WS: gui handshake: GET /?t=***6481&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,zpsid,zpw_sek,_zlang,app.event.zalo.me])
+[2026-12-18 14:36:56] CALL-UI: nhac chuong play=OK
+[2026-12-18 14:36:56] CALL-UI: UI cuoc goi den DA HIEN (cho) Người Sau Cơn Mưa dang=rong nguon=CALLMSG
+[2026-12-18 14:36:56] NOTIFY: da dang (incoming-call, badge=1)
+[2026-12-18 14:36:56] CALL-UI: mo UI cuoc goi den (caller=Người Sau Cơn Mưa dang=rong nguon=CALLMSG tuoi<=5s, cho invite 10s)
+[2026-12-18 14:36:56] POLL: poll thay 1 tin (gop co loc trung theo cliMsgId/msgId)
+[2026-12-18 14:36:56] VOIP-SOCKET DATA fd=20 (appState=mo)
+[2026-12-18 14:36:56] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 14:36:56] NOTIFY: da nhan local notification (type=incoming-call, appState=0)
+[2026-12-18 14:36:56] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 14:36:56] NOTIFY: thong bao toi luc app dang mo (khong phai bam) — khong mo lai UI
+[2026-12-18 14:36:56] WS: listener da mo
+[2026-12-18 14:36:56] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 14:36:56] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 14:36:56] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 14:36:56] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 14:36:56] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 14:36:56] WS: listener da mo
+[2026-12-18 14:36:56] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 14:36:56] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 14:36:56] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 14:36:56] WS: ping moi 15000 ms
+[2026-12-18 14:36:56] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:56] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:56] CALL-UI: kiem-tra-lai 0.3s noi-dung: container frame={{0, 0}, {320, 568}} superview=UIWindow window=UIWindow subviews=2 card frame={{10, 114}, {300, 340}} cardBG=UIDeviceWhiteColorSpace 1 1 ten='Người Sau Cơn Mưa' nut1='Gọi lại' frame={{20, 226}, {120, 52}} nut2='Đóng' frame={{160, 226}, {120, 52}}
+[2026-12-18 14:36:56] CALL-UI: kiem-tra-lai 0.3s window-hierarchy: windows=1 keyWindow=0x1f88cd00 delegateWindow=0x1f88cd00
+[2026-12-18 14:36:56] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:56] CALL-UI: kiem-tra-lai 0.3s window[0]: class=UIWindow ptr=0x1f88cd00 key=YES hidden=NO alpha=1.00 level=0 frame={{0, 0}, {320, 568}}
+[2026-12-18 14:36:56] CALL-UI: kiem-tra-lai 0.3s window-hierarchy: container hidden=NO alpha=1.00 window=0x1f88cd00 window==keyWindow?YES window==delegateWindow?YES index=1/2 superview=UIWindow
+[2026-12-18 14:36:56] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 4/7)
+[2026-12-18 14:36:56] CALL-UI: render-kiem-tra: pixel sang=6325 (tong 12288) — >0 nghia la hierarchy VE DUOC ra bitmap, 0 nghia la hierarchy rong/hong
+[2026-12-18 14:36:56] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-18 14:36:56] VOIP-SOCKET drop fd=20 (rc=0, adopted con lai=0)
+[2026-12-18 14:36:56] WS: tim home shard VoIP (AUTHEN rong) — sang URL 5/7
+[2026-12-18 14:36:56] WS: thu URL 5/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws2-msg.chat.zalo.me:443 (path /?t=***6803&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 14:36:56] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 14:36:56] WS: socket VoIP da gan co (fd=20)
+[2026-12-18 14:36:56] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-18 14:36:56] WS: gui handshake: GET /?t=***6803&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,zpsid,zpw_sek,_zlang,app.event.zalo.me])
+[2026-12-18 14:36:56] VOIP-SOCKET DATA fd=20 (appState=mo)
+[2026-12-18 14:36:56] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 14:36:56] WS: listener da mo
+[2026-12-18 14:36:56] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 14:36:57] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 14:36:57] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 14:36:57] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 14:36:57] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 14:36:57] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 14:36:57] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 14:36:57] WS: ping moi 15000 ms
+[2026-12-18 14:36:57] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:57] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:57] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:57] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 5/7)
+[2026-12-18 14:36:57] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-18 14:36:57] VOIP-SOCKET drop fd=20 (rc=0, adopted con lai=0)
+[2026-12-18 14:36:57] WS: tim home shard VoIP (AUTHEN rong) — sang URL 6/7
+[2026-12-18 14:36:57] WS: thu URL 6/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws5-msg.chat.zalo.me:443 (path /?t=***7045&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 14:36:57] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-18 14:36:57] WS: socket VoIP da gan co (fd=20)
+[2026-12-18 14:36:57] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-18 14:36:57] WS: gui handshake: GET /?t=***7045&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,zpsid,zpw_sek,_zlang,app.event.zalo.me])
+[2026-12-18 14:36:57] VOIP-SOCKET DATA fd=20 (appState=mo)
+[2026-12-18 14:36:57] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 14:36:57] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 14:36:57] WS: listener da mo
+[2026-12-18 14:36:57] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 14:36:57] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 14:36:57] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 14:36:57] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 14:36:57] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 14:36:57] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 14:36:57] WS: ping moi 15000 ms
+[2026-12-18 14:36:57] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:57] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:57] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:57] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 6/7)
+[2026-12-18 14:36:57] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-18 14:36:57] VOIP-SOCKET drop fd=20 (rc=0, adopted con lai=0)
+[2026-12-18 14:36:57] WS: tim home shard VoIP (AUTHEN rong) — sang URL 7/7
+[2026-12-18 14:36:57] WS: thu URL 7/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws1-msg.chat.zalo.me:443 (path /?t=***7244&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-18 14:36:58] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 1.1s)
+[2026-12-18 14:36:58] WS: socket VoIP da gan co (fd=20)
+[2026-12-18 14:36:58] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-18 14:36:58] WS: gui handshake: GET /?t=***7244&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,zpsid,zpw_sek,_zlang,app.event.zalo.me])
+[2026-12-18 14:36:58] VOIP-SOCKET DATA fd=20 (appState=mo)
+[2026-12-18 14:36:58] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-18 14:36:58] WS: listener da mo
+[2026-12-18 14:36:58] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-18 14:36:58] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-18 14:36:58] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-18 14:36:58] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-18 14:36:58] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 14:36:58] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 14:36:58] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-18 14:36:58] WS: ping moi 15000 ms
+[2026-12-18 14:36:58] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:58] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:58] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-18 14:36:58] WS: het 1 vong tim home shard (7 shard, khong shard nao liet ke 604) — o lai shard hien tai (hanh vi 2.1.7)
+[2026-12-18 14:36:58] WS: recv v=1 cmd=610 subCmd=1
+[2026-12-18 14:36:58] WS: cmd 610 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-18 14:36:58] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-18 14:36:58] WS: pull offline cmd 603 subCmd 1 tra ve 1 control (cursor=(khong co), more=0)
+[2026-12-18 14:36:58] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-18 14:36:58] WS: recv v=1 cmd=611 subCmd=1
+[2026-12-18 14:36:58] WS: cmd 611 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-18 14:37:01] CALL-UI: bam nut phu 'Đóng' (frame={{160, 226}, {120, 52}}, pending=YES missed=NO)
+[2026-12-18 14:37:01] CALL-UI: dong UI cho (thu cong) dang=rong
+[2026-12-18 14:37:01] CALL-UI: dong UI cho (thu cong) caller=Người Sau Cơn Mưa dang=rong — chi ghi goi nho, khong hien lai man
+[2026-12-18 14:37:01] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone5-2/Z***9416.txt","sha":"0fccbfb319e2eea64df63b0c0ae807c3e1134f6a"}
+[2026-12-18 14:37:02] CHAT: mo doan thread=***7667 ten='Người Sau Cơn Mưa' (uid minh=***4538)
+[2026-12-18 14:37:02] WS: xin lich su cu (cmd 510) thread=***7667 reqId=req_4
+[2026-12-18 14:37:02] CHAT: tin 0 sender='Người Sau Cơn Mưa' (uidFrom=***7667 isMine=NO)
+[2026-12-18 14:37:02] CHAT: hien thread=***7667 ten='Người Sau Cơn Mưa' soTin=1 tinDau='Cuộc gọi'
+[2026-12-18 14:37:02] CHAT: mo hoi thoai xong sau 64ms — tong 1 tin, hien 1 tin gan nhat
+[2026-12-18 14:37:02] CHAT: avatar hien thi (co URL, tu cache, uid thu 1 trong phien chat)
+[2026-12-18 14:37:02] WS: recv v=1 cmd=510 subCmd=1
+[2026-12-18 14:37:02] WS: lich su cu 1-1: 1 tin
+[2026-12-18 14:37:02] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***7667 (dang cho: 1)
+[2026-12-18 14:37:02] CALLMSG: tin 'Cuộc gọi' cua server (thread=***7667 isMine=NO msgType=0 ts=***6289) — dich thanh xem truoc phan biet duoc
+[2026-12-18 14:37:02] Chat: lich su cu da gop: 1 tin (thread ***7667, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 0 tin khong ro thread)
+[2026-12-18 14:37:02] WS: da nhan lich su cu: 1 tin (thread ***7667)
+[2026-12-18 14:37:04] WS: recv v=1 cmd=621 subCmd=0
+[2026-12-18 14:37:04] WS: cmd 621 subCmd 0 chua xu ly — bo qua
+[2026-12-18 14:37:05] LIST: dong 0 ten='Người Sau Cơn Mưa' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 1 ten='Nhóm ***6632' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 2 ten='Nhóm ***3574' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 3 ten='Nhóm ***4999' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 4 ten='Nhóm ***6908' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 5 ten='Nhóm ***0697' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 6 ten='Nhóm ***4610' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 7 ten='Nhóm ***6950' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 8 ten='Nhóm ***4254' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 9 ten='Nhóm ***7735' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 10 ten='Nhóm ***5073' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 11 ten='Nhóm ***5777' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 12 ten='Anbv Lê Duẩn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 13 ten='Cô Ba' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 14 ten='Cường' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 15 ten='David Hiển' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 16 ten='F Store Chuyên Iphone Lock Và Quốc Tế' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 17 ten='Hai Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 18 ten='Hau Kha' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 19 ten='Hien Le' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 20 ten='Hoàng Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 21 ten='Hoàng Phúc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 22 ten='Kim Ngân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 23 ten='Kim Thoa' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 24 ten='Luân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 25 ten='Lucky' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 26 ten='Minhphung' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 27 ten='Moli Thảo Nguyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 28 ten='Mr T' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 29 ten='Mycall - Atuz' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 30 ten='Mycall Dungg' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 31 ten='Mycall Ron' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 32 ten='Ngân Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 33 ten='Ngô Tiến Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 34 ten='Nguyen Hien' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 35 ten='Nguyen Van Loc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 36 ten='Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 37 ten='Nguyễn Minh Tâm' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 38 ten='Nguyễn Ngọc Ngân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 39 ten='Nguyễn Nhật Sơn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 40 ten='Nguyễn Tấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 41 ten='Nguyễn Tấn Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 42 ten='Nguyễn Trọng Tín' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 43 ten='Nguyễn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 44 ten='Nina Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 45 ten='Pham Van Thuan' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 46 ten='Quên Đi Quá Khứ' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 47 ten='Quốc Khải' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 48 ten='Quy' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 49 ten='Quỳnh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 50 ten='Sumi Võ' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 51 ten='Tân Châu' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 52 ten='Thang Hoang Phat' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 53 ten='Thanh Tuyền' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 54 ten='Thảo Nhi' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 55 ten='Thịnh Bc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 56 ten='Tiêu Chấn Nghĩa' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 57 ten='Tin Học Phát Triển' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 58 ten='Tin Hua' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 59 ten='Trần Phúc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 60 ten='Trần Thanh Liêm' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 61 ten='Trần Thanh Liêm' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 62 ten='Trung Gà' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 63 ten='Tuan Vo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 64 ten='Tuan Xam' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 65 ten='Út Vân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:05] LIST: dong 66 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:06] LIST: dong 67 ten='Điện Lạnh Trung Đức' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:06] LIST: dong 68 ten='Đỗ Thuý Liễu' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:37:07] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-18 14:37:07] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=OK)
+[2026-12-18 14:37:07] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=(lon — chua tinh)
+[2026-12-18 14:37:07] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 14:37:07] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 14:37:07] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-18 14:37:07] AUDIO-BG: khong bat (congTac=BAT, dangGoi=khong, dangPhat=co)
+[2026-12-18 14:37:07] App xuong nen — gui log
+[2026-12-18 14:37:08] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=(lon — chua tinh)
+[2026-12-18 14:37:08] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-18 14:37:08] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-18 14:37:08] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-18 14:37:08] AUDIO-BG: khong bat (congTac=BAT, dangGoi=khong, dangPhat=co)
+[2026-12-18 14:37:08] App xuong nen — gui log
+[2026-12-18 14:37:08] App thoat — gui log
+[2026-12-18 14:39:45] Zalegacy 2.3.45 khoi dong (session Z***9585, may iPhone5,2)
+[2026-12-18 14:39:45] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-18 14:39:45] KHOI DONG: bat dau nap du lieu local
+[2026-12-18 14:39:45] DU LIEU MAY: da nap 69 hoi thoai, 58 ban (tu lan truoc)
+[2026-12-18 14:39:45] KHOI DONG: nap du lieu local xong: 69 hoi thoai, 58 ban
+[2026-12-18 14:39:45] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-18 14:39:46] KHOI DONG: da dung tab bar
+[2026-12-18 14:39:46] LIST: dong 0 ten='Người Sau Cơn Mưa' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 1 ten='Nhóm ***6632' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 2 ten='Nhóm ***3574' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 3 ten='Nhóm ***4999' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 4 ten='Nhóm ***6908' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 5 ten='Nhóm ***0697' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 6 ten='Nhóm ***4610' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 7 ten='Nhóm ***6950' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 8 ten='Nhóm ***4254' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 9 ten='Nhóm ***7735' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 10 ten='Nhóm ***5073' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 11 ten='Nhóm ***5777' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 12 ten='Anbv Lê Duẩn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 13 ten='Cô Ba' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 14 ten='Cường' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 15 ten='David Hiển' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 16 ten='F Store Chuyên Iphone Lock Và Quốc Tế' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 17 ten='Hai Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 18 ten='Hau Kha' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 19 ten='Hien Le' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 20 ten='Hoàng Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 21 ten='Hoàng Phúc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 22 ten='Kim Ngân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 23 ten='Kim Thoa' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 24 ten='Luân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 25 ten='Lucky' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 26 ten='Minhphung' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 27 ten='Moli Thảo Nguyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 28 ten='Mr T' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 29 ten='Mycall - Atuz' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 30 ten='Mycall Dungg' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 31 ten='Mycall Ron' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 32 ten='Ngân Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 33 ten='Ngô Tiến Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 34 ten='Nguyen Hien' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 35 ten='Nguyen Van Loc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 36 ten='Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 37 ten='Nguyễn Minh Tâm' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 38 ten='Nguyễn Ngọc Ngân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 39 ten='Nguyễn Nhật Sơn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 40 ten='Nguyễn Tấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 41 ten='Nguyễn Tấn Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 42 ten='Nguyễn Trọng Tín' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 43 ten='Nguyễn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 44 ten='Nina Trần' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 45 ten='Pham Van Thuan' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 46 ten='Quên Đi Quá Khứ' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 47 ten='Quốc Khải' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 48 ten='Quy' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 49 ten='Quỳnh' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 50 ten='Sumi Võ' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 51 ten='Tân Châu' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 52 ten='Thang Hoang Phat' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 53 ten='Thanh Tuyền' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 54 ten='Thảo Nhi' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 55 ten='Thịnh Bc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 56 ten='Tiêu Chấn Nghĩa' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 57 ten='Tin Học Phát Triển' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 58 ten='Tin Hua' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 59 ten='Trần Phúc' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 60 ten='Trần Thanh Liêm' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 61 ten='Trần Thanh Liêm' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 62 ten='Trung Gà' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 63 ten='Tuan Vo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 64 ten='Tuan Xam' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 65 ten='Út Vân' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 66 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 67 ten='Điện Lạnh Trung Đức' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] LIST: dong 68 ten='Đỗ Thuý Liễu' xemtruoc='<bo-xem-truoc>'
+[2026-12-18 14:39:46] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,zpsid,zpw_sek,_zlang,app.event.zalo.me)
+[2026-12-18 14:39:46] Khoi phuc: co phien luu (uid=***4538), kiem tra jr/userinfo
+[2026-12-18 14:39:46] NOTIFY: mo app — xoa badge (1)
+[2026-12-18 14:39:46] RAM: khoi dong 13.5 MB (resident)
+[2026-12-18 14:39:46] Khoi phuc: phien het han (logged=KHONG) — xoa session chet roi hien man QR
+[2026-12-18 14:39:47] QR: bat dau dang nhap (buoc 1/6: lay trang id.zalo.me)
+[2026-12-18 14:39:47] QR: buoc 1 xong, login version=***1423.
+[2026-12-18 14:39:47] QR: buoc 2 xong (logininfo HTTP 200)
+[2026-12-18 14:39:47] QR: da tao ma, het han sau 60s
