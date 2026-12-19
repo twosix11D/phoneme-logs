@@ -1,0 +1,340 @@
+[2026-12-20 00:48:31] Zalegacy 2.3.45 khoi dong (session Z***2511, may iPhone4,1)
+[2026-12-20 00:48:31] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-20 00:48:31] KHOI DONG: bat dau nap du lieu local
+[2026-12-20 00:48:31] KHOI DONG: nap du lieu local xong: 0 hoi thoai, 0 ban
+[2026-12-20 00:48:31] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-20 00:48:31] KHOI DONG: da dung tab bar
+[2026-12-20 00:48:31] SESS: mirror cookie <cat> .zalo.me: zpw_sek,__zi,zpsid (chat.zalo.me hien co: zpw_sek,__zi,zpsid,zpw_sek)
+[2026-12-20 00:48:31] Khoi phuc: co phien luu (uid=***2930), kiem tra jr/userinfo
+[2026-12-20 00:48:31] RAM: khoi dong 8.2 MB (resident)
+[2026-12-20 00:48:32] Khoi phuc: phien con han, ten=Timon
+[2026-12-20 00:48:32] CTX: goi getServerInfo host=https://wpa.chat.zalo.me (sp_mtn=-1 bkt=-1)
+[2026-12-20 00:48:32] CTX: getServerInfo HTTP 200, 64450 byte
+[2026-12-20 00:48:32] LP: host tu getServerInfo: ctrs_new=https://ws1-ctl.chat.zalo.me chts_new=https://lp8-msg.chat.zalo.me (dang dung lp_control=https://ws1-ctl.chat.zalo.me)
+[2026-12-20 00:48:32] CTX: getServerInfo xong, ping_interval=180000 ms
+[2026-12-20 00:48:32] API: tai danh sach ban be + nhom
+[2026-12-20 00:48:32] LP: vong lp_control bat dau (host=https://ws1-ctl.chat.zalo.me, kieu=30, queue=4,5,14,17,18,19,20,603_1,603_0,604_0, timeout=15s, loi nghi 5s)
+[2026-12-20 00:48:32] WS: co 7 wsUrls: 1:ws12-msg.chat.zalo.me, 2:ws4-msg.chat.zalo.me, 3:ws2-msg.chat.zalo.me, 4:ws3-msg.chat.zalo.me, 5:ws5-msg.chat.zalo.me, 6:ws1-msg.chat.zalo.me, 7:ws8-msg.chat.zalo.me
+[2026-12-20 00:48:32] WS: thu URL 1/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws12-msg.chat.zalo.me:443 (path /?t=***2468&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-20 00:48:32] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.2s)
+[2026-12-20 00:48:32] WS: socket VoIP da gan co (fd=20)
+[2026-12-20 00:48:32] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-20 00:48:32] WS: gui handshake: GET /?t=***2468&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,zpsid,zpw_sek])
+[2026-12-20 00:48:32] VOIP-SOCKET DATA fd=20 (appState=mo)
+[2026-12-20 00:48:32] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-20 00:48:32] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-20 00:48:32] WS: listener da mo
+[2026-12-20 00:48:32] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-20 00:48:32] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-20 00:48:32] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-20 00:48:32] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-20 00:48:32] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-20 00:48:32] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-20 00:48:32] WS: ping moi 15000 ms
+[2026-12-20 00:48:32] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:32] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:32] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:32] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 1/7)
+[2026-12-20 00:48:32] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-20 00:48:32] VOIP-SOCKET drop fd=20 (rc=0, adopted con lai=0)
+[2026-12-20 00:48:32] WS: tim home shard VoIP (AUTHEN rong) — sang URL 2/7
+[2026-12-20 00:48:32] WS: thu URL 2/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws4-msg.chat.zalo.me:443 (path /?t=***2867&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-20 00:48:32] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-20 00:48:32] WS: socket VoIP da gan co (fd=20)
+[2026-12-20 00:48:32] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-20 00:48:32] API: getlg xong: 43 nhom, dang lay ten nhom
+[2026-12-20 00:48:32] WS: gui handshake: GET /?t=***2867&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,zpsid,zpw_sek])
+[2026-12-20 00:48:32] VOIP-SOCKET DATA fd=20 (appState=mo)
+[2026-12-20 00:48:33] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-20 00:48:33] WS: listener da mo
+[2026-12-20 00:48:33] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-20 00:48:33] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-20 00:48:33] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-20 00:48:33] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-20 00:48:33] LP: giai ma response data = AES-zpw_enk <cat> dau — dinh dang that cua server)
+[2026-12-20 00:48:33] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-20 00:48:33] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-20 00:48:33] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-20 00:48:33] WS: ping moi 15000 ms
+[2026-12-20 00:48:33] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:33] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:33] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:33] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 2/7)
+[2026-12-20 00:48:33] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-20 00:48:33] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-20 00:48:33] VOIP-SOCKET drop fd=20 (rc=0, adopted con lai=0)
+[2026-12-20 00:48:33] API: getmg-v2 xong (ten nhom)
+[2026-12-20 00:48:33] WS: tim home shard VoIP (AUTHEN rong) — sang URL 3/7
+[2026-12-20 00:48:33] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-20 00:48:33] WS: thu URL 3/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws2-msg.chat.zalo.me:443 (path /?t=***3207&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-20 00:48:33] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.2s)
+[2026-12-20 00:48:33] WS: socket VoIP da gan co (fd=20)
+[2026-12-20 00:48:33] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-20 00:48:33] WS: gui handshake: GET /?t=***3207&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,zpsid,zpw_sek])
+[2026-12-20 00:48:33] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-20 00:48:33] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-20 00:48:33] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-20 00:48:33] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-20 00:48:33] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-20 00:48:33] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-20 00:48:33] WS: ping moi 15000 ms
+[2026-12-20 00:48:33] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:33] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:33] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:33] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 3/7)
+[2026-12-20 00:48:33] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-20 00:48:33] VOIP-SOCKET drop fd=20 (rc=0, adopted con lai=0)
+[2026-12-20 00:48:33] WS: tim home shard VoIP (AUTHEN rong) — sang URL 4/7
+[2026-12-20 00:48:33] WS: thu URL 4/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***3572&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-20 00:48:33] API: getfriends xong: 299 ban
+[2026-12-20 00:48:33] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-20 00:48:33] WS: socket VoIP da gan co (fd=20)
+[2026-12-20 00:48:33] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-20 00:48:33] WS: gui handshake: GET /?t=***3572&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,zpsid,zpw_sek])
+[2026-12-20 00:48:33] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-20 00:48:33] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-20 00:48:33] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-20 00:48:33] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-20 00:48:33] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-20 00:48:33] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-20 00:48:33] WS: ping moi 15000 ms
+[2026-12-20 00:48:33] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:33] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:33] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:33] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 4/7)
+[2026-12-20 00:48:33] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-20 00:48:33] VOIP-SOCKET drop fd=20 (rc=0, adopted con lai=0)
+[2026-12-20 00:48:33] WS: tim home shard VoIP (AUTHEN rong) — sang URL 5/7
+[2026-12-20 00:48:33] WS: thu URL 5/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws5-msg.chat.zalo.me:443 (path /?t=***3779&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-20 00:48:33] API: danh sach xong: 342 hoi thoai, 299 ban
+[2026-12-20 00:48:33] API: dong bo xong: 342 hoi thoai (299 co avatar, 0 co tin cuoi), 299 ban
+[2026-12-20 00:48:33] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-20 00:48:33] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-20 00:48:33] WS: listener da mo
+[2026-12-20 00:48:33] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-20 00:48:33] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-20 00:48:33] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-20 00:48:33] WS: listener da mo
+[2026-12-20 00:48:34] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.2s)
+[2026-12-20 00:48:34] WS: socket VoIP da gan co (fd=20)
+[2026-12-20 00:48:34] VOIP-SOCKET adopt fd=20 (stream giu mo, adopted=1)
+[2026-12-20 00:48:34] WS: gui handshake: GET /?t=***3779&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,zpsid,zpw_sek])
+[2026-12-20 00:48:34] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-20 00:48:34] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-20 00:48:34] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-20 00:48:34] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-20 00:48:34] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-20 00:48:34] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-20 00:48:34] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-20 00:48:34] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-20 00:48:34] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-20 00:48:34] WS: ping moi 15000 ms
+[2026-12-20 00:48:34] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:34] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:34] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:34] POLL: dang tra ve keys=groupMsgs,lastActionIdOther,msgs,pageMsgs,clearUnreads,lastActionId,more,clearUnreadsReact
+[2026-12-20 00:48:34] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 5/7)
+[2026-12-20 00:48:34] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-20 00:48:34] CALLMSG: tin 'Cuộc gọi' cua server (thread=***6555 isMine=NO msgType=0 ts=***4181) — dich thanh xem truoc phan biet duoc
+[2026-12-20 00:48:34] VOIP-SOCKET drop fd=20 (rc=0, adopted con lai=0)
+[2026-12-20 00:48:34] WS: tim home shard VoIP (AUTHEN rong) — sang URL 6/7
+[2026-12-20 00:48:34] CALL-UI: mo-cho noi-dung: container frame={{0, 0}, {320, 480}} superview=UIWindow window=UIWindow subviews=2 card frame={{10, 70}, {300, 340}} cardBG=UIDeviceWhiteColorSpace 1 1 ten='Co Hai' nut1='Gọi lại' frame={{20, 226}, {120, 52}} nut2='Đóng' frame={{160, 226}, {120, 52}}
+[2026-12-20 00:48:34] CALL-UI: mo-cho window-hierarchy: windows=1 keyWindow=0x210891e0 delegateWindow=0x210891e0
+[2026-12-20 00:48:34] CALL-UI: mo-cho window[0]: class=UIWindow ptr=0x210891e0 key=YES hidden=NO alpha=1.00 level=0 frame={{0, 0}, {320, 480}}
+[2026-12-20 00:48:34] CALL-UI: mo-cho window-hierarchy: container hidden=NO alpha=1.00 window=0x210891e0 window==keyWindow?YES window==delegateWindow?YES index=1/2 superview=UIWindow
+[2026-12-20 00:48:34] WS: thu URL 6/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws1-msg.chat.zalo.me:443 (path /?t=***4239&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-20 00:48:34] CALL-UI: nhac chuong play=OK
+[2026-12-20 00:48:34] CALL-UI: UI cuoc goi den DA HIEN (cho) Co Hai dang=rong nguon=CALLMSG
+[2026-12-20 00:48:34] NOTIFY: da dang (incoming-call, badge=1)
+[2026-12-20 00:48:34] CALL-UI: mo UI cuoc goi den (caller=Co Hai dang=rong nguon=CALLMSG tuoi<=5s, cho invite 10s)
+[2026-12-20 00:48:34] CALLMSG: tin 'Cuộc gọi' cua server (thread=***1127 isMine=NO msgType=0 ts=***4182) — dich thanh xem truoc phan biet duoc
+[2026-12-20 00:48:34] CALL-UI: UI cho dang mo cho cuoc khac (caller=Co Hai dang=rong) — cho tin hieu moi thay the
+[2026-12-20 00:48:34] CALL-UI: mo-cho noi-dung: container frame={{0, 0}, {320, 480}} superview=UIWindow window=UIWindow subviews=2 card frame={{10, 70}, {300, 340}} cardBG=UIDeviceWhiteColorSpace 1 1 ten='Lien Dinh' nut1='Gọi lại' frame={{20, 226}, {120, 52}} nut2='Đóng' frame={{160, 226}, {120, 52}}
+[2026-12-20 00:48:34] CALL-UI: mo-cho window-hierarchy: windows=1 keyWindow=0x210891e0 delegateWindow=0x210891e0
+[2026-12-20 00:48:34] CALL-UI: mo-cho window[0]: class=UIWindow ptr=0x210891e0 key=YES hidden=NO alpha=1.00 level=0 frame={{0, 0}, {320, 480}}
+[2026-12-20 00:48:34] CALL-UI: mo-cho window-hierarchy: container hidden=NO alpha=1.00 window=0x210891e0 window==keyWindow?YES window==delegateWindow?YES index=1/2 superview=UIWindow
+[2026-12-20 00:48:34] CALL-UI: nhac chuong play=OK
+[2026-12-20 00:48:34] CALL-UI: UI cuoc goi den DA HIEN (cho) Lien Dinh dang=rong nguon=CALLMSG
+[2026-12-20 00:48:34] NOTIFY: da dang (incoming-call, badge=2)
+[2026-12-20 00:48:34] CALL-UI: mo UI cuoc goi den (caller=Lien Dinh dang=rong nguon=CALLMSG tuoi<=5s, cho invite 10s)
+[2026-12-20 00:48:34] API: getMiniProfiles tra cuu 2 uid la
+[2026-12-20 00:48:34] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.5s)
+[2026-12-20 00:48:34] WS: socket VoIP da gan co (fd=24)
+[2026-12-20 00:48:34] VOIP-SOCKET adopt fd=24 (stream giu mo, adopted=1)
+[2026-12-20 00:48:34] WS: gui handshake: GET /?t=***4239&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,zpsid,zpw_sek])
+[2026-12-20 00:48:34] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-20 00:48:34] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-20 00:48:34] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-20 00:48:34] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-20 00:48:34] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-20 00:48:34] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-20 00:48:34] WS: ping moi 15000 ms
+[2026-12-20 00:48:34] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:34] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:34] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:34] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 6/7)
+[2026-12-20 00:48:34] LP: giu vong lp_control chay qua xoay WS (dang poll #3) — chi dung khi stop/logout
+[2026-12-20 00:48:34] VOIP-SOCKET drop fd=24 (rc=0, adopted con lai=0)
+[2026-12-20 00:48:34] WS: tim home shard VoIP (AUTHEN rong) — sang URL 7/7
+[2026-12-20 00:48:34] WS: thu URL 7/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws8-msg.chat.zalo.me:443 (path /?t=***4910&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-20 00:48:35] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-20 00:48:35] WS: socket VoIP da gan co (fd=37)
+[2026-12-20 00:48:35] VOIP-SOCKET adopt fd=37 (stream giu mo, adopted=1)
+[2026-12-20 00:48:35] WS: gui handshake: GET /?t=***4910&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,zpsid,zpw_sek])
+[2026-12-20 00:48:35] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-20 00:48:35] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-20 00:48:35] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-20 00:48:35] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-20 00:48:35] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-20 00:48:35] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-20 00:48:35] WS: ping moi 15000 ms
+[2026-12-20 00:48:35] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:35] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:35] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:35] WS: het 1 vong tim home shard (7 shard, khong shard nao liet ke 604) — o lai shard hien tai (hanh vi 2.1.7)
+[2026-12-20 00:48:35] WS: recv v=1 cmd=610 subCmd=1
+[2026-12-20 00:48:35] WS: cmd 610 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-20 00:48:35] WS: recv v=1 cmd=611 subCmd=1
+[2026-12-20 00:48:35] WS: cmd 611 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-20 00:48:35] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-20 00:48:35] WS: pull offline cmd 603 subCmd 1 tra ve 50 control (cursor=(khong co), more=1)
+[2026-12-20 00:48:35] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] POLL: poll thay 38 tin (gop co loc trung theo cliMsgId/msgId)
+[2026-12-20 00:48:35] VOIP-SOCKET DATA fd=37 (appState=mo)
+[2026-12-20 00:48:35] WS: listener da mo
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: listener da mo
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-20 00:48:35] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-20 00:48:35] WS: listener da mo
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=emoji_status act=add dang=rong keys=data,act_type,act
+[2026-12-20 00:48:35] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-20 00:48:35] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=mute act=unset dang=rong keys=data,act_type,act
+[2026-12-20 00:48:35] CALLMSG: tin 'Cuộc gọi' cua server (thread=***6555 isMine=NO msgType=0 ts=***5453) — dich thanh xem truoc phan biet duoc
+[2026-12-20 00:48:35] CALL-UI: UI cho dang mo cho cuoc khac (caller=Lien Dinh dang=rong) — cho tin hieu moi thay the
+[2026-12-20 00:48:35] WS: control act_type=mute act=unset dang=rong keys=data,act_type,act
+[2026-12-20 00:48:35] MISSED-CALL: bo qua (trung caller=***6555 trong 120s)
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] CALLMSG: tin 'Cuộc gọi' cua server (thread=***1127 isMine=NO msgType=0 ts=***5453) — dich thanh xem truoc phan biet duoc
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] CALL-UI: bo qua (UI cho dang mo cho cung cuoc goi dang=rong)
+[2026-12-20 00:48:35] WS: control act_type=mute act=unset dang=rong keys=data,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=reject_remind dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=reject_remind dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=fr act=remove dang=rong keys=act_type,data,ts,act
+[2026-12-20 00:48:35] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:35] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-20 00:48:35] WS: pull offline cmd 603 subCmd 1 tra ve 50 control (cursor=(khong co), more=1)
+[2026-12-20 00:48:35] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=emoji_status act=add dang=rong keys=data,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=mute act=unset dang=rong keys=data,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=mute act=unset dang=rong keys=data,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=mute act=unset dang=rong keys=data,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=reject_remind dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=reject_remind dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:35] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:35] WS: control act_type=fr act=remove dang=rong keys=act_type,data,ts,act
+[2026-12-20 00:48:35] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 00:48:36] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-20 00:48:36] WS: pull offline cmd 603 subCmd 1 tra ve 50 control (cursor=(khong co), more=1)
+[2026-12-20 00:48:36] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-20 00:48:36] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:36] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:36] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:36] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:36] POLL: poll thay 38 tin (gop co loc trung theo cliMsgId/msgId)
+[2026-12-20 00:48:36] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:36] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:36] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:36] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:36] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:36] WS: control act_type=emoji_status act=add dang=rong keys=data,act_type,act
+[2026-12-20 00:48:36] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:36] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-20 00:48:36] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:36] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:36] WS: control act_type=group act=remind_topic dang=rong keys=act,data,act_type
+[2026-12-20 00:48:36] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
