@@ -1,0 +1,2498 @@
+[2026-12-20 23:19:36] Zalegacy 2.3.45 khoi dong (session Z***3576, may iPhone4,1)
+[2026-12-20 23:19:36] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-20 23:19:36] KHOI DONG: bat dau nap du lieu local
+[2026-12-20 23:19:36] KHOI DONG: nap du lieu local xong: 0 hoi thoai, 0 ban
+[2026-12-20 23:19:36] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-20 23:19:36] KHOI DONG: da dung tab bar
+[2026-12-20 23:19:36] Khoi phuc: khong co phien luu, hien man QR
+[2026-12-20 23:19:36] QR: bat dau dang nhap (buoc 1/6: lay trang id.zalo.me)
+[2026-12-20 23:19:37] RAM: khoi dong 8.7 MB (resident)
+[2026-12-20 23:19:37] QR: buoc 1 xong, login version=***1423.
+[2026-12-20 23:19:37] QR: buoc 2 xong (logininfo HTTP 200)
+[2026-12-20 23:19:37] QR: da tao ma, het han sau 60s
+[2026-12-20 23:19:41] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone4-1/Z***3576.txt","sha":"b34557d265ee***9187ea4975116d6ddb07de"}
+[2026-12-20 23:19:57] QR: buoc 4 raw: {"error_code":8,"error_message":"Thành công","data":null}
+[2026-12-20 23:19:57] QR: buoc 4 tra 8 (chua quet / server ban) — goi lai cho quet (lan 1)
+[2026-12-20 23:19:58] QR: doi luong dang nhap sang pc
+[2026-12-20 23:19:58] QR: da huy dang nhap
+[2026-12-20 23:19:58] QR-PC: bat dau dang nhap kieu PC (wpa.zaloapp.com reqqr, computer_name=iPhone)
+[2026-12-20 23:19:58] QR-PC: goi reqqr (the he 1, dang plain)
+[2026-12-20 23:19:58] QR-PC: da co ma (token <cat>, timeout=180s, dang plain)
+[2026-12-20 23:20:20] QR-PC: da quet (ten=Lê Dũng) — cho bam Xac nhan tren dien thoai
+[2026-12-20 23:20:22] QR-PC: xac nhan xong (zpw_sek <cat> cookie, cookie <cat> zpw_sek)
+[2026-12-20 23:20:22] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-20 23:20:22] QR-PC: giu imei <cat> dung o reqqr (khong tao moi)
+[2026-12-20 23:20:22] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-20 23:20:22] CTX: goi getServerInfo host=https://wpa.zaloapp.com (sp_mtn=-1 bkt=-1)
+[2026-12-20 23:20:22] CTX: getServerInfo HTTP 200, 64274 byte
+[2026-12-20 23:20:22] LP: host tu getServerInfo: ctrs_new=https://p4-ctl-chat.zaloapp.com chts_new=https://p4-msg-chat.zaloapp.com (dang dung lp_control=https://p4-ctl-chat.zaloapp.com)
+[2026-12-20 23:20:22] CTX: getServerInfo truoc phien xong, dr_config sp_mtn=1 bkt=81
+[2026-12-20 23:20:22] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: zpw_sek(.zaloapp.com))
+[2026-12-20 23:20:22] CTX: getLoginInfo HTTP 200, 36560 byte
+[2026-12-20 23:20:22] LP: host tu getLoginInfo: ctrs_new=https://p5-ctl-chat.zaloapp.com chts_new=https://p5-msg-chat.zaloapp.com fallback_LP=https://hws.chat.zalo.me
+[2026-12-20 23:20:22] CTX: getLoginInfo xong: uid=***5822 secretKey=co serviceMap=co wsUrls=7
+[2026-12-20 23:20:22] CTX: goi getServerInfo host=https://wpa.zaloapp.com (sp_mtn=1 bkt=81)
+[2026-12-20 23:20:23] CTX: getServerInfo HTTP 200, 64276 byte
+[2026-12-20 23:20:23] LP: host tu getServerInfo: ctrs_new=https://p5-ctl-chat.zaloapp.com chts_new=https://p5-msg-chat.zaloapp.com (dang dung lp_control=https://p5-ctl-chat.zaloapp.com)
+[2026-12-20 23:20:23] CTX: getServerInfo xong, ping_interval=180000 ms
+[2026-12-20 23:20:23] QR: context xong (secretKey/serviceMap/wsUrls co du)
+[2026-12-20 23:20:23] Dang nhap xong: ten=Lê Dũng — vao man chinh ngay (WS mo sau)
+[2026-12-20 23:20:23] Khoi phuc: da luu phien sau QR (uid=***5822, context du)
+[2026-12-20 23:20:23] MAN CHINH: dang dong man dang nhap
+[2026-12-20 23:20:23] API: tai danh sach ban be + nhom
+[2026-12-20 23:20:23] LP: vong lp_control bat dau (host=https://p5-ctl-chat.zaloapp.com, kieu=30, queue=4,5,14,17,18,19,20,603_1,603_0,604_0, timeout=15s, loi nghi 5s)
+[2026-12-20 23:20:23] WS: co 7 wsUrls: 1:ws12-msg.chat.zalo.me, 2:ws1-msg.chat.zalo.me, 3:ws4-msg.chat.zalo.me, 4:ws3-msg.chat.zalo.me, 5:ws2-msg.chat.zalo.me, 6:ws8-msg.chat.zalo.me, 7:ws5-msg.chat.zalo.me
+[2026-12-20 23:20:23] WS: thu URL 1/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws12-msg.chat.zalo.me:443 (path /?t=***3128&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-20 23:20:23] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-20 23:20:23] WS: socket VoIP da gan co (fd=24)
+[2026-12-20 23:20:23] VOIP-SOCKET adopt fd=24 (stream giu mo, adopted=1)
+[2026-12-20 23:20:23] WS: gui handshake: GET /?t=***3128&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,_zlang])
+[2026-12-20 23:20:23] VOIP-SOCKET DATA fd=24 (appState=mo)
+[2026-12-20 23:20:23] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-20 23:20:23] WS: listener da mo
+[2026-12-20 23:20:23] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-20 23:20:23] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-20 23:20:23] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-20 23:20:23] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-20 23:20:23] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-20 23:20:23] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-20 23:20:23] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-20 23:20:23] WS: ping moi 15000 ms
+[2026-12-20 23:20:23] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:23] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:23] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:23] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 1/7)
+[2026-12-20 23:20:23] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-20 23:20:23] VOIP-SOCKET drop fd=24 (rc=0, adopted con lai=0)
+[2026-12-20 23:20:23] API: getfriends xong: 26 ban
+[2026-12-20 23:20:23] WS: tim home shard VoIP (AUTHEN rong) — sang URL 2/7
+[2026-12-20 23:20:23] MAN CHINH: da mo (dismiss xong)
+[2026-12-20 23:20:23] API: tai danh sach ban be + nhom
+[2026-12-20 23:20:23] WS: thu URL 2/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws1-msg.chat.zalo.me:443 (path /?t=***3581&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-20 23:20:23] API: getlg xong: 21 nhom, dang lay ten nhom
+[2026-12-20 23:20:23] LP: giai ma response data = AES-zpw_enk <cat> dau — dinh dang that cua server)
+[2026-12-20 23:20:23] API: getfriends xong: 26 ban
+[2026-12-20 23:20:23] API: getlg xong: 21 nhom, dang lay ten nhom
+[2026-12-20 23:20:23] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-20 23:20:23] WS: socket VoIP da gan co (fd=24)
+[2026-12-20 23:20:23] VOIP-SOCKET adopt fd=24 (stream giu mo, adopted=1)
+[2026-12-20 23:20:23] WS: gui handshake: GET /?t=***3581&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,_zlang])
+[2026-12-20 23:20:23] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-20 23:20:23] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-20 23:20:23] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-20 23:20:23] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-20 23:20:23] API: getmg-v2 xong (ten nhom)
+[2026-12-20 23:20:23] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-20 23:20:23] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-20 23:20:23] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-20 23:20:23] API: danh sach xong: 47 hoi thoai, 26 ban
+[2026-12-20 23:20:23] WS: ping moi 15000 ms
+[2026-12-20 23:20:23] API: dong bo xong: 47 hoi thoai (26 co avatar, 0 co tin cuoi), 26 ban
+[2026-12-20 23:20:23] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:23] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-20 23:20:23] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-20 23:20:23] VOIP-SOCKET DATA fd=24 (appState=mo)
+[2026-12-20 23:20:23] WS: listener da mo
+[2026-12-20 23:20:23] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-20 23:20:23] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-20 23:20:23] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:24] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:24] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 2/7)
+[2026-12-20 23:20:24] LP: giu vong lp_control chay qua xoay WS (dang poll #1) — chi dung khi stop/logout
+[2026-12-20 23:20:24] VOIP-SOCKET drop fd=24 (rc=0, adopted con lai=0)
+[2026-12-20 23:20:24] WS: tim home shard VoIP (AUTHEN rong) — sang URL 3/7
+[2026-12-20 23:20:24] API: getmg-v2 khong co mang nhom (keys: gridInfoMap,removedsGroup,unchangedsGroup) — giu ten mac dinh
+[2026-12-20 23:20:24] WS: thu URL 3/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws4-msg.chat.zalo.me:443 (path /?t=***4049&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-20 23:20:24] API: getmg-v2 xong (ten nhom)
+[2026-12-20 23:20:24] API: danh sach xong: 47 hoi thoai, 26 ban
+[2026-12-20 23:20:24] API: dong bo xong: 47 hoi thoai (26 co avatar, 0 co tin cuoi), 26 ban
+[2026-12-20 23:20:24] API: ten hoi thoai: 0 van chua co ten that (chi hien ID... rut gon)
+[2026-12-20 23:20:24] Avatar: tai 0 anh, loi 0 (tu dia: 0)
+[2026-12-20 23:20:24] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.2s)
+[2026-12-20 23:20:24] POLL: bat polling tam get-last-msgs (10s/lan, chi khi WS chet)
+[2026-12-20 23:20:24] WS: socket VoIP da gan co (fd=24)
+[2026-12-20 23:20:24] VOIP-SOCKET adopt fd=24 (stream giu mo, adopted=1)
+[2026-12-20 23:20:24] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-20 23:20:24] WS: gui handshake: GET /?t=***4049&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,_zlang])
+[2026-12-20 23:20:24] VOIP-SOCKET DATA fd=24 (appState=mo)
+[2026-12-20 23:20:24] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-20 23:20:24] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-20 23:20:24] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-20 23:20:24] WS: listener da mo
+[2026-12-20 23:20:24] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-20 23:20:24] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-20 23:20:24] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-20 23:20:24] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-20 23:20:24] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-20 23:20:24] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-20 23:20:24] WS: ping moi 15000 ms
+[2026-12-20 23:20:24] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:24] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:24] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:24] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 3/7)
+[2026-12-20 23:20:24] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-20 23:20:24] VOIP-SOCKET drop fd=24 (rc=0, adopted con lai=0)
+[2026-12-20 23:20:24] WS: tim home shard VoIP (AUTHEN rong) — sang URL 4/7
+[2026-12-20 23:20:24] WS: thu URL 4/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws3-msg.chat.zalo.me:443 (path /?t=***4430&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-20 23:20:24] POLL: dang tra ve keys=groupMsgs,lastActionIdOther,msgs,pageMsgs,clearUnreads,lastActionId,more,clearUnreadsReact
+[2026-12-20 23:20:24] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-20 23:20:24] WS: socket VoIP da gan co (fd=24)
+[2026-12-20 23:20:24] VOIP-SOCKET adopt fd=24 (stream giu mo, adopted=1)
+[2026-12-20 23:20:24] WS: gui handshake: GET /?t=***4430&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,_zlang])
+[2026-12-20 23:20:24] VOIP-SOCKET DATA fd=24 (appState=mo)
+[2026-12-20 23:20:24] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-20 23:20:24] WS: listener da mo
+[2026-12-20 23:20:24] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-20 23:20:24] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-20 23:20:24] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-20 23:20:24] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-20 23:20:24] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-20 23:20:24] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-20 23:20:24] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-20 23:20:24] WS: ping moi 15000 ms
+[2026-12-20 23:20:24] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:24] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:24] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:24] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 4/7)
+[2026-12-20 23:20:24] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-20 23:20:24] VOIP-SOCKET drop fd=24 (rc=0, adopted con lai=0)
+[2026-12-20 23:20:24] WS: tim home shard VoIP (AUTHEN rong) — sang URL 5/7
+[2026-12-20 23:20:24] WS: thu URL 5/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws2-msg.chat.zalo.me:443 (path /?t=***4675&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-20 23:20:24] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-20 23:20:24] WS: socket VoIP da gan co (fd=24)
+[2026-12-20 23:20:24] VOIP-SOCKET adopt fd=24 (stream giu mo, adopted=1)
+[2026-12-20 23:20:24] WS: gui handshake: GET /?t=***4675&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,_zlang])
+[2026-12-20 23:20:24] VOIP-SOCKET DATA fd=24 (appState=mo)
+[2026-12-20 23:20:24] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-20 23:20:24] WS: listener da mo
+[2026-12-20 23:20:24] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-20 23:20:24] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-20 23:20:24] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-20 23:20:24] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-20 23:20:24] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-20 23:20:24] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-20 23:20:24] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-20 23:20:24] WS: ping moi 15000 ms
+[2026-12-20 23:20:24] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:24] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:24] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:24] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 5/7)
+[2026-12-20 23:20:24] LP: giu vong lp_control chay qua xoay WS (dang poll #2) — chi dung khi stop/logout
+[2026-12-20 23:20:24] VOIP-SOCKET drop fd=24 (rc=0, adopted con lai=0)
+[2026-12-20 23:20:24] WS: tim home shard VoIP (AUTHEN rong) — sang URL 6/7
+[2026-12-20 23:20:24] WS: thu URL 6/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws8-msg.chat.zalo.me:443 (path /?t=***4905&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-20 23:20:25] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-20 23:20:25] WS: socket VoIP da gan co (fd=24)
+[2026-12-20 23:20:25] VOIP-SOCKET adopt fd=24 (stream giu mo, adopted=1)
+[2026-12-20 23:20:25] WS: gui handshake: GET /?t=***4905&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,_zlang])
+[2026-12-20 23:20:25] VOIP-SOCKET DATA fd=24 (appState=mo)
+[2026-12-20 23:20:25] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-20 23:20:25] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-20 23:20:25] WS: listener da mo
+[2026-12-20 23:20:25] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-20 23:20:25] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-20 23:20:25] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-20 23:20:25] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-20 23:20:25] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-20 23:20:25] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-20 23:20:25] WS: ping moi 15000 ms
+[2026-12-20 23:20:25] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:25] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:25] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:25] WS: shard nay khong liet ke queue VoIP (604) — xoay tim home shard (thu 6/7)
+[2026-12-20 23:20:25] LP: giu vong lp_control chay qua xoay WS (dang poll #3) — chi dung khi stop/logout
+[2026-12-20 23:20:25] VOIP-SOCKET drop fd=24 (rc=0, adopted con lai=0)
+[2026-12-20 23:20:25] WS: tim home shard VoIP (AUTHEN rong) — sang URL 7/7
+[2026-12-20 23:20:25] WS: thu URL 7/7 (vong 1/3, luot 1, OpenSSL — khong kiem tra chain) wss://ws5-msg.chat.zalo.me:443 (path /?t=***5178&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-20 23:20:25] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-20 23:20:25] WS: socket VoIP da gan co (fd=24)
+[2026-12-20 23:20:25] VOIP-SOCKET adopt fd=24 (stream giu mo, adopted=1)
+[2026-12-20 23:20:25] WS: gui handshake: GET /?t=***5178&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,_zlang])
+[2026-12-20 23:20:25] VOIP-SOCKET DATA fd=24 (appState=mo)
+[2026-12-20 23:20:25] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-20 23:20:25] WS: listener da mo
+[2026-12-20 23:20:25] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-20 23:20:25] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-20 23:20:25] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-20 23:20:25] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-20 23:20:25] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-20 23:20:25] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-20 23:20:25] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-20 23:20:25] WS: ping moi 15000 ms
+[2026-12-20 23:20:25] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:25] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:25] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-20 23:20:25] WS: het 1 vong tim home shard (7 shard, khong shard nao liet ke 604) — o lai shard hien tai (hanh vi 2.1.7)
+[2026-12-20 23:20:25] WS: recv v=1 cmd=610 subCmd=1
+[2026-12-20 23:20:25] WS: cmd 610 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-20 23:20:25] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-20 23:20:25] WS: pull offline cmd 603 subCmd 1 tra ve 2 control (cursor=(khong co), more=0)
+[2026-12-20 23:20:25] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-20 23:20:25] WS: control act_type=transfer_msg act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-20 23:20:25] WS: recv v=1 cmd=611 subCmd=1
+[2026-12-20 23:20:25] WS: cmd 611 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-20 23:20:30] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-20 23:20:31] WS: recv v=1 cmd=621 subCmd=0
+[2026-12-20 23:20:31] WS: cmd 621 subCmd 0 chua xu ly — bo qua
+[2026-12-20 23:20:32] Chat: mo hoi thoai ***5050 (ban) — tu Danh ba
+[2026-12-20 23:20:32] CHAT: mo doan thread=***5050 ten='Bảo Khang' (uid minh=***5822)
+[2026-12-20 23:20:32] CHAT: hien thread=***5050 ten='Bảo Khang' soTin=0 tinDau=''
+[2026-12-20 23:20:32] WS: xin lich su cu (cmd 510) thread=***5050 reqId=req_4
+[2026-12-20 23:20:32] CHAT: mo hoi thoai xong sau 67ms — tong 0 tin, hien 0 tin gan nhat
+[2026-12-20 23:20:32] WS: recv v=1 cmd=510 subCmd=1
+[2026-12-20 23:20:32] WS: lich su cu 1-1: 0 tin
+[2026-12-20 23:20:32] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***5050 (dang cho: 1)
+[2026-12-20 23:20:32] Chat: lich su cu da gop: 0 tin (thread ***5050, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 0 tin khong ro thread)
+[2026-12-20 23:20:32] WS: da nhan lich su cu: 0 tin (thread ***5050)
+[2026-12-20 23:20:40] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-20 23:20:42] LIST: dong 0 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 1 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 2 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 3 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 4 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 5 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 6 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 7 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 8 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 9 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 10 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 11 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 12 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 13 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 14 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 15 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 16 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 17 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 18 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 19 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 20 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 21 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 22 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 23 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 24 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 25 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 26 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 27 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 28 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 29 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 30 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 31 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 32 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 33 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 34 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 35 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 36 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 37 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 38 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 39 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 40 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 41 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 42 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 43 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 44 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 45 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:42] LIST: dong 46 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:20:48] CHAT: mo doan thread=***6742 ten='Nhóm ***6742' (uid minh=***5822)
+[2026-12-20 23:20:48] CHAT: hien thread=***6742 ten='Nhóm ***6742' soTin=0 tinDau=''
+[2026-12-20 23:20:48] WS: xin lich su cu (cmd 511) thread=***6742 reqId=req_6
+[2026-12-20 23:20:48] CHAT: mo hoi thoai xong sau 60ms — tong 0 tin, hien 0 tin gan nhat
+[2026-12-20 23:20:48] WS: recv v=1 cmd=511 subCmd=1
+[2026-12-20 23:20:48] WS: lich su cu nhom: 0 tin
+[2026-12-20 23:20:48] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***6742 (dang cho: 1)
+[2026-12-20 23:20:48] Chat: lich su cu da gop: 0 tin (thread ***6742, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 0 tin khong ro thread)
+[2026-12-20 23:20:48] WS: da nhan lich su cu: 0 tin (thread ***6742)
+[2026-12-20 23:20:52] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-20 23:20:55] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-20 23:20:55] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-20 23:20:55] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-20 23:20:55] AUDIO-BG: kich hoat audio session loi: The operation couldn’t be completed. (OSStatus error ***1140.) [OSStatus ***1140]
+[2026-12-20 23:20:55] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-20 23:20:55] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=9.8s
+[2026-12-20 23:20:55] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-20 23:20:55] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-20 23:20:55] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-20 23:20:55] AUDIO-BG: kich hoat audio session loi: The operation couldn’t be completed. (OSStatus error ***1140.) [OSStatus ***1140]
+[2026-12-20 23:20:55] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-20 23:20:55] App xuong nen — gui log
+[2026-12-20 23:21:06] AUDIO-BG: giu nguyen (khong phat)
+[2026-12-20 23:21:08] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-20 23:21:10] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone4-1/Z***3576.txt","sha":"74b1b090cd5d2df8c8ea90c72b3f921a227de751"}
+[2026-12-20 23:21:25] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-20 23:21:25] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-20 23:21:37] LP: poll #58 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:21:47] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-20 23:21:48] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-20 23:21:48] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-20 23:21:48] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=9.9s
+[2026-12-20 23:21:48] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-20 23:21:48] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-20 23:21:48] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-20 23:21:49] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-20 23:21:49] App xuong nen — gui log
+[2026-12-20 23:23:00] WS: recv v=1 cmd=612 subCmd=0
+[2026-12-20 23:23:00] WS: cmd 612 subCmd 0 chua xu ly — bo qua
+[2026-12-20 23:23:00] LP: poll #59 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:23:00] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-20 23:23:00] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-20 23:23:04] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone4-1/Z***3576.txt","sha":"***0994e9a25fdae4225d80b40d9f9e6b4"}
+[2026-12-20 23:23:10] WS: recv v=1 cmd=521 subCmd=0
+[2026-12-20 23:23:10] Nhan tin: 1 tin nhom (cmd 521)
+[2026-12-20 23:23:10] LP: loi mang poll #61 kieu=30 (Không thể tìm thấy máy chủ có tên máy chủ được chỉ định.) — nghi 5s
+[2026-12-20 23:23:10] NOTIFY: da dang (new-message, badge=1)
+[2026-12-20 23:24:21] LP: poll #62 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:24:21] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-20 23:24:21] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-20 23:24:21] AUDIO-BG: giu nguyen (khong phat)
+[2026-12-20 23:24:21] NOTIFY: mo app — xoa badge (1)
+[2026-12-20 23:24:23] Chat: mo hoi thoai ***3088 (nhom) — tu Danh ba
+[2026-12-20 23:24:23] CHAT: mo doan thread=***3088 ten='Nhóm ***3088' (uid minh=***5822)
+[2026-12-20 23:24:23] WS: xin lich su cu (cmd 511) thread=***3088 reqId=req_10
+[2026-12-20 23:24:23] WS: recv v=1 cmd=511 subCmd=1
+[2026-12-20 23:24:23] WS: lich su cu nhom: 1 tin
+[2026-12-20 23:24:23] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***3088 (dang cho: 1)
+[2026-12-20 23:24:24] CHAT: tin 0 sender='Nhóm ***3088' (uidFrom=***3088 isMine=NO)
+[2026-12-20 23:24:24] CHAT: hien thread=***3088 ten='Nhóm ***3088' soTin=1 tinDau='Sim đẹp đầu cổ 09x mới 1'
+[2026-12-20 23:24:24] CHAT: mo hoi thoai xong sau 494ms — tong 1 tin, hien 1 tin gan nhat
+[2026-12-20 23:24:24] Chat: lich su cu da gop: 1 tin (thread ***3088, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 1 tin khong ro thread)
+[2026-12-20 23:24:24] WS: da nhan lich su cu: 1 tin (thread ***3088)
+[2026-12-20 23:24:32] RAM: sau khi cuon chat 25.5 MB (resident)
+[2026-12-20 23:24:36] LP: poll #63 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:24:40] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-20 23:24:40] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-20 23:24:51] LP: poll #64 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:24:59] RAM: sau khi cuon chat 24.8 MB (resident)
+[2026-12-20 23:25:06] LP: poll #65 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:25:10] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-20 23:25:10] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-20 23:25:14] RAM: sau khi cuon chat 24.7 MB (resident)
+[2026-12-20 23:25:21] LP: poll #66 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:25:36] LP: poll #67 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:25:40] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-20 23:25:40] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-20 23:25:51] LP: poll #68 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:25:58] RAM: sau khi cuon chat 24.8 MB (resident)
+[2026-12-20 23:26:06] LP: poll #69 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:26:10] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-20 23:26:10] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-20 23:26:13] RAM: sau khi cuon chat 24.7 MB (resident)
+[2026-12-20 23:26:14] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-20 23:26:15] Chat: mo hoi thoai ***4974 (nhom) — tu Danh ba
+[2026-12-20 23:26:15] CHAT: mo doan thread=***4974 ten='Nhóm ***4974' (uid minh=***5822)
+[2026-12-20 23:26:15] CHAT: hien thread=***4974 ten='Nhóm ***4974' soTin=0 tinDau=''
+[2026-12-20 23:26:15] WS: xin lich su cu (cmd 511) thread=***4974 reqId=req_15
+[2026-12-20 23:26:15] CHAT: mo hoi thoai xong sau 54ms — tong 0 tin, hien 0 tin gan nhat
+[2026-12-20 23:26:15] WS: recv v=1 cmd=511 subCmd=1
+[2026-12-20 23:26:15] WS: lich su cu nhom: 1 tin
+[2026-12-20 23:26:15] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***4974 (dang cho: 1)
+[2026-12-20 23:26:15] Chat: lich su cu da gop: 0 tin (thread ***4974, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 1 tin khong ro thread)
+[2026-12-20 23:26:15] WS: da nhan lich su cu: 1 tin (thread ***4974)
+[2026-12-20 23:26:16] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-20 23:26:19] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-20 23:26:19] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=OK)
+[2026-12-20 23:26:19] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=(lon — chua tinh)
+[2026-12-20 23:26:19] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-20 23:26:19] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-20 23:26:19] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-20 23:26:19] AUDIO-BG: khong bat (congTac=BAT, dangGoi=khong, dangPhat=co)
+[2026-12-20 23:26:19] App xuong nen — gui log
+[2026-12-20 23:26:21] LP: poll #70 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:26:23] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone4-1/Z***3576.txt","sha":"a7341f85cd7ef33c5558fd3462bb6405d183356f"}
+[2026-12-20 23:26:36] LP: poll #71 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:26:40] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-20 23:26:40] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-20 23:26:51] LP: poll #72 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:27:06] LP: poll #73 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:27:10] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-20 23:27:10] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-20 23:27:21] LP: poll #74 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:27:36] LP: poll #75 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:27:40] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-20 23:27:40] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-20 23:27:51] LP: poll #76 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:28:06] LP: poll #77 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:28:10] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-20 23:28:10] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-20 23:28:21] LP: poll #78 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-20 23:28:26] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=(lon — chua tinh)
+[2026-12-20 23:28:26] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-20 23:28:26] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-20 23:28:26] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-20 23:28:26] AUDIO-BG: khong bat (congTac=BAT, dangGoi=khong, dangPhat=co)
+[2026-12-20 23:28:26] App xuong nen — gui log
+[2026-12-20 23:28:26] App thoat — gui log
+[2026-12-20 23:28:36] Zalegacy 2.3.45 khoi dong (session Z***4116, may iPhone4,1)
+[2026-12-20 23:28:36] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-20 23:28:36] KHOI DONG: bat dau nap du lieu local
+[2026-12-20 23:28:36] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-20 23:28:36] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-20 23:28:36] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-20 23:28:36] KHOI DONG: da dung tab bar
+[2026-12-20 23:28:36] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-20 23:28:36] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:36] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-20 23:28:36] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-20 23:28:36] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-20 23:28:45] Zalegacy 2.3.45 khoi dong (session Z***4125, may iPhone4,1)
+[2026-12-20 23:28:45] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-20 23:28:45] KHOI DONG: bat dau nap du lieu local
+[2026-12-20 23:28:45] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-20 23:28:45] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-20 23:28:45] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-20 23:28:45] KHOI DONG: da dung tab bar
+[2026-12-20 23:28:45] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-20 23:28:45] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:45] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:46] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:46] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:46] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:46] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:46] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:46] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:46] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:46] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:46] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:46] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:46] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:46] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:46] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:46] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:46] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:46] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:46] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:46] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-20 23:28:46] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-20 23:28:46] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-20 23:28:54] Zalegacy 2.3.45 khoi dong (session Z***4134, may iPhone4,1)
+[2026-12-20 23:28:54] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-20 23:28:54] KHOI DONG: bat dau nap du lieu local
+[2026-12-20 23:28:54] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-20 23:28:54] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-20 23:28:54] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-20 23:28:55] KHOI DONG: da dung tab bar
+[2026-12-20 23:28:55] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-20 23:28:55] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:28:55] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-20 23:28:55] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-20 23:28:55] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-20 23:41:58] Zalegacy 2.3.45 khoi dong (session Z***4918, may iPhone4,1)
+[2026-12-20 23:41:58] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-20 23:41:58] KHOI DONG: bat dau nap du lieu local
+[2026-12-20 23:41:58] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-20 23:41:58] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-20 23:41:58] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-20 23:41:58] KHOI DONG: da dung tab bar
+[2026-12-20 23:41:58] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-20 23:41:58] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:41:58] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-20 23:41:58] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-20 23:41:58] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-20 23:42:07] Zalegacy 2.3.45 khoi dong (session Z***4927, may iPhone4,1)
+[2026-12-20 23:42:07] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-20 23:42:07] KHOI DONG: bat dau nap du lieu local
+[2026-12-20 23:42:07] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-20 23:42:07] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-20 23:42:07] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-20 23:42:07] KHOI DONG: da dung tab bar
+[2026-12-20 23:42:07] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-20 23:42:07] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:07] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-20 23:42:07] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-20 23:42:07] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-20 23:42:16] Zalegacy 2.3.45 khoi dong (session Z***4936, may iPhone4,1)
+[2026-12-20 23:42:16] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-20 23:42:16] KHOI DONG: bat dau nap du lieu local
+[2026-12-20 23:42:16] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-20 23:42:16] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-20 23:42:16] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-20 23:42:16] KHOI DONG: da dung tab bar
+[2026-12-20 23:42:16] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-20 23:42:17] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:42:17] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-20 23:42:17] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-20 23:42:17] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-20 23:58:33] Zalegacy 2.3.45 khoi dong (session Z***5913, may iPhone4,1)
+[2026-12-20 23:58:33] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-20 23:58:33] KHOI DONG: bat dau nap du lieu local
+[2026-12-20 23:58:33] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-20 23:58:33] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-20 23:58:33] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-20 23:58:33] KHOI DONG: da dung tab bar
+[2026-12-20 23:58:33] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-20 23:58:33] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:33] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:34] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-20 23:58:34] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-20 23:58:34] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-20 23:58:42] Zalegacy 2.3.45 khoi dong (session Z***5922, may iPhone4,1)
+[2026-12-20 23:58:42] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-20 23:58:42] KHOI DONG: bat dau nap du lieu local
+[2026-12-20 23:58:42] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-20 23:58:42] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-20 23:58:42] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-20 23:58:43] KHOI DONG: da dung tab bar
+[2026-12-20 23:58:43] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-20 23:58:43] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:43] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-20 23:58:43] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-20 23:58:43] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-20 23:58:52] Zalegacy 2.3.45 khoi dong (session Z***5932, may iPhone4,1)
+[2026-12-20 23:58:52] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-20 23:58:52] KHOI DONG: bat dau nap du lieu local
+[2026-12-20 23:58:52] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-20 23:58:52] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-20 23:58:52] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-20 23:58:52] KHOI DONG: da dung tab bar
+[2026-12-20 23:58:52] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-20 23:58:52] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-20 23:58:52] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-20 23:58:52] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-20 23:58:52] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-21 00:10:30] Zalegacy 2.3.45 khoi dong (session Z***6630, may iPhone4,1)
+[2026-12-21 00:10:30] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-21 00:10:30] KHOI DONG: bat dau nap du lieu local
+[2026-12-21 00:10:30] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-21 00:10:30] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-21 00:10:30] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-21 00:10:31] KHOI DONG: da dung tab bar
+[2026-12-21 00:10:31] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-21 00:10:31] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:31] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-21 00:10:31] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-21 00:10:31] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-21 00:10:31] RAM: khoi dong 7.5 MB (resident)
+[2026-12-21 00:10:40] Zalegacy 2.3.45 khoi dong (session Z***6640, may iPhone4,1)
+[2026-12-21 00:10:40] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-21 00:10:40] KHOI DONG: bat dau nap du lieu local
+[2026-12-21 00:10:40] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-21 00:10:40] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-21 00:10:40] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-21 00:10:40] KHOI DONG: da dung tab bar
+[2026-12-21 00:10:40] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-21 00:10:40] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:40] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-21 00:10:40] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-21 00:10:40] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-21 00:10:49] Zalegacy 2.3.45 khoi dong (session Z***6649, may iPhone4,1)
+[2026-12-21 00:10:49] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-21 00:10:49] KHOI DONG: bat dau nap du lieu local
+[2026-12-21 00:10:49] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-21 00:10:49] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-21 00:10:49] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-21 00:10:49] KHOI DONG: da dung tab bar
+[2026-12-21 00:10:49] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-21 00:10:49] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:10:49] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-21 00:10:49] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-21 00:10:49] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-21 00:20:54] Zalegacy 2.3.45 khoi dong (session Z***7254, may iPhone4,1)
+[2026-12-21 00:20:54] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-21 00:20:54] KHOI DONG: bat dau nap du lieu local
+[2026-12-21 00:20:54] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-21 00:20:54] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-21 00:20:54] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-21 00:20:54] KHOI DONG: da dung tab bar
+[2026-12-21 00:20:54] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-21 00:20:54] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:20:54] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-21 00:20:54] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-21 00:20:54] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-21 00:21:03] Zalegacy 2.3.45 khoi dong (session Z***7263, may iPhone4,1)
+[2026-12-21 00:21:03] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-21 00:21:03] KHOI DONG: bat dau nap du lieu local
+[2026-12-21 00:21:03] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-21 00:21:03] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-21 00:21:03] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-21 00:21:03] KHOI DONG: da dung tab bar
+[2026-12-21 00:21:03] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-21 00:21:03] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:03] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:04] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:04] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:04] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:04] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:04] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:04] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:04] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:04] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:04] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:04] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:04] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:04] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:04] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:04] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:04] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:04] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:04] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:04] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-21 00:21:04] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-21 00:21:04] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-21 00:21:04] RAM: khoi dong 7.5 MB (resident)
+[2026-12-21 00:21:12] Zalegacy 2.3.45 khoi dong (session Z***7272, may iPhone4,1)
+[2026-12-21 00:21:12] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-21 00:21:12] KHOI DONG: bat dau nap du lieu local
+[2026-12-21 00:21:12] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-21 00:21:12] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-21 00:21:12] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-21 00:21:13] KHOI DONG: da dung tab bar
+[2026-12-21 00:21:13] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-21 00:21:13] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:21:13] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-21 00:21:13] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-21 00:21:13] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-21 00:38:59] Zalegacy 2.3.45 khoi dong (session Z***8339, may iPhone4,1)
+[2026-12-21 00:38:59] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-21 00:38:59] KHOI DONG: bat dau nap du lieu local
+[2026-12-21 00:38:59] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-21 00:38:59] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-21 00:38:59] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-21 00:38:59] KHOI DONG: da dung tab bar
+[2026-12-21 00:38:59] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-21 00:38:59] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:38:59] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-21 00:38:59] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-21 00:38:59] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-21 00:39:08] Zalegacy 2.3.45 khoi dong (session Z***8348, may iPhone4,1)
+[2026-12-21 00:39:08] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-21 00:39:08] KHOI DONG: bat dau nap du lieu local
+[2026-12-21 00:39:08] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-21 00:39:08] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-21 00:39:08] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-21 00:39:08] KHOI DONG: da dung tab bar
+[2026-12-21 00:39:08] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-21 00:39:08] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:08] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:09] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-21 00:39:09] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-21 00:39:09] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-21 00:39:09] RAM: khoi dong 7.5 MB (resident)
+[2026-12-21 00:39:17] Zalegacy 2.3.45 khoi dong (session Z***8357, may iPhone4,1)
+[2026-12-21 00:39:17] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-21 00:39:17] KHOI DONG: bat dau nap du lieu local
+[2026-12-21 00:39:17] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-21 00:39:17] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-21 00:39:17] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-21 00:39:17] KHOI DONG: da dung tab bar
+[2026-12-21 00:39:18] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-21 00:39:18] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:39:18] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-21 00:39:18] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-21 00:39:18] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-21 00:50:03] Zalegacy 2.3.45 khoi dong (session Z***9003, may iPhone4,1)
+[2026-12-21 00:50:03] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-21 00:50:03] KHOI DONG: bat dau nap du lieu local
+[2026-12-21 00:50:03] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-21 00:50:03] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-21 00:50:03] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-21 00:50:04] KHOI DONG: da dung tab bar
+[2026-12-21 00:50:04] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-21 00:50:04] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:04] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-21 00:50:04] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-21 00:50:04] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-21 00:50:13] Zalegacy 2.3.45 khoi dong (session Z***9013, may iPhone4,1)
+[2026-12-21 00:50:13] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-21 00:50:13] KHOI DONG: bat dau nap du lieu local
+[2026-12-21 00:50:13] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-21 00:50:13] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-21 00:50:13] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-21 00:50:13] KHOI DONG: da dung tab bar
+[2026-12-21 00:50:13] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-21 00:50:13] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:13] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-21 00:50:13] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-21 00:50:13] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-21 00:50:13] RAM: khoi dong 7.5 MB (resident)
+[2026-12-21 00:50:22] Zalegacy 2.3.45 khoi dong (session Z***9022, may iPhone4,1)
+[2026-12-21 00:50:22] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-21 00:50:22] KHOI DONG: bat dau nap du lieu local
+[2026-12-21 00:50:22] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-21 00:50:22] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-21 00:50:22] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-21 00:50:22] KHOI DONG: da dung tab bar
+[2026-12-21 00:50:22] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-21 00:50:22] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 00:50:22] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-21 00:50:22] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-21 00:50:22] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-21 01:01:27] Zalegacy 2.3.45 khoi dong (session Z***9687, may iPhone4,1)
+[2026-12-21 01:01:27] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-21 01:01:27] KHOI DONG: bat dau nap du lieu local
+[2026-12-21 01:01:27] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-21 01:01:27] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-21 01:01:27] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-21 01:01:27] KHOI DONG: da dung tab bar
+[2026-12-21 01:01:27] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-21 01:01:27] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:27] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-21 01:01:27] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-21 01:01:27] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-21 01:01:27] RAM: khoi dong 7.5 MB (resident)
+[2026-12-21 01:01:36] Zalegacy 2.3.45 khoi dong (session Z***9696, may iPhone4,1)
+[2026-12-21 01:01:36] CRASH-HANDLER: da cai (signal + exception ghi dong cuoi vao log)
+[2026-12-21 01:01:36] KHOI DONG: bat dau nap du lieu local
+[2026-12-21 01:01:36] DU LIEU MAY: da nap 48 hoi thoai, 26 ban (tu lan truoc)
+[2026-12-21 01:01:36] KHOI DONG: nap du lieu local xong: 48 hoi thoai, 26 ban
+[2026-12-21 01:01:36] DIAG-VOIP khoi dong: bundlePath=/Applications/TurboZalo.app | CFBundleVersion=2.3.45 | CFBundleShortVersionString=2.3.45 | UIBackgroundModes=[voip,audio] | isMainThread=YES
+[2026-12-21 01:01:36] KHOI DONG: da dung tab bar
+[2026-12-21 01:01:36] LIST: dong 0 ten='Nhóm ***3088' xemtruoc='Sim đẹp đầu cổ 09x mới 100% chưa sử dụng hàng hiếm còn sót lại trên thị trường
+Hotline 08 34 94 9999 Long Sim
+09 03 02468 4: 3tr
+09 04 11 41 71: 5tr
+09 03 0 6789 4: 5tr
+09034 09134: 6tr
+08 3494 3939: 8tr (Thần tài)
+03 72 93 95 97: 8tr
+03 72 94 96 98: 8tr
+03 72 93 96 99: 8tr
+09 74 765432: 12tr
+08 39 438 438: 16tr
+09 48 321 321: 16tr
+09 37 231 231: 16tr (Không dính 4)
+03 72 93 94 95: 16tr
+08 34 40 6868: 16tr (Lộc phát)
+03 72 94 95 96: 20tr
+09 06 44 00 44: 25tr (Tự tử không chết)
+03 72 96 97 98: 25tr
+09080706 55: 30tr (Bấm rất dễ, giống ***0605)
+0799 299992: 30tr (Hàng độc 6 số 9 trong 1, không dính 4, chỉ bấm 3 phím 2,7,9)
+08 42 95 7777: 30tr
+09 49 27 7979: 35tr (Thần tài lớn)
+0 378 567 567: 40tr
+08 34 54 54 54: 40tr
+0 948 958 958: 50tr (Taxi đặc biệt)
+0989 499994: 60tr
+09 15 41 41 41: 150tr
+08 34 10 9999: 150tr
+08 39 77 78 79: 200tr (Thần tài, thiên thời, địa lợi, nhơn hòa)
+09 4 6 6 7 8 9 10: 250tr (Giống 09 4 5 6 7 8 9 10 giá tầm 500 tỏi, tiến tới đỉnh, hoàn hảo điểm 10)
+0 8 3434567 8: 500tr (Thứ 3, 4, 5, 6, 7, chủ nhật. 345678 bạn bè nể sợ bỏ trốn. Sim đại phát: đầu 08, đuôi 8, 8 nút)
+Hotline 08 34 94 9999 Long Sim. Bán tên miền đẹp thegioinhot.com (thế giới nhớt)'
+[2026-12-21 01:01:36] LIST: dong 1 ten='Nhóm ***4974' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:36] LIST: dong 2 ten='Nhóm ***0544' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:36] LIST: dong 3 ten='Nhóm ***4227' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:36] LIST: dong 4 ten='Nhóm ***2826' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:36] LIST: dong 5 ten='Nhóm ***5989' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:36] LIST: dong 6 ten='Nhóm ***0280' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:36] LIST: dong 7 ten='Nhóm ***5220' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:36] LIST: dong 8 ten='Nhóm ***8769' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:36] LIST: dong 9 ten='Nhóm ***5932' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:36] LIST: dong 10 ten='Nhóm ***4633' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:36] LIST: dong 11 ten='Nhóm ***2720' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:36] LIST: dong 12 ten='Nhóm ***5208' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:36] LIST: dong 13 ten='Nhóm ***6807' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 14 ten='Nhóm ***6351' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 15 ten='Nhóm ***0028' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 16 ten='Nhóm ***6742' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 17 ten='Nhóm ***1693' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 18 ten='Nhóm ***4019' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 19 ten='Nhóm ***7557' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 20 ten='Nhóm ***8855' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 21 ten='Nhóm ***9865' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 22 ten='Bảo Khang' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 23 ten='Bôn Mv Music' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 24 ten='Cẩm Liên' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 25 ten='Chị Kiều' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 26 ten='Dj Em My Linh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 27 ten='Dj Producer Doni' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 28 ten='Hex Minh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 29 ten='Hiệp' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 30 ten='LE THANH DANH' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 31 ten='Lê Hùng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 32 ten='Lino' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 33 ten='Minh Hoàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 34 ten='N G O N' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 35 ten='Nam' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 36 ten='Ng Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 37 ten='Nguyễn Tấn Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 38 ten='Nguyễn Thành An' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 39 ten='Nguyễn Thị Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 40 ten='Nguyễn Toàn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 41 ten='Phạm Đức 哪吒' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 42 ten='Seven' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 43 ten='Smile Music Group' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 44 ten='Trang Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 45 ten='Trần Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 46 ten='Trường' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] LIST: dong 47 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-21 01:01:37] SESS: mirror cookie <cat> .zalo.me: zpw_sek <cat> hien co: zpw_sek,_zlang)
+[2026-12-21 01:01:37] Khoi phuc: co phien luu PC (uid=***5822), kiem tra getLoginInfo tren host PC
+[2026-12-21 01:01:37] CTX: goi getLoginInfo host=https://wpa.zaloapp.com (zcid co, enk <cat>, cookie <cat> co, ten: app.event.zaloapp.com(.zaloapp.com), zpw_sek(.zaloapp.com))
+[2026-12-21 01:01:37] RAM: khoi dong 7.5 MB (resident)
