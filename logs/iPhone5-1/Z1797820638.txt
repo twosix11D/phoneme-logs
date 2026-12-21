@@ -3409,3 +3409,785 @@
 [2026-12-21 09:37:24] API: loi moi xong: den 0, da gui 1, goi y 0
 [2026-12-21 09:37:24] CALLMSG: tin 'Cuộc gọi' cua server (thread=***3837 isMine=NO msgType=0 ts=***4463) — dich thanh xem truoc phan biet duoc
 [2026-12-21 09:37:24] CALL-UI: bo qua (UI cho dang mo cho cung cuoc goi dang=rong)
+[2026-12-21 09:37:24] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.2s)
+[2026-12-21 09:37:24] WS: socket VoIP da gan co (fd=19)
+[2026-12-21 09:37:24] VOIP-SOCKET adopt fd=19 (stream giu mo, adopted=1)
+[2026-12-21 09:37:24] WS: gui handshake: GET /?t=***4417&zpw_ver=695&zpw_type=30 (bo header day du, cookie <cat>, ten=[zpw_sek,__zi,_zlang,zpsid,zpw_sek,app.event.zalo.me])
+[2026-12-21 09:37:24] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-21 09:37:24] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-21 09:37:24] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-21 09:37:24] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-21 09:37:24] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-21 09:37:24] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-21 09:37:24] WS: ping moi 15000 ms
+[2026-12-21 09:37:24] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-21 09:37:24] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-21 09:37:24] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-21 09:37:24] WS: het 1 vong tim home shard (7 shard, khong shard nao liet ke 604) — o lai shard hien tai (hanh vi 2.1.7)
+[2026-12-21 09:37:24] WS: recv v=1 cmd=610 subCmd=1
+[2026-12-21 09:37:24] WS: cmd 610 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-21 09:37:24] WS: recv v=1 cmd=611 subCmd=1
+[2026-12-21 09:37:24] WS: cmd 611 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-21 09:37:24] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-21 09:37:24] WS: pull offline cmd 603 subCmd 1 tra ve 50 control (cursor=(khong co), more=1)
+[2026-12-21 09:37:24] WS: control act_type=user_devices act=update_user_devices dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:24] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:24] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-21 09:37:25] POLL: poll thay 23 tin (gop co loc trung theo cliMsgId/msgId)
+[2026-12-21 09:37:25] VOIP-SOCKET DATA fd=19 (appState=mo)
+[2026-12-21 09:37:25] WS: listener da mo
+[2026-12-21 09:37:25] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-21 09:37:25] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-21 09:37:25] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-21 09:37:25] CALLMSG: tin 'Cuộc gọi' cua server (thread=***3837 isMine=NO msgType=0 ts=***5105) — dich thanh xem truoc phan biet duoc
+[2026-12-21 09:37:25] CALL-UI: bo qua (UI cho dang mo cho cung cuoc goi dang=rong)
+[2026-12-21 09:37:25] WS: pull offline cmd 603 subCmd 1 tra ve 50 control (cursor=(khong co), more=1)
+[2026-12-21 09:37:25] WS: control act_type=user_devices act=update_user_devices dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:25] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-21 09:37:25] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-21 09:37:25] WS: pull offline cmd 603 subCmd 1 tra ve 50 control (cursor=(khong co), more=1)
+[2026-12-21 09:37:25] WS: control act_type=user_devices act=update_user_devices dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:25] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-21 09:37:25] POLL: poll thay 23 tin (gop co loc trung theo cliMsgId/msgId)
+[2026-12-21 09:37:25] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-21 09:37:25] WS: pull offline cmd 603 subCmd 1 tra ve 50 control (cursor=(khong co), more=1)
+[2026-12-21 09:37:25] WS: control act_type=user_devices act=update_user_devices dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:25] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-21 09:37:25] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-21 09:37:25] WS: pull offline cmd 603 subCmd 1 tra ve 50 control (cursor=(khong co), more=1)
+[2026-12-21 09:37:25] WS: control act_type=user_devices act=update_user_devices dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:25] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:25] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-21 09:37:26] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-21 09:37:26] WS: pull offline cmd 603 subCmd 1 tra ve 50 control (cursor=(khong co), more=1)
+[2026-12-21 09:37:26] WS: control act_type=user_devices act=update_user_devices dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:26] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-21 09:37:26] CALL-UI: bam nut phu 'Đóng' (frame={{160, 226}, {120, 52}}, pending=YES missed=NO)
+[2026-12-21 09:37:26] CALL-UI: dong UI cho (thu cong) dang=rong
+[2026-12-21 09:37:26] CALL-UI: dong UI cho (thu cong) caller=Thành dang=rong — chi ghi goi nho, khong hien lai man
+[2026-12-21 09:37:26] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-21 09:37:26] WS: pull offline cmd 603 subCmd 1 tra ve 50 control (cursor=(khong co), more=1)
+[2026-12-21 09:37:26] WS: control act_type=user_devices act=update_user_devices dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:26] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-21 09:37:26] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-21 09:37:26] WS: pull offline cmd 603 subCmd 1 tra ve 50 control (cursor=(khong co), more=1)
+[2026-12-21 09:37:26] WS: control act_type=user_devices act=update_user_devices dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:26] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-21 09:37:26] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-21 09:37:26] WS: pull offline cmd 603 subCmd 1 tra ve 50 control (cursor=(khong co), more=1)
+[2026-12-21 09:37:26] WS: control act_type=user_devices act=update_user_devices dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:26] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:26] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-21 09:37:27] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-21 09:37:27] WS: pull offline cmd 603 subCmd 1 tra ve 50 control (cursor=(khong co), more=1)
+[2026-12-21 09:37:27] WS: control act_type=user_devices act=update_user_devices dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:27] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-21 09:37:27] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-21 09:37:27] WS: pull offline cmd 603 subCmd 1 tra ve 50 control (cursor=(khong co), more=1)
+[2026-12-21 09:37:27] WS: control act_type=user_devices act=update_user_devices dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:27] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-21 09:37:27] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-21 09:37:27] WS: pull offline cmd 603 subCmd 1 tra ve 50 control (cursor=(khong co), more=1)
+[2026-12-21 09:37:27] WS: control act_type=user_devices act=update_user_devices dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:27] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] API: loi moi xong: den 0, da gui 1, goi y 0
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:27] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-21 09:37:28] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-21 09:37:28] WS: pull offline cmd 603 subCmd 1 tra ve 50 control (cursor=(khong co), more=1)
+[2026-12-21 09:37:28] WS: control act_type=user_devices act=update_user_devices dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:28] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-21 09:37:28] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-21 09:37:28] WS: pull offline cmd 603 subCmd 1 tra ve 50 control (cursor=(khong co), more=1)
+[2026-12-21 09:37:28] WS: control act_type=user_devices act=update_user_devices dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:28] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=leave dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: control act_type=group act=join dang=rong keys=flag,data,ts,act_type,act
+[2026-12-21 09:37:28] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-21 09:37:29] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone5-1/Z***0638.txt","sha":"6d687c91ce3d4dbd15128cc11812031a156124dd"}
+[2026-12-21 09:37:30] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-21 09:37:30] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=OK)
+[2026-12-21 09:37:30] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=(lon — chua tinh)
+[2026-12-21 09:37:30] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-21 09:37:30] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-21 09:37:30] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-21 09:37:30] AUDIO-BG: khong bat (congTac=BAT, dangGoi=khong, dangPhat=co)
+[2026-12-21 09:37:30] App xuong nen — gui log
