@@ -2558,3 +2558,67 @@
 [2026-12-22 21:22:27] App xuong nen — gui log
 [2026-12-22 21:28:39] VOIP: keep-alive fired (appState=2, wsConnected=KHONG, voipMarked=KHONG)
 [2026-12-22 21:28:39] LP: poll #68 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-22 21:28:39] VOIP-SOCKET prune: 0 socket chet (adopted=0)
+[2026-12-22 21:28:39] WS: thu URL 7/7 (vong 3/3, luot 2, OpenSSL — khong kiem tra chain) wss://ws2-msg.chat.zalo.me:443 (path /?t=***9479&zpw_ver=695&zpw_type=3...) kieu=30
+[2026-12-22 21:28:39] WS: TLS xong qua OpenSSL: TLSv1.2 cipher=<cat> (sau 0.1s)
+[2026-12-22 21:28:39] WS: socket VoIP da gan co (fd=21)
+[2026-12-22 21:28:39] VOIP-SOCKET adopt fd=21 (stream giu mo, adopted=1)
+[2026-12-22 21:28:39] WS: gui handshake: GET /?t=***9479&zpw_ver=695&zpw_type=30 (bo header ctdozlite, cookie <cat>, ten=[zpw_sek,_zlang,__zi,zpsid,zpw_sek,app.event.zalo.me])
+[2026-12-22 21:28:39] VOIP-SOCKET DATA fd=21 (appState=nen)
+[2026-12-22 21:28:39] WS: handshake 101 xong (HTTP/1.1 101 Switching Protocols, Sec-WebSocket-Accept=co)
+[2026-12-22 21:28:39] WS: listener da mo
+[2026-12-22 21:28:39] WS: recv v=1 cmd=1 subCmd=1
+[2026-12-22 21:28:39] WS: da ket noi, key=co, khoa AUTHEN=[encrypt,key,data,error_message,error_code], ctrl_qCmds=610_1, 611_1, 603_1, error_code=0, kieu=30
+[2026-12-22 21:28:39] WS: AUTHEN da giai ma, encrypt=2, khoa=[data,error_code,error_message], ctrl_qCmds=610_1, 611_1, 603_1
+[2026-12-22 21:28:39] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-22 21:28:39] WS: AUTHEN data trong: lop=dict, khoa=[bk_cmds,ctrl_qCmds,qCmds]
+[2026-12-22 21:28:39] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-22 21:28:39] WS: AUTHEN data khoa=[data,error_code,error_message]
+[2026-12-22 21:28:39] WS: ping moi 15000 ms
+[2026-12-22 21:28:39] WS: pull 610_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-22 21:28:39] WS: pull 611_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-22 21:28:39] WS: pull 603_1 (theo AUTHEN, first=YES, lastId=1)
+[2026-12-22 21:28:39] POLL: poll thay 1 tin (gop co loc trung theo cliMsgId/msgId)
+[2026-12-22 21:28:39] WS: da noi lai — xin lich su cu cho hoi thoai dang cho ***4145
+[2026-12-22 21:28:39] WS: xin lich su cu (cmd 510) thread=***4145 reqId=req_22
+[2026-12-22 21:28:39] WS: recv v=1 cmd=610 subCmd=1
+[2026-12-22 21:28:39] WS: cmd 610 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-22 21:28:39] WS: recv v=1 cmd=611 subCmd=1
+[2026-12-22 21:28:39] WS: cmd 611 subCmd 1 keys=encrypt,data,error_message,error_code dataKeys=reactGroups,reacts,controls,clearUnreads,lastActionId,more,queueStatus
+[2026-12-22 21:28:39] WS: recv v=1 cmd=603 subCmd=1
+[2026-12-22 21:28:39] WS: pull offline cmd 603 subCmd 1 tra ve 16 control (cursor=(khong co), more=0)
+[2026-12-22 21:28:39] WS: control act_type=profile act=update dang=rong keys=act,data,act_type
+[2026-12-22 21:28:39] WS: control act_type=profile act=update dang=rong keys=act_type,act
+[2026-12-22 21:28:39] WS: control act_type=profile act=update dang=rong keys=act_type,act
+[2026-12-22 21:28:39] WS: control act_type=profile act=update dang=rong keys=act,data,act_type
+[2026-12-22 21:28:39] WS: control act_type=profile act=update dang=rong keys=act_type,act
+[2026-12-22 21:28:39] WS: control act_type=profile act=update dang=rong keys=act_type,act
+[2026-12-22 21:28:39] WS: control act_type=user_devices act=update_user_devices dang=rong keys=act_type,data,ts,act
+[2026-12-22 21:28:39] WS: control act_type=profile act=update dang=rong keys=act,data,act_type
+[2026-12-22 21:28:39] WS: control act_type=profile act=update dang=rong keys=act_type,act
+[2026-12-22 21:28:39] WS: control act_type=profile act=update dang=rong keys=act_type,act
+[2026-12-22 21:28:39] WS: control act_type=transfer_sync2 act=transfer_after_login dang=rong keys=act_type,data,ts,act
+[2026-12-22 21:28:39] WS: control act_type=profile act=update dang=rong keys=act,data,act_type
+[2026-12-22 21:28:39] WS: control act_type=profile act=update dang=rong keys=act_type,act
+[2026-12-22 21:28:39] WS: control act_type=profile act=update dang=rong keys=act_type,act
+[2026-12-22 21:28:39] WS: control act_type=profile act=update dang=rong keys=act,data,act_type
+[2026-12-22 21:28:39] WS: control act_type=profile act=update dang=rong keys=act_type,act
+[2026-12-22 21:28:39] WS: recv v=1 cmd=510 subCmd=1
+[2026-12-22 21:28:39] WS: lich su cu 1-1: 12 tin
+[2026-12-22 21:28:39] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***4145 (dang cho: 1)
+[2026-12-22 21:28:39] Chat: lich su cu da gop: 9 tin (thread ***4145, them 0 moi, dinh tuyen 0 tin ve dung thread, bo 3 tin khong ro thread)
+[2026-12-22 21:28:39] WS: da nhan lich su cu: 12 tin (thread ***4145)
+[2026-12-22 21:28:43] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone5-2/Z***3722.txt","sha":"18e4d8734cffa2bc1027e53428caadd4c5923b94"}
+[2026-12-22 21:33:40] LP: poll #69 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-22 21:33:40] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-22 21:33:40] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-22 21:34:02] LP: poll #70 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-22 21:34:02] AUDIO-BG: giu nguyen (khong phat)
+[2026-12-22 21:34:07] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-22 21:34:07] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-22 21:34:07] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=9.9s
+[2026-12-22 21:34:07] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-22 21:34:07] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-22 21:34:07] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-22 21:34:07] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=THAT BAI)
+[2026-12-22 21:34:07] App xuong nen — gui log
