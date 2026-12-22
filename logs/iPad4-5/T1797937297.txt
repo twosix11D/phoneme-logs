@@ -1,107 +1,4 @@
-S open OK q=0 playlist=http://127.0.0.1:18090/18/p.m3u8
-[2026-12-20 20:25:02] SABR: profile=VISIONOS_1_02 mode=DIRECT_RANGE client=VISIONOS — 1 duong HLS range thang, khong gan SABR sai client (SABR chi profile SABR)
-[2026-12-20 20:25:02] crumb: handover xong — HLS session 18 q=0 at 0.0s
-[2026-12-20 20:25:03] player layout landscape: view={{0, 0}, {1024, 768}} container={{0, 0}, {1024, 768}} controlBar={{0, 704}, {1024, 64}}
-[2026-12-20 20:25:04] first frame at 0.4s (q=0 itag=299 hls=YES)
-[2026-12-20 20:25:04] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=0 itag=299 hls=YES)
-[2026-12-20 20:25:04] watch panels: 0 chuong, 20 binh luan (co ma dang)
-[2026-12-20 20:25:06] hls fetch HTTP 403 range 974856-1136282 rr2---sn-u1npoc-52.googlevideo.com itag=140 ip=2001:ee0:528a:d970:9462:... exp=1797794702
-[2026-12-20 20:25:06] hls 403 — bo qua buoc WARP (ham chua len; khong cho bat tay giua luc phat)
-[2026-12-20 20:25:06] hls audio 403 het thang phuc hoi fragment 974856-1136282 — bo chunk, KHONG giet session
-[2026-12-20 20:25:06] hls audio 6 tai loi (HTTP 403) — bo chunk, giu segment
-[2026-12-20 20:25:06] proxy HLS write client-ngat (errno=41) x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-20 20:25:08] MEMORY WARNING — bo nho trong 9 MB — xa session cu + cache thumb
-[2026-12-20 20:25:08] memory — evict HLS sessions cu, giu session 18
-[2026-12-20 20:25:08] thumb cache cleared (memory warning)
-[2026-12-20 20:25:12] watchNext UyUGlnNPa9U: 12 goi y, 0 chuong
-[2026-12-20 20:25:12] related: 12 video (OK)
-[2026-12-20 20:25:12] thumb disk cache: da tia ve 200 file
-[2026-12-20 20:25:13] thumb: thanh cong 480, that bai 0 (tong 480)
-[2026-12-20 20:25:15] thumb disk cache: da tia ve 200 file
-[2026-12-20 20:25:15] thumb disk cache: da tia ve 200 file
-[2026-12-20 20:25:15] MEMORY WARNING — bo nho trong 44 MB — xa session cu + cache thumb
-[2026-12-20 20:25:15] memory — evict HLS sessions cu, giu session 18
-[2026-12-20 20:25:15] thumb cache cleared (memory warning)
-[2026-12-20 20:25:17] watch panels: 0 chuong, 20 binh luan (co ma dang)
-[2026-12-20 20:25:20] hls fetch HTTP 403 range 972975-1134723 rr1---sn-8qj-2iis.googlevideo.com itag=140 ip=2001:ee0:528a:d970:9462:... exp=1797794508
-[2026-12-20 20:25:21] hls 403 — dang lay link /player moi cho UyUGlnNPa9U
-[2026-12-20 20:25:21] fetchStreams UyUGlnNPa9U: LUOT 1/8 profile=VISIONOS_1_02 client=VISIONOS/1.02 clientId=101 mode=DIRECT_RANGE nParam=khong (VD=CgtOTmpHcnVS, daDangNhap=YES, pot=-)
-[2026-12-20 20:25:22] hlsManifestUrl CAP NHAT cho UyUGlnNPa9U (duong cuoi D6)
-[2026-12-20 20:25:22] fetchStreams UyUGlnNPa9U: LUOT 1/8 VISIONOS formats=[] hlsManifest=CO
-[2026-12-20 20:25:22] streams: chon audio 'Tiếng Việt gốc' (trackId vi.4, cach vung-140, vung vi)
-[2026-12-20 20:25:22] audio tracks: 4 ban — chon Tiếng Việt gốc (itag 140) | Tiếng Anh (US)(139), Tiếng Việt gốc(139, default), Tiếng Anh (US)(140), Tiếng Việt gốc(140, default)
-[2026-12-20 20:25:22] fetchStreams UyUGlnNPa9U: giu vodHlsFallback lam nac cuoi
-[2026-12-20 20:25:22] fetchStreams UyUGlnNPa9U: THANH CONG o LUOT 1/8 profile=VISIONOS_1_02 client=VISIONOS mode=DIRECT_RANGE (sau 1 luot)
-[2026-12-20 20:25:22] hls refreshed video URL itag=299 ip=2001%3Aee0%3A528a%3Ad970%3A9462%3Aa98a%3Acd8a%3Af6b1
-[2026-12-20 20:25:22] hls refreshed audio URL a140
-[2026-12-20 20:25:22] hls fetch HTTP 403 range 972975-1134723 rr1---sn-8qj-2iis.googlevideo.com itag=140 ip=2001:ee0:528a:d970:9462:... exp=1797794721
-[2026-12-20 20:25:22] hls 403 — thu host du phong rr1---sn-ojnpo5-c4.googlevideo.com itag=140 ip=2001:ee0:528a:d970:9462:... exp=1797794721
-[2026-12-20 20:25:23] hls fetch HTTP 403 range 972975-1134723 rr1---sn-ojnpo5-c4.googlevideo.com itag=140 ip=2001:ee0:528a:d970:9462:... exp=1797794721
-[2026-12-20 20:25:23] hls 403 — bo qua buoc WARP (ham chua len; khong cho bat tay giua luc phat)
-[2026-12-20 20:25:23] hls audio 403 het thang phuc hoi fragment 972975-1134723 — bo chunk, KHONG giet session
-[2026-12-20 20:25:23] hls audio 6 tai loi (HTTP 403) — bo chunk, giu segment
-[2026-12-20 20:25:23] hls fetch HTTP 403 range 40076796-43001929 rr1---sn-8qj-2iis.googlevideo.com itag=299 ip=2001:ee0:528a:d970:9462:... exp=1797794721
-[2026-12-20 20:25:23] hls fetch HTTP 403 range 972975-1134723 rr1---sn-8qj-2iis.googlevideo.com itag=140 ip=2001:ee0:528a:d970:9462:... exp=1797794721
-[2026-12-20 20:25:24] hls 403 WALL fragment 40076796-43001929 (lien tiep 1 grace=NO) — rr1---sn-8qj-2iis.googlevideo.com itag=299 ip=2001:ee0:528a:d970:9462:... exp=1797794721
-[2026-12-20 20:25:24] hls session 18 DEAD (403 wall) — khong tai them fragment
-[2026-12-20 20:25:24] hls session dead (YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn...) — retry cung duong (q=0 itag=299)
-[2026-12-20 20:25:24] playback FAILED/STALL 1-DUONG q=0 itag=299 client=VISIONOS err=TubePro/21 YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn... retry=0/3 tai 20.9s
-[2026-12-20 20:25:24] hls audio 403 het thang phuc hoi fragment 972975-1134723 — bo chunk, KHONG giet session
-[2026-12-20 20:25:24] 1-DUONG retry 1/3 cung q=0 tai 20.9s — khong ha nac, khong doi duong
-[2026-12-20 20:25:24] build q=0 1-DUONG HLS itag=299 client=VISIONOS
-[2026-12-20 20:25:24] build q=0 HLS remux itag=299 audio=a140 c=VISIONOS (thu duong TS truoc)
-[2026-12-20 20:25:25] hls open OK session=19 video segs=410 audio segs=206 duration=2053.0s vTimescale=60000 aTimescale=44100
-[2026-12-20 20:25:25] HLS open OK q=0 playlist=http://127.0.0.1:18090/19/p.m3u8
-[2026-12-20 20:25:25] SABR: profile=VISIONOS_1_02 mode=DIRECT_RANGE client=VISIONOS — 1 duong HLS range thang, khong gan SABR sai client (SABR chi profile SABR)
-[2026-12-20 20:25:25] crumb: handover xong — HLS session 19 q=0 at 20.9s
-[2026-12-20 20:25:25] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 20.9s)
-[2026-12-20 20:25:25] hls seek note session 19 target 20.9s seg 4 gen 1 — warm dich+dich+1
-[2026-12-20 20:25:25] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 20.9s)
-[2026-12-20 20:25:25] seek grace: tiep tuc dich 20.9s sau rebuild/fallback (q=0 hls=YES retry=0)
-[2026-12-20 20:25:26] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=0 itag=299 hls=YES)
-[2026-12-20 20:25:26] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=0 itag=299 hls=YES)
-[2026-12-20 20:25:29] seek grace ket thuc (completion + buffer dich san sang) dich 20.9s cur 17.9s — resume, guard stall 20s
-[2026-12-20 20:25:30] first frame at 18.0s (q=0 itag=299 hls=YES)
-[2026-12-20 20:25:32] hls fetch HTTP 403 range 972975-1134723 rr1---sn-8qj-2iis.googlevideo.com itag=140 ip=2001:ee0:528a:d970:9462:... exp=1797794508
-[2026-12-20 20:25:33] hls 403 — dang lay link /player moi cho UyUGlnNPa9U
-[2026-12-20 20:25:33] fetchStreams UyUGlnNPa9U: LUOT 1/8 profile=VISIONOS_1_02 client=VISIONOS/1.02 clientId=101 mode=DIRECT_RANGE nParam=khong (VD=CgtOTmpHcnVS, daDangNhap=YES, pot=-)
-[2026-12-20 20:25:33] hlsManifestUrl CAP NHAT cho UyUGlnNPa9U (duong cuoi D6)
-[2026-12-20 20:25:33] fetchStreams UyUGlnNPa9U: LUOT 1/8 VISIONOS formats=[] hlsManifest=CO
-[2026-12-20 20:25:33] streams: chon audio 'Tiếng Việt gốc' (trackId vi.4, cach vung-140, vung vi)
-[2026-12-20 20:25:33] audio tracks: 4 ban — chon Tiếng Việt gốc (itag 140) | Tiếng Anh (US)(139), Tiếng Việt gốc(139, default), Tiếng Anh (US)(140), Tiếng Việt gốc(140, default)
-[2026-12-20 20:25:33] fetchStreams UyUGlnNPa9U: giu vodHlsFallback lam nac cuoi
-[2026-12-20 20:25:33] fetchStreams UyUGlnNPa9U: THANH CONG o LUOT 1/8 profile=VISIONOS_1_02 client=VISIONOS mode=DIRECT_RANGE (sau 1 luot)
-[2026-12-20 20:25:33] hls refreshed video URL itag=299 ip=2001%3Aee0%3A528a%3Ad970%3A9462%3Aa98a%3Acd8a%3Af6b1
-[2026-12-20 20:25:33] hls refreshed audio URL a140
-[2026-12-20 20:25:33] hls fetch HTTP 403 range 972975-1134723 rr1---sn-8qj-2iis.googlevideo.com itag=140 ip=2001:ee0:528a:d970:9462:... exp=1797794733
-[2026-12-20 20:25:33] hls 403 — thu host du phong rr1---sn-ojnpo5-c4.googlevideo.com itag=140 ip=2001:ee0:528a:d970:9462:... exp=1797794733
-[2026-12-20 20:25:34] hls fetch HTTP 403 range 40076796-43001929 rr1---sn-8qj-2iis.googlevideo.com itag=299 ip=2001:ee0:528a:d970:9462:... exp=1797794733
-[2026-12-20 20:25:35] hls 403 — bo qua buoc WARP (ham chua len; khong cho bat tay giua luc phat)
-[2026-12-20 20:25:35] hls 403 WALL fragment 40076796-43001929 (lien tiep 1 grace=NO) — rr1---sn-8qj-2iis.googlevideo.com itag=299 ip=2001:ee0:528a:d970:9462:... exp=1797794733
-[2026-12-20 20:25:35] hls session 19 DEAD (403 wall) — khong tai them fragment
-[2026-12-20 20:25:35] hls session dead (YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn...) — retry cung duong (q=0 itag=299)
-[2026-12-20 20:25:35] playback FAILED/STALL 1-DUONG q=0 itag=299 client=VISIONOS err=TubePro/21 YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn... retry=1/3 tai 23.1s
-[2026-12-20 20:25:35] 1-DUONG retry 2/3 cung q=0 tai 23.1s — khong ha nac, khong doi duong
-[2026-12-20 20:25:35] build q=0 1-DUONG HLS itag=299 client=VISIONOS
-[2026-12-20 20:25:35] build q=0 HLS remux itag=299 audio=a140 c=VISIONOS (thu duong TS truoc)
-[2026-12-20 20:25:36] hls open OK session=20 video segs=410 audio segs=206 duration=2053.0s vTimescale=60000 aTimescale=44100
-[2026-12-20 20:25:36] HLS open OK q=0 playlist=http://127.0.0.1:18090/20/p.m3u8
-[2026-12-20 20:25:36] SABR: profile=VISIONOS_1_02 mode=DIRECT_RANGE client=VISIONOS — 1 duong HLS range thang, khong gan SABR sai client (SABR chi profile SABR)
-[2026-12-20 20:25:36] crumb: handover xong — HLS session 20 q=0 at 23.1s
-[2026-12-20 20:25:36] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 23.1s)
-[2026-12-20 20:25:36] hls seek note session 20 target 23.1s seg 4 gen 1 — warm dich+dich+1
-[2026-12-20 20:25:36] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 23.1s)
-[2026-12-20 20:25:36] seek grace: tiep tuc dich 23.1s sau rebuild/fallback (q=0 hls=YES retry=0)
-[2026-12-20 20:25:37] MEMORY WARNING — bo nho trong 10 MB — xa session cu + cache thumb
-[2026-12-20 20:25:37] memory — evict HLS sessions cu, giu session 20
-[2026-12-20 20:25:37] thumb cache cleared (memory warning)
-[2026-12-20 20:25:37] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=0 itag=299 hls=YES)
-[2026-12-20 20:25:38] mini player: hien the mini — Ăn Uống Thâu Đêm Tại Vũng Tàu - Tập 2
-[2026-12-20 20:25:39] mini player: da dung
-[2026-12-20 20:25:39] fetchStreams xDttEgTIq-4: dung cache /player (tuoi 37s, TTL 300s)
-[2026-12-20 20:25:39] proxy HLS write client-ngat (errno=32) x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
-[2026-12-20 20:25:39] fetchStreams xDttEgTIq-4 c=VISIONOS keys=(
-    a140,
+,
     "a140-index",
     "a140-init",
     audioItag,
@@ -5248,3 +5145,175 @@ S open OK q=0 playlist=http://127.0.0.1:18090/18/p.m3u8
 [2026-12-22 18:11:01] thumb: thanh cong 140, that bai 0 (tong 140)
 [2026-12-22 18:11:01] thumb disk cache: da tia ve 200 file
 [2026-12-22 18:11:01] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:02] app vao nen v1.17.53: phatNen=BAT (bg task chua co)
+[2026-12-22 18:11:02] vao nen — background task bat dau (phat am thanh tiep tuc)
+[2026-12-22 18:11:02] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:02] vao nen v1.17.53: video rate=0.00 audio rate=-1.00 userPaused=NO hls=YES pip=khong (phat nen BAT — khong pause)
+[2026-12-22 18:11:02] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:02] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:02] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:03] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:03] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:03] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:03] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:03] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:03] nen+1s player: video rate=0.00 audio rate=-1.00 pip=BAT audioSession=song
+[2026-12-22 18:11:04] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:04] hls NEN: tra segment 2 (870064 byte)
+[2026-12-22 18:11:04] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:04] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:04] watch panels: 0 chuong, 20 binh luan (co ma dang)
+[2026-12-22 18:11:04] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:04] hls NEN: yeu cau segment 3 session 8
+[2026-12-22 18:11:04] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:04] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:04] hls NEN: tra segment 3 (1106756 byte)
+[2026-12-22 18:11:04] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:04] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:05] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:05] thumb disk cache: da tia ve 200 file
+[2026-12-22 18:11:05] hls NEN: yeu cau segment 4 session 8
+[2026-12-22 18:11:05] crumb: seek completion finished=1 serial=2
+[2026-12-22 18:11:05] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=0 itag=137 hls=YES)
+[2026-12-22 18:11:05] nen+3s: state=2 bgConLai=-1s
+[2026-12-22 18:11:05] crumb: seek completion 10.0s — cho buffer dich (grace)
+[2026-12-22 18:11:05] seek grace ket thuc (completion + buffer dich san sang) dich 10.0s cur 11.0s — resume, guard stall 20s
+[2026-12-22 18:11:05] nen+3s player: video rate=1.00 audio rate=-1.00 pip=BAT audioSession=song
+[2026-12-22 18:11:05] first frame at 11.3s (q=0 itag=137 hls=YES)
+[2026-12-22 18:11:07] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPad4-5/T1797937297.txt","sha":"7422665a43351e682afec04bf2a2d5679b226c4a"}
+[2026-12-22 18:11:07] hls NEN: tra segment 4 (921388 byte)
+[2026-12-22 18:11:07] hls NEN: yeu cau segment 5 session 8
+[2026-12-22 18:11:08] hls NEN: tra segment 5 (813288 byte)
+[2026-12-22 18:11:08] hls NEN: yeu cau segment 6 session 8
+[2026-12-22 18:11:08] hls NEN: tra segment 6 (399500 byte)
+[2026-12-22 18:11:08] hls NEN: yeu cau segment 7 session 8
+[2026-12-22 18:11:09] hls NEN: tra segment 7 (564376 byte)
+[2026-12-22 18:11:09] hls NEN: yeu cau segment 8 session 8
+[2026-12-22 18:11:10] hls NEN: tra segment 8 (1364316 byte)
+[2026-12-22 18:11:10] hls NEN: yeu cau segment 9 session 8
+[2026-12-22 18:11:10] hls NEN: tra segment 9 (457404 byte)
+[2026-12-22 18:11:11] hls NEN: yeu cau segment 10 session 8
+[2026-12-22 18:11:12] nen+10s: state=2 bgConLai=-1s
+[2026-12-22 18:11:12] nen+10s player: video rate=1.00 audio rate=-1.00 pip=BAT audioSession=song
+[2026-12-22 18:11:12] hls NEN: tra segment 10 (669468 byte)
+[2026-12-22 18:11:12] hls NEN: yeu cau segment 11 session 8
+[2026-12-22 18:11:12] hls NEN: tra segment 11 (1080624 byte)
+[2026-12-22 18:11:12] hls NEN: yeu cau segment 12 session 8
+[2026-12-22 18:11:14] hls NEN: tra segment 12 (1171616 byte)
+[2026-12-22 18:11:14] hls NEN: yeu cau segment 13 session 8
+[2026-12-22 18:11:14] hls NEN: tra segment 13 (565504 byte)
+[2026-12-22 18:11:14] hls NEN: yeu cau segment 14 session 8
+[2026-12-22 18:11:15] hls NEN: tra segment 14 (868748 byte)
+[2026-12-22 18:11:15] hls NEN: yeu cau segment 15 session 8
+[2026-12-22 18:11:15] hls NEN: tra segment 15 (1293816 byte)
+[2026-12-22 18:11:15] hls NEN: yeu cau segment 16 session 8
+[2026-12-22 18:11:15] hls NEN: tra segment 16 (592576 byte)
+[2026-12-22 18:11:15] hls NEN: yeu cau segment 17 session 8
+[2026-12-22 18:11:17] hls NEN: tra segment 17 (983804 byte)
+[2026-12-22 18:11:17] hls NEN: yeu cau segment 18 session 8
+[2026-12-22 18:11:17] hls NEN: tra segment 18 (692592 byte)
+[2026-12-22 18:11:18] hls NEN: yeu cau segment 19 session 8
+[2026-12-22 18:11:18] hls NEN: tra segment 19 (888112 byte)
+[2026-12-22 18:11:18] hls NEN: yeu cau segment 20 session 8
+[2026-12-22 18:11:19] hls NEN: tra segment 20 (867432 byte)
+[2026-12-22 18:11:19] hls NEN: yeu cau segment 21 session 8
+[2026-12-22 18:11:19] hls NEN: tra segment 21 (717408 byte)
+[2026-12-22 18:11:19] hls NEN: yeu cau segment 22 session 8
+[2026-12-22 18:11:20] hls NEN: tra segment 22 (377504 byte)
+[2026-12-22 18:11:20] hls NEN: yeu cau segment 23 session 8
+[2026-12-22 18:11:20] hls NEN: tra segment 23 (610812 byte)
+[2026-12-22 18:11:20] hls NEN: yeu cau segment 24 session 8
+[2026-12-22 18:11:21] hls NEN: tra segment 24 (601600 byte)
+[2026-12-22 18:11:21] hls NEN: yeu cau segment 25 session 8
+[2026-12-22 18:11:21] hls NEN: tra segment 25 (562872 byte)
+[2026-12-22 18:11:21] hls NEN: yeu cau segment 26 session 8
+[2026-12-22 18:11:22] hls NEN: tra segment 26 (662136 byte)
+[2026-12-22 18:11:22] hls NEN: yeu cau segment 27 session 8
+[2026-12-22 18:11:22] hls NEN: tra segment 27 (400816 byte)
+[2026-12-22 18:11:22] hls NEN: yeu cau segment 28 session 8
+[2026-12-22 18:11:23] hls NEN: tra segment 28 (589192 byte)
+[2026-12-22 18:11:23] hls NEN: yeu cau segment 29 session 8
+[2026-12-22 18:11:24] hls NEN: tra segment 29 (685636 byte)
+[2026-12-22 18:11:24] hls NEN: yeu cau segment 30 session 8
+[2026-12-22 18:11:25] hls NEN: tra segment 30 (681312 byte)
+[2026-12-22 18:11:25] hls NEN: yeu cau segment 31 session 8
+[2026-12-22 18:11:25] hls NEN: tra segment 31 (1023472 byte)
+[2026-12-22 18:11:25] hls NEN: yeu cau segment 32 session 8
+[2026-12-22 18:11:26] hls NEN: tra segment 32 (1288928 byte)
+[2026-12-22 18:11:26] hls NEN: yeu cau segment 33 session 8
+[2026-12-22 18:11:27] hls NEN: tra segment 33 (773620 byte)
+[2026-12-22 18:11:27] hls NEN: yeu cau segment 34 session 8
+[2026-12-22 18:11:28] hls NEN: tra segment 34 (577724 byte)
+[2026-12-22 18:11:28] hls NEN: yeu cau segment 35 session 8
+[2026-12-22 18:11:28] hls NEN: tra segment 35 (617204 byte)
+[2026-12-22 18:11:28] hls NEN: yeu cau segment 36 session 8
+[2026-12-22 18:11:28] hls NEN: tra segment 36 (686200 byte)
+[2026-12-22 18:11:28] hls NEN: yeu cau segment 37 session 8
+[2026-12-22 18:11:29] hls NEN: tra segment 37 (1008808 byte)
+[2026-12-22 18:11:29] hls NEN: yeu cau segment 38 session 8
+[2026-12-22 18:11:30] hls NEN: tra segment 38 (1036444 byte)
+[2026-12-22 18:11:30] hls NEN: yeu cau segment 39 session 8
+[2026-12-22 18:11:30] hls NEN: tra segment 39 (495944 byte)
+[2026-12-22 18:11:30] hls NEN: yeu cau segment 40 session 8
+[2026-12-22 18:11:30] hls NEN: tra segment 40 (778320 byte)
+[2026-12-22 18:11:30] hls NEN: yeu cau segment 41 session 8
+[2026-12-22 18:11:31] hls NEN: tra segment 41 (380324 byte)
+[2026-12-22 18:11:31] hls NEN: yeu cau segment 42 session 8
+[2026-12-22 18:11:34] hls NEN: tra segment 42 (819492 byte)
+[2026-12-22 18:11:34] hls NEN: yeu cau segment 43 session 8
+[2026-12-22 18:11:34] hls NEN: tra segment 43 (512864 byte)
+[2026-12-22 18:11:34] hls NEN: yeu cau segment 44 session 8
+[2026-12-22 18:11:35] hls NEN: tra segment 44 (832088 byte)
+[2026-12-22 18:11:35] hls NEN: yeu cau segment 45 session 8
+[2026-12-22 18:11:35] hls NEN: tra segment 45 (614196 byte)
+[2026-12-22 18:11:35] hls NEN: yeu cau segment 46 session 8
+[2026-12-22 18:11:36] hls NEN: tra segment 46 (460600 byte)
+[2026-12-22 18:11:36] hls NEN: yeu cau segment 47 session 8
+[2026-12-22 18:11:37] hls NEN: tra segment 47 (441800 byte)
+[2026-12-22 18:11:37] hls NEN: yeu cau segment 48 session 8
+[2026-12-22 18:11:38] hls NEN: tra segment 48 (623596 byte)
+[2026-12-22 18:11:38] hls NEN: yeu cau segment 49 session 8
+[2026-12-22 18:11:38] hls NEN: tra segment 49 (935676 byte)
+[2026-12-22 18:11:38] hls NEN: yeu cau segment 50 session 8
+[2026-12-22 18:11:39] hls NEN: tra segment 50 (540876 byte)
+[2026-12-22 18:11:39] hls NEN: yeu cau segment 51 session 8
+[2026-12-22 18:11:39] hls NEN: tra segment 51 (884728 byte)
+[2026-12-22 18:11:39] hls NEN: yeu cau segment 52 session 8
+[2026-12-22 18:11:39] hls NEN: tra segment 52 (593140 byte)
+[2026-12-22 18:11:40] hls NEN: yeu cau segment 53 session 8
+[2026-12-22 18:11:40] hls NEN: tra segment 53 (892060 byte)
+[2026-12-22 18:11:40] hls NEN: yeu cau segment 54 session 8
+[2026-12-22 18:11:40] hls NEN: tra segment 54 (458532 byte)
+[2026-12-22 18:11:40] hls NEN: yeu cau segment 55 session 8
+[2026-12-22 18:11:40] hls NEN: tra segment 55 (755572 byte)
+[2026-12-22 18:11:40] hls NEN: yeu cau segment 56 session 8
+[2026-12-22 18:11:40] hls NEN: tra segment 56 (356072 byte)
+[2026-12-22 18:11:40] hls NEN: yeu cau segment 57 session 8
+[2026-12-22 18:11:41] hls NEN: tra segment 57 (878712 byte)
+[2026-12-22 18:11:41] hls NEN: yeu cau segment 58 session 8
+[2026-12-22 18:11:41] hls NEN: tra segment 58 (991324 byte)
+[2026-12-22 18:11:41] hls NEN: yeu cau segment 59 session 8
+[2026-12-22 18:11:41] hls NEN: tra segment 59 (905032 byte)
+[2026-12-22 18:11:51] hls NEN: yeu cau segment 60 session 8
+[2026-12-22 18:11:51] hls NEN: tra segment 60 (1629396 byte)
+[2026-12-22 18:12:00] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=0 itag=137 hls=YES)
+[2026-12-22 18:12:00] donate-popup: chua toi moc 5 tieng — khong hien
+[2026-12-22 18:12:24] MEMORY WARNING — bo nho trong 10 MB — xa session cu + cache thumb
+[2026-12-22 18:12:24] memory — evict HLS sessions cu, giu session 8
+[2026-12-22 18:12:24] thumb cache cleared (memory warning)
+[2026-12-22 18:36:48] resign active: thao video layer, giu audio nen
+[2026-12-22 18:36:49] become active: gan lai video layer
+[2026-12-22 18:36:49] resign active: thao video layer, giu audio nen
+[2026-12-22 18:36:49] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=0 itag=137 hls=YES)
+[2026-12-22 18:36:50] become active: gan lai video layer
+[2026-12-22 18:36:50] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=0 itag=137 hls=YES)
+[2026-12-22 18:37:00] resign active: thao video layer, giu audio nen
+[2026-12-22 18:37:00] hls NEN: yeu cau segment 322 session 8
+[2026-12-22 18:37:00] hls NEN: tra segment 322 (1586720 byte)
+[2026-12-22 18:37:00] hls NEN: yeu cau segment 323 session 8
+[2026-12-22 18:37:01] become active: gan lai video layer
+[2026-12-22 18:37:01] resign active: thao video layer, giu audio nen
+[2026-12-22 18:37:01] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=0 itag=137 hls=YES)
+[2026-12-22 18:37:02] hls NEN: tra segment 323 (1153192 byte)
+[2026-12-22 18:37:02] become active: gan lai video layer
+[2026-12-22 18:37:03] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=0 itag=137 hls=YES)
