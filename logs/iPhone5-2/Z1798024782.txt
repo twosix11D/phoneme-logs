@@ -5427,3 +5427,680 @@
 [2026-12-23 06:19:47 CH] WS: da noi lai — xin lich su cu cho hoi thoai dang cho ***3853
 [2026-12-23 06:19:47 CH] WS: xin lich su cu (cmd 510) thread=***3853 reqId=req_4
 [2026-12-23 06:19:47 CH] AUDIO-BG: dung audio im lang (len foreground)
+[2026-12-23 06:19:47 CH] WS: recv v=1 cmd=510 subCmd=1
+[2026-12-23 06:19:47 CH] WS: lich su cu 1-1: 9 tin
+[2026-12-23 06:19:47 CH] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***3853 (dang cho: 1)
+[2026-12-23 06:19:47 CH] Chat: lich su cu da gop: 1 tin (thread ***3853, them 4 moi, dinh tuyen 5 tin ve dung thread, bo 4 tin khong ro thread)
+[2026-12-23 06:19:47 CH] WS: da nhan lich su cu: 9 tin (thread ***3853)
+[2026-12-23 06:19:52 CH] CALL: ghi nhan dang callId so/len10 cho cuoc hien tai (tong 1 dang)
+[2026-12-23 06:19:52 CH] CALL: goi di thoai 1-1 -> Bảo Phúc (***3853) dang=so/len10
+[2026-12-23 06:19:52 CH] CALL: da mo man cuoc goi
+[2026-12-23 06:19:52 CH] CALL: requestcall (401) callee=***3853 dang=so/len10 typeRequest=1
+[2026-12-23 06:19:52 CH] CALL: requestcall OK: sessId=co servers=6 rtpIP=171.244.128.54:4200 rtcpIP=171.244.128.54:4200 keys=rtcpIP,id,settings,zrtc_config,protocol,showDebugInfo,rtpIP,ts,status,fromId,fec,servers,video,sessId,msg,changeZRTP,toId
+[2026-12-23 06:19:52 CH] CALL: requestcall ids: fromId=co (u32=0x1a568cb2) toId=co (u32=0x10cb72c3) sessLen=154
+[2026-12-23 06:19:52 CH] CALL: requestcall cfg: protocol=3 changeZRTP={
+    enable = 0;
+    threshold = 5;
+} video={
+    enable = 1;
+} zrtc_config keys=[farEndAgc,audioNack,encodeFpsNormalThreshold,audioEchoLevel,vieSuspendBwKbit,voiceDetect,agcGain,lowMicMinLvl,vieEffectType,audioJitterMax,audioEchoCancellation,agcMode,vieHevcDecoder,audioGainControl,minAudioDelayMs,autoAgc,maxBitrate,FECTimeCheck,jitterOptimize,aecmInternalRouting,frameDropper,audioChannel,fallbackServers,maxDurCheckNoRecord,qpMax,vieHevcEncEnable,selectedServer,keyFrameIntervalMs,lossPkgRatePoor,appLog,vieFastStartPer,gccEarlyCall,bwProfiles,increaseBwStepByStep,increaseBwIntervalMs,hwVideoEncoder,dynamicDevice,agcMaxLevel,codecMaxFps,maxHeight,bweSendSideHighLoss,bweSendSideHighRttMs,srtpKey,autoAgcMaxGain,maxVideoDelayMs,startMicLevel,socketReset,numberAudioDeviceReset,vidBwHoldToInc,videoNack,audioVDLevel,audQualityEst,audioHwEngine,selectServer2Side,audioNoiseSuppression,audioEncodeWorker,hevcCoef,maxWidth,bweSendSideLowRttMs,audioHighPassFilter,audioVoiceDetection,vidBwHldToIncThreshold,audFECTP,maxFT,vieMaxDecodeTimeMs,h264Decoder,mobileNwMaxBitrate,newRating,audioBitrate,audioFastAccelarate,startupBitrate,opusComplex,lowMicMaxLvl,minVideoDelayMs,nwPipe,x264Preset,numSelectedServer,maxPacketSize,startAudioInConnecting,audioNSLevel,audioEchoRouting,gccMode,qpMin,vidBweMinResetMs,selectedServerNum,checkLevelNoRecord,aecForMobile,supportTCP,preConnectExpire,encodeMaxReset,minBitrate,durationCheckNoReportSec,audioDeviceLayer,poorSignalTime,audioEngine,maxAudioDelayMs,micSource,timebaseEncoding,decreaseBwIntervalMs,audioSampleRate,bweSendSideLowLoss,calcAudQuality,timeCheckNoRecord,cacheType,gccAudio,feedFpsToBwe,partnerIP,zone,turnOffCameraBadNw,checkLevelAudioDeviceReset,renderFpsLow] settings keys=[checkTimeOut,rangeRating,sizeEchoBeforeCall,periodEchoBeforeCall,voipFTimeWifi,p2pCheckPkgRec,p2pReNegotiate,congestThreshold,voipFTime3G,rangeRemoteRating,logDebug,supportDetectCongestion,echoLossThreshold,dynamicFptime,p2p,dynamicBitrate,supportResumeCall,ping,voipResetTime,checkPkgRec,echoLossIncallThreshold,fromNoti,rangeRtt,supportCallBusy,checkPkgSent,traceroute]
+[2026-12-23 06:19:52 CH] CALL: zrtc_config: forceTCP=- supportTCP=0 protocol=- useTCP=- tcpPort=- enableTCP=- enableTcp=- enableChangeZRTP=-
+[2026-12-23 06:19:52 CH] ZRTC: join params dang=so/len10 callIdSo=co sessLen=154 callee=NO video=NO
+[2026-12-23 06:19:52 CH] ZRTC: dang noi relay (7 candidates, goi di, thoai) dang=so/len10
+[2026-12-23 06:19:52 CH] ZRTC: bat dau noi (6 candidates, thoai, timeout 4000ms)
+[2026-12-23 06:19:52 CH] CALL-RAW: goi tho #1 kind=1 transport=udp candidate=2 len=25 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=1 la=0
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 1 (udp, tu 203.12.252.6:4200, sau join 21ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] CALL-RAW: goi tho #2 kind=1 transport=udp candidate=4 len=25 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=2 la=0
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 2 (udp, tu 49.213.114.38:4200, sau join 26ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] CALL-RAW: goi tho #3 kind=1 transport=udp candidate=2 len=25 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=3 la=0
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 3 (udp, tu 203.12.252.6:4200, sau join 32ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] CALL-RAW: goi tho #4 kind=1 transport=udp candidate=4 len=25 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=4 la=0
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 4 (udp, tu 49.213.114.38:4200, sau join 39ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] CALL-RAW: goi tho #5 kind=1 transport=udp candidate=2 len=25 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=5 la=0
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 5 (udp, tu 203.12.252.6:4200, sau join 45ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 6 (udp, tu 49.213.114.38:4200, sau join 47ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 7 (udp, tu 171.244.128.54:4200, sau join 51ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 8 (udp, tu 171.244.128.54:4200, sau join 53ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 9 (udp, tu 14.238.143.140:4200, sau join 56ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 10 (udp, tu 171.244.128.54:4200, sau join 58ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 11 (udp, tu 14.238.143.140:4200, sau join 61ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 12 (udp, tu 14.238.143.140:4200, sau join 63ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 13 (udp, tu 58.187.8.51:4200, sau join 66ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 14 (udp, tu 58.187.8.51:4200, sau join 69ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 15 (udp, tu 58.187.8.51:4200, sau join 72ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 16 (udp, tu 42.1.81.69:4200, sau join 74ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 17 (udp, tu 42.1.81.69:4200, sau join 77ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 18 (udp, tu 42.1.81.69:4200, sau join 79ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 19 (tcp, tu 203.12.252.6:4200, sau join 83ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 20 (tcp, tu 49.213.114.38:4200, sau join 87ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 21 (tcp, tu 171.244.128.54:4200, sau join 120ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 22 (tcp, tu 58.187.8.51:4200, sau join 124ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 23 (tcp, tu 14.238.143.140:4200, sau join 126ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 24 (tcp, tu 42.1.81.69:4200, sau join 128ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 25 (udp, tu 49.213.114.38:4200, sau join 218ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 26 (udp, tu 203.12.252.6:4200, sau join 222ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 27 (udp, tu 171.244.128.54:4200, sau join 238ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 28 (udp, tu 14.238.143.140:4200, sau join 242ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 29 (udp, tu 58.187.8.51:4200, sau join 244ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 30 (udp, tu 42.1.81.69:4200, sau join 246ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 31 (udp, tu 203.12.252.6:4200, sau join 418ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 32 (udp, tu 49.213.114.38:4200, sau join 423ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 33 (udp, tu 171.244.128.54:4200, sau join 437ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 34 (udp, tu 14.238.143.140:4200, sau join 443ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 35 (udp, tu 58.187.8.51:4200, sau join 446ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] ZRTC: init_response resCode=-106 lan 36 (udp, tu 42.1.81.69:4200, sau join 449ms) ‚Äî cho tiep
+[2026-12-23 06:19:52 CH] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPhone5-2/Z***4782.txt","sha":"4e4d98f2bf98a0240f783d7e8c8340a02e95861a"}
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 37 (udp, tu 203.12.252.6:4200, sau join 619ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 38 (udp, tu 49.213.114.38:4200, sau join 623ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 39 (udp, tu 171.244.128.54:4200, sau join 638ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 40 (udp, tu 14.238.143.140:4200, sau join 642ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 41 (udp, tu 58.187.8.51:4200, sau join 644ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 42 (udp, tu 42.1.81.69:4200, sau join 646ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 43 (udp, tu 203.12.252.6:4200, sau join 850ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 44 (udp, tu 49.213.114.38:4200, sau join 854ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 45 (udp, tu 171.244.128.54:4200, sau join 863ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 46 (udp, tu 14.238.143.140:4200, sau join 870ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 47 (udp, tu 58.187.8.51:4200, sau join 874ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 48 (udp, tu 42.1.81.69:4200, sau join 877ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 49 (udp, tu 49.213.114.38:4200, sau join 1047ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 50 (udp, tu 203.12.252.6:4200, sau join 1051ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 51 (udp, tu 171.244.128.54:4200, sau join 1066ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 52 (udp, tu 14.238.143.140:4200, sau join 1071ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 53 (udp, tu 58.187.8.51:4200, sau join 1073ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 54 (udp, tu 42.1.81.69:4200, sau join 1075ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 55 (udp, tu 203.12.252.6:4200, sau join 1244ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 56 (udp, tu 49.213.114.38:4200, sau join 1248ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 57 (udp, tu 171.244.128.54:4200, sau join 1263ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 58 (udp, tu 14.238.143.140:4200, sau join 1267ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 59 (udp, tu 58.187.8.51:4200, sau join 1269ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 60 (udp, tu 42.1.81.69:4200, sau join 1271ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 61 (udp, tu 203.12.252.6:4200, sau join 1446ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 62 (udp, tu 49.213.114.38:4200, sau join 1450ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 63 (udp, tu 171.244.128.54:4200, sau join 1465ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 64 (udp, tu 14.238.143.140:4200, sau join 1469ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 65 (udp, tu 58.187.8.51:4200, sau join 1471ms) ‚Äî cho tiep
+[2026-12-23 06:19:53 CH] ZRTC: init_response resCode=-106 lan 66 (udp, tu 42.1.81.69:4200, sau join 1474ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 67 (udp, tu 203.12.252.6:4200, sau join 1648ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 68 (udp, tu 49.213.114.38:4200, sau join 1652ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 69 (udp, tu 171.244.128.54:4200, sau join 1666ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 70 (udp, tu 14.238.143.140:4200, sau join 1670ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 71 (udp, tu 58.187.8.51:4200, sau join 1672ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 72 (udp, tu 42.1.81.69:4200, sau join 1674ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 73 (udp, tu 203.12.252.6:4200, sau join 1848ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 74 (udp, tu 49.213.114.38:4200, sau join 1853ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 75 (udp, tu 171.244.128.54:4200, sau join 1866ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 76 (udp, tu 14.238.143.140:4200, sau join 1870ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 77 (udp, tu 58.187.8.51:4200, sau join 1872ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 78 (udp, tu 42.1.81.69:4200, sau join 1874ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 79 (udp, tu 203.12.252.6:4200, sau join 2049ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 80 (udp, tu 49.213.114.38:4200, sau join 2053ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 81 (udp, tu 171.244.128.54:4200, sau join 2071ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 82 (udp, tu 14.238.143.140:4200, sau join 2075ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 83 (udp, tu 58.187.8.51:4200, sau join 2077ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 84 (udp, tu 42.1.81.69:4200, sau join 2079ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 85 (udp, tu 49.213.114.38:4200, sau join 2254ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 86 (udp, tu 203.12.252.6:4200, sau join 2258ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 87 (udp, tu 171.244.128.54:4200, sau join 2272ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 88 (udp, tu 14.238.143.140:4200, sau join 2277ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 89 (udp, tu 58.187.8.51:4200, sau join 2279ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 90 (udp, tu 42.1.81.69:4200, sau join 2281ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 91 (udp, tu 203.12.252.6:4200, sau join 2459ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 92 (udp, tu 49.213.114.38:4200, sau join 2463ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 93 (udp, tu 171.244.128.54:4200, sau join 2478ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 94 (udp, tu 14.238.143.140:4200, sau join 2482ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 95 (udp, tu 58.187.8.51:4200, sau join 2484ms) ‚Äî cho tiep
+[2026-12-23 06:19:54 CH] ZRTC: init_response resCode=-106 lan 96 (udp, tu 42.1.81.69:4200, sau join 2486ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 97 (udp, tu 49.213.114.38:4200, sau join 2655ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 98 (udp, tu 203.12.252.6:4200, sau join 2659ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 99 (udp, tu 171.244.128.54:4200, sau join 2671ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 100 (udp, tu 14.238.143.140:4200, sau join 2675ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 101 (udp, tu 58.187.8.51:4200, sau join 2677ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 102 (udp, tu 42.1.81.69:4200, sau join 2680ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 103 (udp, tu 203.12.252.6:4200, sau join 2856ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 104 (udp, tu 49.213.114.38:4200, sau join 2861ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 105 (udp, tu 171.244.128.54:4200, sau join 2875ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 106 (udp, tu 58.187.8.51:4200, sau join 2879ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 107 (udp, tu 14.238.143.140:4200, sau join 2881ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 108 (udp, tu 42.1.81.69:4200, sau join 2883ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 109 (udp, tu 203.12.252.6:4200, sau join 3031ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 110 (udp, tu 49.213.114.38:4200, sau join 3035ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 111 (udp, tu 171.244.128.54:4200, sau join 3057ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 112 (udp, tu 14.238.143.140:4200, sau join 3061ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 113 (udp, tu 58.187.8.51:4200, sau join 3063ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 114 (udp, tu 42.1.81.69:4200, sau join 3065ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 115 (udp, tu 203.12.252.6:4200, sau join 3262ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 116 (udp, tu 49.213.114.38:4200, sau join 3266ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 117 (udp, tu 171.244.128.54:4200, sau join 3274ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 118 (udp, tu 14.238.143.140:4200, sau join 3278ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 119 (udp, tu 58.187.8.51:4200, sau join 3280ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 120 (udp, tu 42.1.81.69:4200, sau join 3282ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 121 (udp, tu 203.12.252.6:4200, sau join 3458ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 122 (udp, tu 49.213.114.38:4200, sau join 3462ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 123 (udp, tu 171.244.128.54:4200, sau join 3474ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 124 (udp, tu 14.238.143.140:4200, sau join 3479ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 125 (udp, tu 58.187.8.51:4200, sau join 3481ms) ‚Äî cho tiep
+[2026-12-23 06:19:55 CH] ZRTC: init_response resCode=-106 lan 126 (udp, tu 42.1.81.69:4200, sau join 3483ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 127 (udp, tu 203.12.252.6:4200, sau join 3659ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 128 (udp, tu 49.213.114.38:4200, sau join 3663ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 129 (udp, tu 171.244.128.54:4200, sau join 3679ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 130 (udp, tu 14.238.143.140:4200, sau join 3683ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 131 (udp, tu 58.187.8.51:4200, sau join 3685ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 132 (udp, tu 42.1.81.69:4200, sau join 3687ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 133 (udp, tu 49.213.114.38:4200, sau join 3860ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 134 (udp, tu 203.12.252.6:4200, sau join 3862ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 135 (udp, tu 171.244.128.54:4200, sau join 3877ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 136 (udp, tu 14.238.143.140:4200, sau join 3881ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 137 (udp, tu 58.187.8.51:4200, sau join 3883ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 138 (udp, tu 42.1.81.69:4200, sau join 3885ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: NOI THAT BAI: InitCall timeout sau 4000ms (6 candidates, relay tra resCode=-106 x138)
+[2026-12-23 06:19:56 CH] CALL: ZRTC THAT BAI: InitCall timeout sau 4000ms (6 candidates, relay tra resCode=-106 x138)
+[2026-12-23 06:19:56 CH] ZRTC: InitCall -106 het candidates — thu lai lan 2 (xoay relay, bo server dau) dang=so/len10
+[2026-12-23 06:19:56 CH] ZRTC: join params dang=so/len10 callIdSo=co sessLen=154 callee=NO video=NO
+[2026-12-23 06:19:56 CH] ZRTC: dang noi relay (7 candidates, goi di, thoai) dang=so/len10
+[2026-12-23 06:19:56 CH] ZRTC: bat dau noi (6 candidates, thoai, timeout 4000ms)
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 1 (udp, tu 203.12.252.6:4200, sau join 25ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 2 (udp, tu 49.213.114.38:4200, sau join 28ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 3 (udp, tu 203.12.252.6:4200, sau join 31ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 4 (udp, tu 49.213.114.38:4200, sau join 33ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 5 (udp, tu 203.12.252.6:4200, sau join 36ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 6 (udp, tu 49.213.114.38:4200, sau join 38ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 7 (tcp, tu 203.12.252.6:4200, sau join 40ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 8 (tcp, tu 49.213.114.38:4200, sau join 43ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 9 (udp, tu 14.238.143.140:4200, sau join 46ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 10 (udp, tu 14.238.143.140:4200, sau join 48ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 11 (udp, tu 14.238.143.140:4200, sau join 51ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 12 (udp, tu 42.1.81.69:4200, sau join 53ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 13 (udp, tu 171.244.128.54:4200, sau join 55ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 14 (udp, tu 58.187.8.51:4200, sau join 57ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 15 (udp, tu 42.1.81.69:4200, sau join 59ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 16 (udp, tu 42.1.81.69:4200, sau join 61ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 17 (udp, tu 171.244.128.54:4200, sau join 63ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 18 (udp, tu 58.187.8.51:4200, sau join 65ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 19 (udp, tu 171.244.128.54:4200, sau join 67ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 20 (udp, tu 58.187.8.51:4200, sau join 69ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 21 (tcp, tu 58.187.8.51:4200, sau join 71ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 22 (tcp, tu 14.238.143.140:4200, sau join 73ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 23 (tcp, tu 171.244.128.54:4200, sau join 75ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 24 (tcp, tu 42.1.81.69:4200, sau join 78ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 25 (udp, tu 203.12.252.6:4200, sau join 242ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 26 (udp, tu 49.213.114.38:4200, sau join 246ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 27 (udp, tu 14.238.143.140:4200, sau join 269ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 28 (udp, tu 58.187.8.51:4200, sau join 273ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 29 (udp, tu 42.1.81.69:4200, sau join 275ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 30 (udp, tu 171.244.128.54:4200, sau join 278ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 31 (udp, tu 203.12.252.6:4200, sau join 444ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 32 (udp, tu 49.213.114.38:4200, sau join 448ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 33 (udp, tu 14.238.143.140:4200, sau join 470ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 34 (udp, tu 58.187.8.51:4200, sau join 474ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 35 (udp, tu 42.1.81.69:4200, sau join 476ms) ‚Äî cho tiep
+[2026-12-23 06:19:56 CH] ZRTC: init_response resCode=-106 lan 36 (udp, tu 171.244.128.54:4200, sau join 478ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 37 (udp, tu 203.12.252.6:4200, sau join 645ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 38 (udp, tu 49.213.114.38:4200, sau join 649ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 39 (udp, tu 14.238.143.140:4200, sau join 666ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 40 (udp, tu 58.187.8.51:4200, sau join 675ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 41 (udp, tu 42.1.81.69:4200, sau join 679ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 42 (udp, tu 171.244.128.54:4200, sau join 681ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 43 (udp, tu 203.12.252.6:4200, sau join 846ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 44 (udp, tu 49.213.114.38:4200, sau join 850ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 45 (udp, tu 14.238.143.140:4200, sau join 867ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 46 (udp, tu 58.187.8.51:4200, sau join 871ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 47 (udp, tu 42.1.81.69:4200, sau join 873ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 48 (udp, tu 171.244.128.54:4200, sau join 875ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 49 (udp, tu 203.12.252.6:4200, sau join 1048ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 50 (udp, tu 49.213.114.38:4200, sau join 1052ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 51 (udp, tu 14.238.143.140:4200, sau join 1068ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 52 (udp, tu 58.187.8.51:4200, sau join 1073ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 53 (udp, tu 42.1.81.69:4200, sau join 1075ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 54 (udp, tu 171.244.128.54:4200, sau join 1077ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 55 (udp, tu 203.12.252.6:4200, sau join 1249ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 56 (udp, tu 49.213.114.38:4200, sau join 1254ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 57 (udp, tu 58.187.8.51:4200, sau join 1274ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 58 (udp, tu 14.238.143.140:4200, sau join 1278ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 59 (udp, tu 42.1.81.69:4200, sau join 1280ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 60 (udp, tu 171.244.128.54:4200, sau join 1282ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 61 (udp, tu 203.12.252.6:4200, sau join 1428ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 62 (udp, tu 49.213.114.38:4200, sau join 1432ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 63 (udp, tu 14.238.143.140:4200, sau join 1449ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 64 (udp, tu 58.187.8.51:4200, sau join 1454ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 65 (udp, tu 42.1.81.69:4200, sau join 1456ms) ‚Äî cho tiep
+[2026-12-23 06:19:57 CH] ZRTC: init_response resCode=-106 lan 66 (udp, tu 171.244.128.54:4200, sau join 1458ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 67 (udp, tu 203.12.252.6:4200, sau join 1648ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 68 (udp, tu 49.213.114.38:4200, sau join 1653ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 69 (udp, tu 14.238.143.140:4200, sau join 1669ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 70 (udp, tu 58.187.8.51:4200, sau join 1674ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 71 (udp, tu 42.1.81.69:4200, sau join 1676ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 72 (udp, tu 171.244.128.54:4200, sau join 1678ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 73 (udp, tu 203.12.252.6:4200, sau join 1854ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 74 (udp, tu 49.213.114.38:4200, sau join 1858ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 75 (udp, tu 58.187.8.51:4200, sau join 1872ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 76 (udp, tu 14.238.143.140:4200, sau join 1877ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 77 (udp, tu 42.1.81.69:4200, sau join 1879ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 78 (udp, tu 171.244.128.54:4200, sau join 1881ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 79 (udp, tu 203.12.252.6:4200, sau join 2052ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 80 (udp, tu 49.213.114.38:4200, sau join 2056ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 81 (udp, tu 14.238.143.140:4200, sau join 2072ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 82 (udp, tu 58.187.8.51:4200, sau join 2076ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 83 (udp, tu 42.1.81.69:4200, sau join 2078ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 84 (udp, tu 171.244.128.54:4200, sau join 2080ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 85 (udp, tu 203.12.252.6:4200, sau join 2252ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 86 (udp, tu 49.213.114.38:4200, sau join 2257ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 87 (udp, tu 14.238.143.140:4200, sau join 2274ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 88 (udp, tu 58.187.8.51:4200, sau join 2278ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 89 (udp, tu 42.1.81.69:4200, sau join 2280ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 90 (udp, tu 171.244.128.54:4200, sau join 2282ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 91 (udp, tu 203.12.252.6:4200, sau join 2455ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 92 (udp, tu 49.213.114.38:4200, sau join 2459ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 93 (udp, tu 14.238.143.140:4200, sau join 2476ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 94 (udp, tu 58.187.8.51:4200, sau join 2480ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 95 (udp, tu 42.1.81.69:4200, sau join 2482ms) ‚Äî cho tiep
+[2026-12-23 06:19:58 CH] ZRTC: init_response resCode=-106 lan 96 (udp, tu 171.244.128.54:4200, sau join 2484ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 97 (udp, tu 203.12.252.6:4200, sau join 2658ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 98 (udp, tu 49.213.114.38:4200, sau join 2662ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 99 (udp, tu 14.238.143.140:4200, sau join 2679ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 100 (udp, tu 58.187.8.51:4200, sau join 2683ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 101 (udp, tu 42.1.81.69:4200, sau join 2685ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 102 (udp, tu 171.244.128.54:4200, sau join 2687ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 103 (udp, tu 203.12.252.6:4200, sau join 2855ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 104 (udp, tu 49.213.114.38:4200, sau join 2859ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 105 (udp, tu 14.238.143.140:4200, sau join 2876ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 106 (udp, tu 58.187.8.51:4200, sau join 2880ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 107 (udp, tu 42.1.81.69:4200, sau join 2882ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 108 (udp, tu 171.244.128.54:4200, sau join 2884ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 109 (udp, tu 203.12.252.6:4200, sau join 3066ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 110 (udp, tu 49.213.114.38:4200, sau join 3071ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 111 (udp, tu 58.187.8.51:4200, sau join 3090ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 112 (udp, tu 14.238.143.140:4200, sau join 3094ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 113 (udp, tu 42.1.81.69:4200, sau join 3096ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 114 (udp, tu 171.244.128.54:4200, sau join 3098ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 115 (udp, tu 203.12.252.6:4200, sau join 3257ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 116 (udp, tu 49.213.114.38:4200, sau join 3261ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 117 (udp, tu 14.238.143.140:4200, sau join 3278ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 118 (udp, tu 58.187.8.51:4200, sau join 3282ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 119 (udp, tu 42.1.81.69:4200, sau join 3284ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 120 (udp, tu 171.244.128.54:4200, sau join 3286ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 121 (udp, tu 203.12.252.6:4200, sau join 3459ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 122 (udp, tu 49.213.114.38:4200, sau join 3463ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 123 (udp, tu 14.238.143.140:4200, sau join 3479ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 124 (udp, tu 58.187.8.51:4200, sau join 3484ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 125 (udp, tu 42.1.81.69:4200, sau join 3486ms) ‚Äî cho tiep
+[2026-12-23 06:19:59 CH] ZRTC: init_response resCode=-106 lan 126 (udp, tu 171.244.128.54:4200, sau join 3488ms) ‚Äî cho tiep
+[2026-12-23 06:20:00 CH] ZRTC: init_response resCode=-106 lan 127 (udp, tu 203.12.252.6:4200, sau join 3658ms) ‚Äî cho tiep
+[2026-12-23 06:20:00 CH] ZRTC: init_response resCode=-106 lan 128 (udp, tu 49.213.114.38:4200, sau join 3661ms) ‚Äî cho tiep
+[2026-12-23 06:20:00 CH] ZRTC: init_response resCode=-106 lan 129 (udp, tu 14.238.143.140:4200, sau join 3681ms) ‚Äî cho tiep
+[2026-12-23 06:20:00 CH] ZRTC: init_response resCode=-106 lan 130 (udp, tu 58.187.8.51:4200, sau join 3683ms) ‚Äî cho tiep
+[2026-12-23 06:20:00 CH] ZRTC: init_response resCode=-106 lan 131 (udp, tu 42.1.81.69:4200, sau join 3686ms) ‚Äî cho tiep
+[2026-12-23 06:20:00 CH] ZRTC: init_response resCode=-106 lan 132 (udp, tu 171.244.128.54:4200, sau join 3688ms) ‚Äî cho tiep
+[2026-12-23 06:20:00 CH] ZRTC: init_response resCode=-106 lan 133 (udp, tu 203.12.252.6:4200, sau join 3864ms) ‚Äî cho tiep
+[2026-12-23 06:20:00 CH] ZRTC: init_response resCode=-106 lan 134 (udp, tu 49.213.114.38:4200, sau join 3868ms) ‚Äî cho tiep
+[2026-12-23 06:20:00 CH] ZRTC: init_response resCode=-106 lan 135 (udp, tu 14.238.143.140:4200, sau join 3885ms) ‚Äî cho tiep
+[2026-12-23 06:20:00 CH] ZRTC: init_response resCode=-106 lan 136 (udp, tu 58.187.8.51:4200, sau join 3890ms) ‚Äî cho tiep
+[2026-12-23 06:20:00 CH] ZRTC: init_response resCode=-106 lan 137 (udp, tu 42.1.81.69:4200, sau join 3896ms) ‚Äî cho tiep
+[2026-12-23 06:20:00 CH] ZRTC: init_response resCode=-106 lan 138 (udp, tu 171.244.128.54:4200, sau join 3899ms) ‚Äî cho tiep
+[2026-12-23 06:20:00 CH] ZRTC: NOI THAT BAI: InitCall timeout sau 4000ms (6 candidates, relay tra resCode=-106 x138)
+[2026-12-23 06:20:00 CH] CALL: ZRTC THAT BAI: InitCall timeout sau 4000ms (6 candidates, relay tra resCode=-106 x138)
+[2026-12-23 06:20:00 CH] CALL: xem truoc cuoc goi: 'Cuộc gọi thoại đi' (thread=***3853 video=NO di daNghe=NO 0s)
+[2026-12-23 06:20:00 CH] CALL: da reset trang thai goi (media/ZRTC/timer/watchdog da dung; man se dong sau 2.5s) — cuoc sau bat dau sach
+[2026-12-23 06:20:00 CH] CALL: ket thuc (goi di) dang=so/len10 ly do=InitCall timeout sau 4000ms (6 candidates, relay tra resCode=-106 x138) | media: tx=0 rx=0 PHAT=0 mic=0 (loi mic 0) video ve 0 goi / giai 0 khung | tho raw=276 audioTho=0 videoTho=0 rtcpTho=0 PTcuoi=0
+[2026-12-23 06:20:00 CH] LP: poll #2 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-23 06:20:02 CH] CALL: da dong man cuoc goi
+[2026-12-23 06:20:09 CH] Gui tin: thread=***3853 nhom=khong dai=2
+[2026-12-23 06:20:09 CH] CHAT: hien thread=***3853 ten='Bảo Phúc' soTin=2 tinDau='Hi'
+[2026-12-23 06:20:09 CH] WS: recv v=1 cmd=501 subCmd=0
+[2026-12-23 06:20:09 CH] Gui tin: ok msgId=?
+[2026-12-23 06:20:09 CH] Nhan tin: 1 tin 1-1 (cmd 501) msgType=[0]
+[2026-12-23 06:20:09 CH] WS: recv v=1 cmd=502 subCmd=0
+[2026-12-23 06:20:09 CH] WS: cmd 502 subCmd 0 keys=encrypt,data,error_message,error_code dataKeys=groupMsgs,eesession,msgs,pageMsgs,groupSeens,clearUnreads,seens,more,delivereds
+[2026-12-23 06:20:15 CH] LP: poll #3 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-23 06:20:16 CH] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-23 06:20:16 CH] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-23 06:20:16 CH] LP: voip act=cancel ts=***4813 tuoi=3s params=co uidN=co
+[2026-12-23 06:20:16 CH] LP: voip cancel FRESH -> xu ly goi nho (dang=so/len9 act=cancel tuoi=3s)
+[2026-12-23 06:20:16 CH] CALL WS: nhan act=cancel dang=so/len9 nhom=khong
+[2026-12-23 06:20:16 CH] LP: poll #4 ok kieu=30 lastActionId=***2545 qs={14:***9220,17:***3338,18:***5300,19:***2491,20:***7579,4:***2545,5:***9220,603_0:***9220,603_1:***9220,604_0:***9220} controls=1 voip=1 khac={}
+[2026-12-23 06:20:16 CH] CALL: voip act=cancel khong khop dang callId nao da ghi nhan cua cuoc hien tai (nhan dang=so/len9, trangThai=khong co cuoc) — bo qua, khong pha cuoc dang dien ra
+[2026-12-23 06:20:16 CH] CALL WS: LA — act=cancel dang=so/len9 nhan duoc nhung KHONG CO cuoc goi nao dang mo (co the la cuoc DEN bi mat request/invite)
+[2026-12-23 06:20:16 CH] CALL-UI: mo-cho noi-dung: container frame={{0, 0}, {320, 568}} superview=UIWindow window=UIWindow subviews=2 card frame={{10, 114}, {300, 340}} cardBG=UIDeviceWhiteColorSpace 1 1 ten='Bảo Phúc' nut1='Gọi lại' frame={{20, 226}, {120, 52}} nut2='Đóng' frame={{160, 226}, {120, 52}}
+[2026-12-23 06:20:16 CH] CALL-UI: mo-cho window-hierarchy: windows=2 keyWindow=0x1f035a50 delegateWindow=0x1f035a50
+[2026-12-23 06:20:16 CH] CALL-UI: mo-cho window[0]: class=UIWindow ptr=0x1f035a50 key=YES hidden=NO alpha=1.00 level=0 frame={{0, 0}, {320, 568}}
+[2026-12-23 06:20:16 CH] CALL-UI: mo-cho window[1]: class=UITextEffectsWindow ptr=0x1dd03b60 key=NO hidden=YES alpha=1.00 level=10 frame={{0, 0}, {320, 568}}
+[2026-12-23 06:20:16 CH] CALL-UI: mo-cho window-hierarchy: container hidden=NO alpha=1.00 window=0x1f035a50 window==keyWindow?YES window==delegateWindow?YES index=1/2 superview=UIWindow
+[2026-12-23 06:20:16 CH] WS: recv v=1 cmd=501 subCmd=0
+[2026-12-23 06:20:16 CH] Nhan tin: 1 tin 1-1 (cmd 501) msgType=[0]
+[2026-12-23 06:20:16 CH] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-23 06:20:16 CH] WS: control act_type=voip act=cancel dang=so/len9 keys=act_type,act,data
+[2026-12-23 06:20:16 CH] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-23 06:20:16 CH] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-23 06:20:16 CH] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-23 06:20:16 CH] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-23 06:20:16 CH] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-23 06:20:16 CH] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-23 06:20:16 CH] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-23 06:20:16 CH] CALL WS: voip act=cancel caller=co nhom=khong dang=so/len9 video=NO
+[2026-12-23 06:20:16 CH] CALL-UI: nhac chuong play=OK
+[2026-12-23 06:20:16 CH] CALL-UI: UI cuoc goi den DA HIEN (cho) Bảo Phúc dang=so/len9 nguon=LP-cancel
+[2026-12-23 06:20:16 CH] NOTIFY: da dang (incoming-call, badge=1)
+[2026-12-23 06:20:16 CH] CALL-UI: mo UI cuoc goi den (caller=Bảo Phúc dang=so/len9 nguon=LP-cancel tuoi<=5s, cho invite 10s)
+[2026-12-23 06:20:16 CH] NOTIFY: da nhan local notification (type=incoming-call, appState=0)
+[2026-12-23 06:20:16 CH] NOTIFY: thong bao toi luc app dang mo (khong phai bam) — khong mo lai UI
+[2026-12-23 06:20:16 CH] CALLMSG: tin 'Cuộc gọi' cua server (thread=***3853 isMine=NO msgType=0 ts=***6552) — dich thanh xem truoc phan biet duoc
+[2026-12-23 06:20:16 CH] CALL-UI: bo qua (UI cho dang mo cho cung cuoc goi dang=rong)
+[2026-12-23 06:20:16 CH] CHAT: hien thread=***3853 ten='Bảo Phúc' soTin=3 tinDau='Hi'
+[2026-12-23 06:20:16 CH] CALL WS: nhan act=cancel dang=so/len9 nhom=khong
+[2026-12-23 06:20:16 CH] CALL: voip act=cancel khong khop dang callId nao da ghi nhan cua cuoc hien tai (nhan dang=so/len9, trangThai=khong co cuoc) — bo qua, khong pha cuoc dang dien ra
+[2026-12-23 06:20:16 CH] CALL WS: LA — act=cancel dang=so/len9 nhan duoc nhung KHONG CO cuoc goi nao dang mo (co the la cuoc DEN bi mat request/invite)
+[2026-12-23 06:20:16 CH] CALL-UI: bo qua (UI cho dang mo cho cung cuoc goi dang=so/len9)
+[2026-12-23 06:20:16 CH] CHAT: avatar hien thi (co URL, tu cache, uid thu 2 trong phien chat)
+[2026-12-23 06:20:16 CH] CALL-UI: kiem-tra-lai 0.3s noi-dung: container frame={{0, 0}, {320, 568}} superview=UIWindow window=UIWindow subviews=2 card frame={{10, 114}, {300, 340}} cardBG=UIDeviceWhiteColorSpace 1 1 ten='Bảo Phúc' nut1='Gọi lại' frame={{20, 226}, {120, 52}} nut2='Đóng' frame={{160, 226}, {120, 52}}
+[2026-12-23 06:20:16 CH] CALL-UI: kiem-tra-lai 0.3s window-hierarchy: windows=2 keyWindow=0x1f035a50 delegateWindow=0x1f035a50
+[2026-12-23 06:20:16 CH] CALL-UI: kiem-tra-lai 0.3s window[0]: class=UIWindow ptr=0x1f035a50 key=YES hidden=NO alpha=1.00 level=0 frame={{0, 0}, {320, 568}}
+[2026-12-23 06:20:16 CH] CALL-UI: kiem-tra-lai 0.3s window[1]: class=UITextEffectsWindow ptr=0x1dd03b60 key=NO hidden=YES alpha=1.00 level=10 frame={{0, 0}, {320, 568}}
+[2026-12-23 06:20:16 CH] CALL-UI: kiem-tra-lai 0.3s window-hierarchy: container hidden=NO alpha=1.00 window=0x1f035a50 window==keyWindow?YES window==delegateWindow?YES index=1/2 superview=UIWindow
+[2026-12-23 06:20:16 CH] CALL-UI: render-kiem-tra: pixel sang=6386 (tong 12288) — >0 nghia la hierarchy VE DUOC ra bitmap, 0 nghia la hierarchy rong/hong
+[2026-12-23 06:20:18 CH] CALL-UI: bam nut chinh 'Gọi lại' (frame={{20, 226}, {120, 52}}, pending=YES missed=NO)
+[2026-12-23 06:20:18 CH] CALL-UI: goi lai tu UI cho caller=Bảo Phúc (dang=so/len9)
+[2026-12-23 06:20:18 CH] CALL-UI: goi lai tu UI cho (caller=Bảo Phúc dang=so/len9)
+[2026-12-23 06:20:18 CH] MISSED-CALL: goi lai caller=Bảo Phúc (***3853)
+[2026-12-23 06:20:18 CH] CALL: ghi nhan dang callId so/len9 cho cuoc hien tai (tong 1 dang)
+[2026-12-23 06:20:18 CH] CALL: goi di thoai 1-1 -> Bảo Phúc (***3853) dang=so/len9
+[2026-12-23 06:20:18 CH] CALL: da mo man cuoc goi
+[2026-12-23 06:20:18 CH] CALL: requestcall (401) callee=***3853 dang=so/len9 typeRequest=1
+[2026-12-23 06:20:18 CH] CALL: requestcall OK: sessId=co servers=7 rtpIP=171.244.25.117:4200 rtcpIP=171.244.25.117:4200 keys=rtcpIP,id,settings,zrtc_config,protocol,showDebugInfo,rtpIP,ts,status,fromId,fec,servers,video,sessId,msg,changeZRTP,toId
+[2026-12-23 06:20:18 CH] CALL: requestcall ids: fromId=co (u32=0x1a568cb2) toId=co (u32=0x10cb72c3) sessLen=154
+[2026-12-23 06:20:18 CH] CALL: requestcall cfg: protocol=3 changeZRTP={
+    enable = 0;
+    threshold = 5;
+} video={
+    enable = 1;
+} zrtc_config keys=[farEndAgc,audioNack,encodeFpsNormalThreshold,audioEchoLevel,vieSuspendBwKbit,voiceDetect,agcGain,lowMicMinLvl,vieEffectType,audioJitterMax,audioEchoCancellation,agcMode,vieHevcDecoder,audioGainControl,minAudioDelayMs,autoAgc,maxBitrate,FECTimeCheck,jitterOptimize,aecmInternalRouting,frameDropper,audioChannel,fallbackServers,maxDurCheckNoRecord,qpMax,vieHevcEncEnable,selectedServer,keyFrameIntervalMs,lossPkgRatePoor,appLog,vieFastStartPer,gccEarlyCall,bwProfiles,increaseBwStepByStep,increaseBwIntervalMs,hwVideoEncoder,dynamicDevice,agcMaxLevel,codecMaxFps,maxHeight,bweSendSideHighLoss,bweSendSideHighRttMs,srtpKey,autoAgcMaxGain,maxVideoDelayMs,startMicLevel,socketReset,numberAudioDeviceReset,vidBwHoldToInc,videoNack,audioVDLevel,audQualityEst,audioHwEngine,selectServer2Side,audioNoiseSuppression,audioEncodeWorker,hevcCoef,maxWidth,bweSendSideLowRttMs,audioHighPassFilter,audioVoiceDetection,vidBwHldToIncThreshold,audFECTP,maxFT,vieMaxDecodeTimeMs,h264Decoder,mobileNwMaxBitrate,newRating,audioBitrate,audioFastAccelarate,startupBitrate,opusComplex,lowMicMaxLvl,minVideoDelayMs,nwPipe,x264Preset,numSelectedServer,maxPacketSize,startAudioInConnecting,audioNSLevel,audioEchoRouting,gccMode,qpMin,vidBweMinResetMs,selectedServerNum,checkLevelNoRecord,aecForMobile,supportTCP,preConnectExpire,encodeMaxReset,minBitrate,durationCheckNoReportSec,audioDeviceLayer,poorSignalTime,audioEngine,maxAudioDelayMs,micSource,timebaseEncoding,decreaseBwIntervalMs,audioSampleRate,bweSendSideLowLoss,calcAudQuality,timeCheckNoRecord,cacheType,gccAudio,feedFpsToBwe,partnerIP,zone,turnOffCameraBadNw,checkLevelAudioDeviceReset,renderFpsLow] settings keys=[checkTimeOut,rangeRating,sizeEchoBeforeCall,periodEchoBeforeCall,voipFTimeWifi,p2pCheckPkgRec,p2pReNegotiate,congestThreshold,voipFTime3G,rangeRemoteRating,logDebug,supportDetectCongestion,echoLossThreshold,dynamicFptime,p2p,dynamicBitrate,supportResumeCall,ping,voipResetTime,checkPkgRec,echoLossIncallThreshold,fromNoti,rangeRtt,supportCallBusy,checkPkgSent,traceroute]
+[2026-12-23 06:20:18 CH] CALL: zrtc_config: forceTCP=- supportTCP=0 protocol=- useTCP=- tcpPort=- enableTCP=- enableTcp=- enableChangeZRTP=-
+[2026-12-23 06:20:18 CH] ZRTC: join params dang=so/len9 callIdSo=co sessLen=154 callee=NO video=NO
+[2026-12-23 06:20:18 CH] ZRTC: dang noi relay (8 candidates, goi di, thoai) dang=so/len9
+[2026-12-23 06:20:18 CH] ZRTC: bat dau noi (7 candidates, thoai, timeout 4000ms)
+[2026-12-23 06:20:18 CH] CALL-RAW: goi tho #1 kind=1 transport=udp candidate=0 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=1 la=0
+[2026-12-23 06:20:18 CH] ZRTC: da noi relay (udp candidate 0/7 171.244.25.117:4200, sau join 23ms, resCode loi 0 x0, localUdpPort=62014 publicP2P=KHONG)
+[2026-12-23 06:20:18 CH] ZRTC: VIDEO duong truyen 2.3.22 ‚Äî chot relay candidate 0/7 (udp), dong transport con lai ngay
+[2026-12-23 06:20:18 CH] CALL: ZRTC DA NOI (udp) candidate=0/7 relayDaChon=co dang=so/len9 sauInvite=-1ms prejoinLuot=0 localUdpPort=62014 publicP2P=KHONG
+[2026-12-23 06:20:18 CH] CALL-RAW: goi tho #2 kind=1 transport=udp candidate=3 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=2 la=0
+[2026-12-23 06:20:18 CH] CALL: request (416) invite callee=***3853 dang=so/len9 session=co
+[2026-12-23 06:20:18 CH] CALL-RAW: goi tho #3 kind=1 transport=udp candidate=5 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=3 la=0
+[2026-12-23 06:20:18 CH] CALL-RAW: goi tho #4 kind=1 transport=udp candidate=0 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=4 la=0
+[2026-12-23 06:20:18 CH] CALL-RAW: goi tho #5 kind=1 transport=udp candidate=3 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=5 la=0
+[2026-12-23 06:20:18 CH] CALL: invite OK — doi phuong dang do chuong (cho voip answer/reject, toi da 45s)
+[2026-12-23 06:20:18 CH] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-23 06:20:18 CH] LP: voip act=ring_ring ts=***4816 tuoi=2s params=co uidN=co
+[2026-12-23 06:20:18 CH] WS: control act_type=voip act=ring_ring dang=so/len9 keys=act_type,act,data
+[2026-12-23 06:20:18 CH] LP: poll #5 ok kieu=30 lastActionId=***2545 qs={14:***9220,17:***3338,18:***5300,19:***2491,20:***5807,4:***2545,5:***9220,603_0:***9220,603_1:***9220,604_0:***9220} controls=1 voip=1 khac={}
+[2026-12-23 06:20:18 CH] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-23 06:20:18 CH] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-23 06:20:18 CH] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-23 06:20:18 CH] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-23 06:20:18 CH] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-23 06:20:18 CH] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-23 06:20:18 CH] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-23 06:20:18 CH] CALL WS: voip act=ring_ring caller=co nhom=khong dang=so/len9 video=NO
+[2026-12-23 06:20:18 CH] CALL WS: nhan act=ring_ring dang=so/len9 nhom=khong
+[2026-12-23 06:20:18 CH] CALL WS: ring_ring ve duoc (dang=so/len9) — WS dang song luc nay; answer cung ve duoc qua duong WS nay
+[2026-12-23 06:20:21 CH] LP: voip act=answer ts=***4818 tuoi=3s params=co uidN=co
+[2026-12-23 06:20:21 CH] LP: poll #6 ok kieu=30 lastActionId=***2545 qs={14:***9220,17:***3338,18:***5300,19:***2491,20:***4258,4:***2545,5:***9220,603_0:***9220,603_1:***9220,604_0:***9220} controls=1 voip=1 khac={}
+[2026-12-23 06:20:21 CH] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-23 06:20:21 CH] WS: control act_type=voip act=answer dang=so/len9 keys=act_type,act,data
+[2026-12-23 06:20:21 CH] CALL: phan biet thoai/video [WS] ext.callType params=0 top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=YES -> chot THOAI theo extendData.callType=0(khong bang chung video chac khac)
+[2026-12-23 06:20:21 CH] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-23 06:20:21 CH] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-23 06:20:21 CH] CALL-DIAG [WS] extendData params{jsonstr{callType=0,fromNoti=0,gccAudio=0,gccMode=0,gccSVLR=0,negoVidQual=1,newZrtc=1,p2p=arr[2],packetMode=2,platform=1,sP2P=0,serverAddr=arr[1],spTcp=0,srtcp=0,srtpMode=0,supportCallBusy=1,supportHevcDecode=0,tpType=0,uptime=107,video=codec}} top{-}
+[2026-12-23 06:20:21 CH] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-23 06:20:21 CH] CALL-DIAG [WS] invite-flags supportCallBusy params=1 top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-23 06:20:21 CH] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo extendData.callType=0(khong bang chung video chac khac))
+[2026-12-23 06:20:21 CH] CALL WS: voip act=answer caller=co nhom=khong dang=so/len9 video=NO
+[2026-12-23 06:20:21 CH] CALL WS: nhan act=answer dang=so/len9 nhom=khong
+[2026-12-23 06:20:21 CH] CALL: answer that dang=so/len9 status=0 khoaData=ts,uidN,params,status,uidFrom,callId,codec
+[2026-12-23 06:20:21 CH] CALL: doi phuong DA NGHE (dang=so/len9) — gui answerack, bat audio (ZRTC da noi tu truoc invite)
+[2026-12-23 06:20:21 CH] CALL: answerack (408) callee=***3853 dang=so/len9
+[2026-12-23 06:20:21 CH] CALL-VIDEO: gui conf isOnCam=0 isOnMic=1 (dang=so/len9)
+[2026-12-23 06:20:21 CH] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-23 06:20:21 CH] WS: control act_type=voip act=mute_audio dang=so/len9 keys=act_type,act,data
+[2026-12-23 06:20:21 CH] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-23 06:20:21 CH] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-23 06:20:21 CH] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-23 06:20:21 CH] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-23 06:20:21 CH] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-23 06:20:21 CH] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-23 06:20:21 CH] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-23 06:20:21 CH] CALL WS: voip act=mute_audio caller=co nhom=khong dang=so/len9 video=NO
+[2026-12-23 06:20:21 CH] LP: voip act=mute_audio ts=***4818 tuoi=3s params=co uidN=co
+[2026-12-23 06:20:21 CH] LP: poll #7 ok kieu=30 lastActionId=***2545 qs={14:***9220,17:***3338,18:***5300,19:***2491,20:***7486,4:***2545,5:***9220,603_0:***9220,603_1:***9220,604_0:***9220} controls=1 voip=1 khac={}
+[2026-12-23 06:20:21 CH] CALL-RAW: goi tho #33 kind=2 transport=udp candidate=0 len=48 PT=112 audioTho=1 videoTho=0 rtcpTho=0 controlTho=32 la=0
+[2026-12-23 06:20:21 CH] CALL-MEDIA: goi audio dau tien len=47 byte0=0x80 PT=112
+[2026-12-23 06:20:21 CH] CALL-MEDIA: nhan audio RTP dau tien tu doi phuong
+[2026-12-23 06:20:21 CH] CALL-AUDIO: jitter buffer RESYNC — goi ve vuot truoc 17, nhay toi seq=20771
+[2026-12-23 06:20:22 CH] CALL-AUDIO: jitter buffer RESYNC — goi ve vuot truoc 17, nhay toi seq=20788
+[2026-12-23 06:20:22 CH] CALL-AUDIO: da chay (VoiceProcessingIO 16kHz mono, Opus 24kbps, ssrc=***6108)
+[2026-12-23 06:20:22 CH] ZRTC: setVideoEnabled=0 (control media-state/video gui ngay)
+[2026-12-23 06:20:22 CH] CALL-MEDIA: audio da bat (thoai)
+[2026-12-23 06:20:22 CH] CALL-AUDIO: mic render chay (inNumberFrames=256/lan goi)
+[2026-12-23 06:20:22 CH] CALL: answerack OK: 
+[2026-12-23 06:20:22 CH] CALL WS: nhan act=mute_audio dang=so/len9 nhom=khong
+[2026-12-23 06:20:22 CH] CALL: voip act=mute_audio chua xu ly (dang=so/len9) khoaData=ts,uidN,params,status,uidFrom,callId,codec — chi log
+[2026-12-23 06:20:22 CH] CALL-MEDIA: gui audio RTP dau tien len relay
+[2026-12-23 06:20:22 CH] CALL-VIDEO: conf tra error_code=0
+[2026-12-23 06:20:22 CH] ZRTC: setVideoEnabled=0 (control media-state/video gui ngay)
+[2026-12-23 06:20:24 CH] CALL-MEDIA: thong ke audio tx=99 rx=141 PHAT=100 mic=124 (loi mic 0) underrun=0 renderLoi=0 jbGap=6 | video ve 0 goi / giai 0 khung / hien 0 / bo 0 | RAM 22.0 MB | tho raw=184 audioTho=141 videoTho=0 rtcpTho=0 controlTho=40 la=3 PTcuoi=112 (dang=so/len9)
+[2026-12-23 06:20:24 CH] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-23 06:20:24 CH] WS: control act_type=voip act=end_call dang=so/len9 keys=act_type,act,data
+[2026-12-23 06:20:24 CH] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-23 06:20:24 CH] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-23 06:20:24 CH] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-23 06:20:24 CH] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-23 06:20:24 CH] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-23 06:20:24 CH] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-23 06:20:24 CH] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-23 06:20:24 CH] CALL WS: voip act=end_call caller=co nhom=khong dang=so/len9 video=NO
+[2026-12-23 06:20:24 CH] CALL WS: nhan act=end_call dang=so/len9 nhom=khong
+[2026-12-23 06:20:24 CH] CALL: doi phuong ket thuc (act=end_call) dang=so/len9 trangThai=active daNghe=3.9s khoaData=ts,uidN,params,status,uidFrom,callId,codec — ghi logendcall status=3
+[2026-12-23 06:20:24 CH] CALL: logendcall (406) lan 1 dang=so/len9 status=3 role=1 duration=0s
+[2026-12-23 06:20:24 CH] LP: voip act=end_call ts=***4822 tuoi=2s params=co uidN=co
+[2026-12-23 06:20:24 CH] LP: voip cancel FRESH -> xu ly goi nho (dang=so/len9 act=end_call tuoi=2s)
+[2026-12-23 06:20:24 CH] LP: poll #8 ok kieu=30 lastActionId=***2545 qs={14:***9220,17:***3338,18:***5300,19:***2491,20:***0162,4:***2545,5:***9220,603_0:***9220,603_1:***9220,604_0:***9220} controls=1 voip=1 khac={}
+[2026-12-23 06:20:25 CH] CALL: xem truoc cuoc goi: 'Cuộc gọi thoại đi — 3 giây' (thread=***3853 video=NO di daNghe=YES 3s)
+[2026-12-23 06:20:25 CH] CALL: da reset trang thai goi (media/ZRTC/timer/watchdog da dung; man se dong sau 2.5s) — cuoc sau bat dau sach
+[2026-12-23 06:20:25 CH] CALL: ket thuc (goi di) dang=so/len9 ly do=end_call | media: tx=135 rx=159 PHAT=136 mic=169 (loi mic 0) video ve 0 goi / giai 0 khung | tho raw=205 audioTho=159 videoTho=0 rtcpTho=0 PTcuoi=112
+[2026-12-23 06:20:25 CH] CALL WS: nhan act=end_call dang=so/len9 nhom=khong
+[2026-12-23 06:20:25 CH] CALL: act=end_call cho cuoc da ket thuc (dang=so/len9) — bo qua (tranh xu ly trung)
+[2026-12-23 06:20:25 CH] CALL: logendcall dang=so/len9 OK (lan 1)
+[2026-12-23 06:20:25 CH] WS: recv v=1 cmd=502 subCmd=0
+[2026-12-23 06:20:25 CH] WS: cmd 502 subCmd 0 keys=encrypt,data,error_message,error_code dataKeys=groupMsgs,eesession,msgs,pageMsgs,groupSeens,clearUnreads,seens,more,delivereds
+[2026-12-23 06:20:27 CH] CALL: da dong man cuoc goi
+[2026-12-23 06:20:28 CH] CALL: ghi nhan dang callId so/len10 cho cuoc hien tai (tong 1 dang)
+[2026-12-23 06:20:28 CH] CALL: goi di thoai 1-1 -> Bảo Phúc (***3853) dang=so/len10
+[2026-12-23 06:20:28 CH] CALL: da mo man cuoc goi
+[2026-12-23 06:20:28 CH] CALL: requestcall (401) callee=***3853 dang=so/len10 typeRequest=1
+[2026-12-23 06:20:28 CH] CALL: requestcall OK: sessId=co servers=7 rtpIP=171.244.25.121:4200 rtcpIP=171.244.25.121:4200 keys=rtcpIP,id,settings,zrtc_config,protocol,showDebugInfo,rtpIP,ts,status,fromId,fec,servers,video,sessId,msg,changeZRTP,toId
+[2026-12-23 06:20:28 CH] CALL: requestcall ids: fromId=co (u32=0x1a568cb2) toId=co (u32=0x10cb72c3) sessLen=154
+[2026-12-23 06:20:28 CH] CALL: requestcall cfg: protocol=3 changeZRTP={
+    enable = 0;
+    threshold = 5;
+} video={
+    enable = 1;
+} zrtc_config keys=[farEndAgc,audioNack,encodeFpsNormalThreshold,audioEchoLevel,vieSuspendBwKbit,voiceDetect,agcGain,lowMicMinLvl,vieEffectType,audioJitterMax,audioEchoCancellation,agcMode,vieHevcDecoder,audioGainControl,minAudioDelayMs,autoAgc,maxBitrate,FECTimeCheck,jitterOptimize,aecmInternalRouting,frameDropper,audioChannel,fallbackServers,maxDurCheckNoRecord,qpMax,vieHevcEncEnable,selectedServer,keyFrameIntervalMs,lossPkgRatePoor,appLog,vieFastStartPer,gccEarlyCall,bwProfiles,increaseBwStepByStep,increaseBwIntervalMs,hwVideoEncoder,dynamicDevice,agcMaxLevel,codecMaxFps,maxHeight,bweSendSideHighLoss,bweSendSideHighRttMs,srtpKey,autoAgcMaxGain,maxVideoDelayMs,startMicLevel,socketReset,numberAudioDeviceReset,vidBwHoldToInc,videoNack,audioVDLevel,audQualityEst,audioHwEngine,selectServer2Side,audioNoiseSuppression,audioEncodeWorker,hevcCoef,maxWidth,bweSendSideLowRttMs,audioHighPassFilter,audioVoiceDetection,vidBwHldToIncThreshold,audFECTP,maxFT,vieMaxDecodeTimeMs,h264Decoder,mobileNwMaxBitrate,newRating,audioBitrate,audioFastAccelarate,startupBitrate,opusComplex,lowMicMaxLvl,minVideoDelayMs,nwPipe,x264Preset,numSelectedServer,maxPacketSize,startAudioInConnecting,audioNSLevel,audioEchoRouting,gccMode,qpMin,vidBweMinResetMs,selectedServerNum,checkLevelNoRecord,aecForMobile,supportTCP,preConnectExpire,encodeMaxReset,minBitrate,durationCheckNoReportSec,audioDeviceLayer,poorSignalTime,audioEngine,maxAudioDelayMs,micSource,timebaseEncoding,decreaseBwIntervalMs,audioSampleRate,bweSendSideLowLoss,calcAudQuality,timeCheckNoRecord,cacheType,gccAudio,feedFpsToBwe,partnerIP,zone,turnOffCameraBadNw,checkLevelAudioDeviceReset,renderFpsLow] settings keys=[checkTimeOut,rangeRating,sizeEchoBeforeCall,periodEchoBeforeCall,voipFTimeWifi,p2pCheckPkgRec,p2pReNegotiate,congestThreshold,voipFTime3G,rangeRemoteRating,logDebug,supportDetectCongestion,echoLossThreshold,dynamicFptime,p2p,dynamicBitrate,supportResumeCall,ping,voipResetTime,checkPkgRec,echoLossIncallThreshold,fromNoti,rangeRtt,supportCallBusy,checkPkgSent,traceroute]
+[2026-12-23 06:20:28 CH] CALL: zrtc_config: forceTCP=- supportTCP=0 protocol=- useTCP=- tcpPort=- enableTCP=- enableTcp=- enableChangeZRTP=-
+[2026-12-23 06:20:28 CH] ZRTC: join params dang=so/len10 callIdSo=co sessLen=154 callee=NO video=NO
+[2026-12-23 06:20:28 CH] ZRTC: dang noi relay (8 candidates, goi di, thoai) dang=so/len10
+[2026-12-23 06:20:28 CH] ZRTC: bat dau noi (7 candidates, thoai, timeout 4000ms)
+[2026-12-23 06:20:28 CH] CALL-RAW: goi tho #1 kind=1 transport=udp candidate=0 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=1 la=0
+[2026-12-23 06:20:28 CH] ZRTC: da noi relay (udp candidate 0/7 171.244.25.121:4200, sau join 24ms, resCode loi 0 x0, localUdpPort=60732 publicP2P=KHONG)
+[2026-12-23 06:20:28 CH] ZRTC: VIDEO duong truyen 2.3.22 ‚Äî chot relay candidate 0/7 (udp), dong transport con lai ngay
+[2026-12-23 06:20:28 CH] CALL: ZRTC DA NOI (udp) candidate=0/7 relayDaChon=co dang=so/len10 sauInvite=-1ms prejoinLuot=0 localUdpPort=60732 publicP2P=KHONG
+[2026-12-23 06:20:28 CH] CALL-RAW: goi tho #2 kind=1 transport=udp candidate=3 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=2 la=0
+[2026-12-23 06:20:28 CH] CALL: request (416) invite callee=***3853 dang=so/len10 session=co
+[2026-12-23 06:20:28 CH] CALL-RAW: goi tho #3 kind=1 transport=udp candidate=5 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=3 la=0
+[2026-12-23 06:20:28 CH] CALL-RAW: goi tho #4 kind=1 transport=udp candidate=0 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=4 la=0
+[2026-12-23 06:20:28 CH] CALL-RAW: goi tho #5 kind=1 transport=udp candidate=3 len=33 PT=-1 audioTho=0 videoTho=0 rtcpTho=0 controlTho=5 la=0
+[2026-12-23 06:20:29 CH] CALL: invite OK — doi phuong dang do chuong (cho voip answer/reject, toi da 45s)
+[2026-12-23 06:20:29 CH] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-23 06:20:29 CH] WS: control act_type=voip act=ring_ring dang=so/len10 keys=act_type,act,data
+[2026-12-23 06:20:29 CH] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-23 06:20:29 CH] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-23 06:20:29 CH] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-23 06:20:29 CH] CALL-DIAG [WS] extendData params{-} top{-}
+[2026-12-23 06:20:29 CH] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-23 06:20:29 CH] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-23 06:20:29 CH] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-23 06:20:29 CH] CALL WS: voip act=ring_ring caller=co nhom=khong dang=so/len10 video=NO
+[2026-12-23 06:20:29 CH] CALL WS: nhan act=ring_ring dang=so/len10 nhom=khong
+[2026-12-23 06:20:29 CH] CALL WS: ring_ring ve duoc (dang=so/len10) — WS dang song luc nay; answer cung ve duoc qua duong WS nay
+[2026-12-23 06:20:29 CH] LP: voip act=ring_ring ts=***4826 tuoi=3s params=co uidN=co
+[2026-12-23 06:20:29 CH] LP: poll #9 ok kieu=30 lastActionId=***2545 qs={14:***9220,17:***3338,18:***5300,19:***2491,20:***0102,4:***2545,5:***9220,603_0:***9220,603_1:***9220,604_0:***9220} controls=1 voip=1 khac={}
+[2026-12-23 06:20:31 CH] WS: recv v=1 cmd=601 subCmd=0
+[2026-12-23 06:20:31 CH] WS: control act_type=voip act=answer dang=so/len10 keys=act_type,act,data
+[2026-12-23 06:20:31 CH] CALL: phan biet thoai/video [WS] ext.callType params=- top=- audioCh params=- top=- audioBr params=- top=- audioSr params=- top=- typeRequest=- calltype=- zrtc.callType params=- top=- video.enable params=- top=- zrtc.video.enable params=- top=- extCoVideo=NO -> chot THOAI theo mac-dinh-thoai
+[2026-12-23 06:20:31 CH] CALL-DIAG [WS] settings params{-} top{-}
+[2026-12-23 06:20:31 CH] CALL-DIAG [WS] video params{-} top{-}
+[2026-12-23 06:20:31 CH] CALL-DIAG [WS] extendData params{str(len0)} top{-}
+[2026-12-23 06:20:31 CH] CALL-DIAG [WS] zrtc_config params{-} top{-}
+[2026-12-23 06:20:31 CH] CALL-DIAG [WS] invite-flags supportCallBusy params=- top=- checkExpire params=- top=- pingInterval params=- top=- authenNoDelay params=- top=- parallelInit params=- top=- extraInfo params{-} top{-}
+[2026-12-23 06:20:31 CH] CALL: duong truyen chot LUONG THOAI duong 2.3.22 (strongVideo=NO, theo mac-dinh-thoai)
+[2026-12-23 06:20:31 CH] CALL WS: voip act=answer caller=co nhom=khong dang=so/len10 video=NO
+[2026-12-23 06:20:31 CH] CALL WS: nhan act=answer dang=so/len10 nhom=khong
+[2026-12-23 06:20:31 CH] CALL: answer status=3 (khong phai bat may) dang=so/len10 — ket thuc ly do reject
+[2026-12-23 06:20:31 CH] CALL: logendcall (406) lan 1 dang=so/len10 status=3 role=1 duration=0s
+[2026-12-23 06:20:31 CH] LP: voip act=answer ts=***4829 tuoi=2s params=co uidN=co
+[2026-12-23 06:20:31 CH] LP: poll #10 ok kieu=30 lastActionId=***2545 qs={14:***9220,17:***3338,18:***5300,19:***2491,20:***6318,4:***2545,5:***9220,603_0:***9220,603_1:***9220,604_0:***9220} controls=1 voip=1 khac={}
+[2026-12-23 06:20:31 CH] CALL: xem truoc cuoc goi: 'Cuộc gọi thoại đi' (thread=***3853 video=NO di daNghe=NO 0s)
+[2026-12-23 06:20:31 CH] CALL: da reset trang thai goi (media/ZRTC/timer/watchdog da dung; man se dong sau 2.5s) — cuoc sau bat dau sach
+[2026-12-23 06:20:31 CH] CALL: ket thuc (goi di) dang=so/len10 ly do=reject | media: tx=0 rx=0 PHAT=0 mic=0 (loi mic 0) video ve 0 goi / giai 0 khung | tho raw=31 audioTho=0 videoTho=0 rtcpTho=0 PTcuoi=0
+[2026-12-23 06:20:31 CH] CALL: logendcall dang=so/len10 OK (lan 1)
+[2026-12-23 06:20:32 CH] WS: recv v=1 cmd=502 subCmd=0
+[2026-12-23 06:20:32 CH] WS: cmd 502 subCmd 0 keys=encrypt,data,error_message,error_code dataKeys=groupMsgs,eesession,msgs,pageMsgs,groupSeens,clearUnreads,seens,more,delivereds
+[2026-12-23 06:20:34 CH] CALL: da dong man cuoc goi
+[2026-12-23 06:20:35 CH] RAM: sau khi cuon chat 23.3 MB (resident)
+[2026-12-23 06:20:36 CH] LIST: dong 0 ten='Bảo Phúc' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 1 ten='Nhóm ***1182' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 2 ten='Chí Tâm' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 3 ten='Nhóm ***5005' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 4 ten='Nhóm ***1657' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 5 ten='An Quyết Auto' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 6 ten='Anh Tài' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 7 ten='Avl' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 8 ten='Avpkl' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 9 ten='Box Android' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 10 ten='Bryan Lee' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 11 ten='Cậu Ba Báo' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 12 ten='Cool ̲light ̲' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 13 ten='Cuong Red Limogreen' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 14 ten='Duy Max' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 15 ten='Dũng Fishing Lure' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 16 ten='Elaine Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 17 ten='Family' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 18 ten='Giặt Sấy' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 19 ten='Gnug' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 20 ten='Gow Trườngdz' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 21 ten='Hoài Sury' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 22 ten='Hoàng Ngọc Gia Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 23 ten='Honghuynh' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 24 ten='Hung Truong' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 25 ten='Huy' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 26 ten='Huynh Van Thang M' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 27 ten='Hữu Lộc' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 28 ten='Joseph' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 29 ten='Khảiii Nguyênn' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 30 ten='Khưn' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 31 ten='Kim Ngân' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 32 ten='Kính Hãng Rá Rẻ' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 33 ten='L Hữu Nghĩa' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 34 ten='Lăng Gia Bảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 35 ten='Le Duc Thuan' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 36 ten='Lh' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 37 ten='Linh Le' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 38 ten='Mary Grace' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 39 ten='Minh Đức' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 40 ten='Ngô Hoàng sinh' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 41 ten='Ngọc Anh' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 42 ten='Ngọc Thảo' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 43 ten='Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 44 ten='Nguyenthanhduy' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 45 ten='Nguyễn Bá Tài' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 46 ten='Nguyễn Duy' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 47 ten='Nguyễn gia Thống' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 48 ten='Nguyễn Hoàng Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 49 ten='Nguyễn Hòa' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 50 ten='Nguyễn Khánh Duy' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 51 ten='Nguyễn Lễ' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 52 ten='Nguyễn Luân' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 53 ten='Nguyễn Phước Thuận' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 54 ten='Nguyễn Quốc Khánh' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 55 ten='Nguyễn Quốc Thái' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 56 ten='Nguyễn Thành Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 57 ten='Nguyễn Tình' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 58 ten='Nguyễn Văn Sáu' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 59 ten='Nguyễn Đức Trọng' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 60 ten='Người Con Phi Yàng' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 61 ten='Nhân Hồ Milo' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 62 ten='Ống Gió Vina' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 63 ten='Pé Munnn' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 64 ten='Phan Anh Solar' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 65 ten='Phan Điền' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 66 ten='Phạm Mạnh' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 67 ten='Phạm Tiến Dũng' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 68 ten='Phong' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 69 ten='Phong Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 70 ten='Phú Huy' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 71 ten='Phúc Huỳnh' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 72 ten='Quang Thọ' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 73 ten='Quách Minh Hiếu' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 74 ten='Sachin' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 75 ten='Sang Văn' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 76 ten='Silas' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 77 ten='Sky' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 78 ten='Sơn Lưu' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 79 ten='Tan Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 80 ten='Thanh Bình' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 81 ten='Thảo Vy' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 82 ten='Thượng Công Trực' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 83 ten='Tiến Phúc' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 84 ten='Trang' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 85 ten='Trần Thanh Tâm Khánh Mụn' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 86 ten='Tri Nguyen' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 87 ten='Triều Audio Hàng Tuyển Hcm' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 88 ten='Trình Phan' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 89 ten='Trọng Nguyễn' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 90 ten='Trung An' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 91 ten='Trường Huy' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 92 ten='Tt Huy' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 93 ten='Tuan Vu' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 94 ten='Tú Ka' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 95 ten='Tuấn' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 96 ten='Tuấn Vĩnh' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 97 ten='Tường' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 98 ten='Vinphuc' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 99 ten='Vĩ Uyên' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 100 ten='Zalo' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 101 ten='Đào Minh Thành' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 102 ten='Đăng Kiên' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 103 ten='Đạt' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 104 ten='Đinh Dược' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:36 CH] LIST: dong 105 ten='Đoàn Nguyễn Thanh Hiền' xemtruoc='<bo-xem-truoc>'
+[2026-12-23 06:20:40 CH] CHAT: mo doan thread=***4695 ten='Chí Tâm' (uid minh=***6606)
+[2026-12-23 06:20:40 CH] WS: xin lich su cu (cmd 510) thread=***4695 reqId=req_7
+[2026-12-23 06:20:40 CH] CHAT: tin 0 sender='Chí Tâm' (uidFrom=***4695 isMine=NO)
+[2026-12-23 06:20:40 CH] CHAT: tin 1 sender='Chí Tâm' (uidFrom=***4695 isMine=NO)
+[2026-12-23 06:20:40 CH] CHAT: tin 2 sender='Chí Tâm' (uidFrom=***4695 isMine=NO)
+[2026-12-23 06:20:40 CH] CHAT: hien thread=***4695 ten='Chí Tâm' soTin=5 tinDau='[Tin nhắn đính kèm]'
+[2026-12-23 06:20:40 CH] WS: recv v=1 cmd=510 subCmd=1
+[2026-12-23 06:20:40 CH] CHAT: mo hoi thoai xong sau 101ms — tong 5 tin, hien 5 tin gan nhat
+[2026-12-23 06:20:40 CH] WS: lich su cu 1-1: 11 tin
+[2026-12-23 06:20:40 CH] HIST: response 510/511 reqId=(1 request duy nhat) -> thread=***4695 (dang cho: 1)
+[2026-12-23 06:20:40 CH] Chat: lich su cu da gop: 5 tin (thread ***4695, them 0 moi, dinh tuyen 1 tin ve dung thread, bo 5 tin khong ro thread)
+[2026-12-23 06:20:40 CH] WS: da nhan lich su cu: 11 tin (thread ***4695)
+[2026-12-23 06:20:40 CH] CHAT: avatar hien thi (co URL, tu cache, uid thu 1 trong phien chat)
+[2026-12-23 06:20:43 CH] RAM: sau khi cuon chat 24.2 MB (resident)
+[2026-12-23 06:20:45 CH] AUDIO-BG: bat som luc sap xuong nen (willResignActive, app van foreground)
+[2026-12-23 06:20:46 CH] WS: recv v=1 cmd=2 subCmd=1
+[2026-12-23 06:20:46 CH] WS: cmd 2 subCmd 1 chua xu ly — bo qua
+[2026-12-23 06:20:46 CH] AUDIO-BG: bat audio im lang o nen (silence.wav 1s lap lai, volume=0.0, play=OK)
+[2026-12-23 06:20:46 CH] LP: poll #11 het 15s khong co event (long-poll timeout binh thuong) kieu=30 — poll lai ngay
+[2026-12-23 06:20:46 CH] DIAG-VOIP xuong nen: appState=2 | backgroundTimeRemaining=(lon — chua tinh)
+[2026-12-23 06:20:46 CH] VOIP: setKeepAliveTimeout 600s -> OK
+[2026-12-23 06:20:46 CH] DIAG-VOIP dang ky keep-alive: timeout=600 | isMainThread=YES | tra ve=YES | UIBackgroundModes=[voip,audio] | ket luan so bo=OK
+[2026-12-23 06:20:46 CH] VOIP-SOCKET prune: 0 socket chet (adopted=1)
+[2026-12-23 06:20:46 CH] AUDIO-BG: khong bat (congTac=BAT, dangGoi=khong, dangPhat=co)
+[2026-12-23 06:20:46 CH] App xuong nen — gui log
