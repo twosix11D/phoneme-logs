@@ -1014,3 +1014,225 @@
 [2026-12-25 02:18:13] hls fetch HTTP 403 range 972452-1133911 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204726
 [2026-12-25 02:18:13] hls fetch HTTP 403 range 18397888-20355977 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=298 ip=2402:800:6347:d445:15f6:... exp=1798204726
 [2026-12-25 02:18:13] resign active: thao video layer, giu audio nen
+[2026-12-25 02:18:13] app vao nen v1.17.42: phatNen=BAT (bg task chua co)
+[2026-12-25 02:18:14] vao nen — background task bat dau (phat am thanh tiep tuc)
+[2026-12-25 02:18:14] vao nen v1.17.42: video rate=1.00 audio rate=-1.00 userPaused=NO hls=YES pip=khong (phat nen BAT — khong pause)
+[2026-12-25 02:18:14] hls audio 403 het thang phuc hoi fragment 972452-1133911 — bo chunk, KHONG giet session
+[2026-12-25 02:18:14] hls 403 WALL fragment 18397888-20355977 (lien tiep 1 grace=NO) — rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=298 ip=2402:800:6347:d445:15f6:... exp=1798204726
+[2026-12-25 02:18:14] hls session 18 DEAD (403 wall) — khong tai them fragment
+[2026-12-25 02:18:15] hls session dead (YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn...) — retry cung duong (q=0 itag=298)
+[2026-12-25 02:18:15] playback FAILED/STALL 1-DUONG q=0 itag=298 client=VISIONOS err=TubePro/21 YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn... retry=0/3 tai 9.0s
+[2026-12-25 02:18:15] 1-DUONG retry 1/3 cung q=0 tai 9.0s — khong ha nac, khong doi duong
+[2026-12-25 02:18:15] hls NEN: yeu cau segment 11 session 18
+[2026-12-25 02:18:15] build q=0 1-DUONG HLS itag=298 client=VISIONOS
+[2026-12-25 02:18:15] build q=0 HLS remux itag=298 audio=a140 c=VISIONOS (thu duong TS truoc)
+[2026-12-25 02:18:15] hls open OK session=19 video segs=270 audio segs=152 duration=1511.3s vTimescale=60000 aTimescale=44100
+[2026-12-25 02:18:15] HLS open OK q=0 playlist=http://127.0.0.1:18090/19/p.m3u8
+[2026-12-25 02:18:15] SABR: stream client VISIONOS — 1 duong HLS range thang, khong gan SABR ANDROID
+[2026-12-25 02:18:15] crumb: handover xong — HLS session 19 q=0 at 9.0s
+[2026-12-25 02:18:15] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 9.0s)
+[2026-12-25 02:18:15] hls seek note session 19 target 9.0s seg 1 gen 1 — warm dich+dich+1
+[2026-12-25 02:18:15] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 9.0s)
+[2026-12-25 02:18:15] seek grace: tiep tuc dich 9.0s sau rebuild/fallback (q=0 hls=YES retry=0)
+[2026-12-25 02:18:16] donate-popup: chua toi moc 5 tieng — khong hien
+[2026-12-25 02:18:16] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=0 itag=298 hls=YES)
+[2026-12-25 02:18:17] nen+3s: state=0 bgConLai=-1s
+[2026-12-25 02:18:17] proxy HLS write client-ngat (errno=32) x1 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-25 02:18:17] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=0 itag=298 hls=YES)
+[2026-12-25 02:18:17] seek grace ket thuc (completion + buffer dich san sang) dich 9.0s cur 6.9s — resume, guard stall 20s
+[2026-12-25 02:18:19] hls NEN: tra segment 7 (1948432 byte)
+[2026-12-25 02:18:19] hls NEN: yeu cau segment 8 session 19
+[2026-12-25 02:18:19] app vao nen v1.17.42: phatNen=BAT (bg task chua co)
+[2026-12-25 02:18:19] vao nen — background task bat dau (phat am thanh tiep tuc)
+[2026-12-25 02:18:19] vao nen v1.17.42: video rate=0.00 audio rate=-1.00 userPaused=YES hls=YES pip=khong (phat nen BAT — khong pause)
+[2026-12-25 02:18:19] [log-upload] HTTP 200 {"ok":true,"path":"logs/iPad3-4/T1798193696.txt","sha":"c9320ac1c9012c49846f860df1f9a04b1760c83f"}
+[2026-12-25 02:18:19] hls NEN: tra segment 8 (1804048 byte)
+[2026-12-25 02:18:21] nen+1s player: video rate=0.00 audio rate=-1.00 pip=TAT audioSession=song
+[2026-12-25 02:18:21] hls NEN: yeu cau segment 9 session 19
+[2026-12-25 02:18:21] hls NEN: tra segment 9 (2644220 byte)
+[2026-12-25 02:18:21] hls fetch HTTP 403 range 972452-1133911 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204718
+[2026-12-25 02:18:21] hls NEN: yeu cau segment 10 session 19
+[2026-12-25 02:18:22] hls 403 — dang lay link /player moi cho KwEhZfi3mRE
+[2026-12-25 02:18:22] fetchStreams KwEhZfi3mRE: LUOT 1/8 VISIONOS (VD=CgtFeTZmZy1u, daDangNhap=NO, pot=-)
+[2026-12-25 02:18:22] hlsManifestUrl CAP NHAT cho KwEhZfi3mRE (duong cuoi D6)
+[2026-12-25 02:18:22] fetchStreams KwEhZfi3mRE: LUOT 1/8 VISIONOS formats=[] hlsManifest=CO
+[2026-12-25 02:18:22] streams: chon audio 'Tiếng Việt gốc' (trackId vi.4, cach vung-140, vung vi)
+[2026-12-25 02:18:22] audio tracks: 4 ban — chon Tiếng Việt gốc (itag 140) | Tiếng Anh (US)(139), Tiếng Việt gốc(139, default), Tiếng Anh (US)(140), Tiếng Việt gốc(140, default)
+[2026-12-25 02:18:22] fetchStreams KwEhZfi3mRE: giu vodHlsFallback lam nac cuoi
+[2026-12-25 02:18:22] fetchStreams KwEhZfi3mRE: THANH CONG o LUOT 1/8 VISIONOS (sau 1 luot)
+[2026-12-25 02:18:22] hls refreshed video URL itag=298 ip=2402%3A800%3A6347%3Ad445%3A15f6%3Ab385%3A62b1%3Aab11
+[2026-12-25 02:18:22] hls refreshed audio URL a140
+[2026-12-25 02:18:22] hls fetch HTTP 403 range 972452-1133911 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204736
+[2026-12-25 02:18:22] hls 403 — thu host du phong rr2---sn-8pxuuxa-nbo6k.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204736
+[2026-12-25 02:18:22] hls fetch HTTP 403 range 972452-1133911 rr2---sn-8pxuuxa-nbo6k.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204736
+[2026-12-25 02:18:22] hls 403 — bo qua buoc WARP (ham chua len; khong cho bat tay giua luc phat)
+[2026-12-25 02:18:22] hls audio 403 het thang phuc hoi fragment 972452-1133911 — bo chunk, KHONG giet session
+[2026-12-25 02:18:22] hls audio 6 tai loi (HTTP 403) — bo chunk, giu segment
+[2026-12-25 02:18:22] hls NEN: tra segment 10 (2414672 byte)
+[2026-12-25 02:18:22] hls NEN: yeu cau segment 11 session 19
+[2026-12-25 02:18:22] hls fetch HTTP 403 range 18397888-20355977 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=298 ip=2402:800:6347:d445:15f6:... exp=1798204736
+[2026-12-25 02:18:22] hls fetch HTTP 403 range 972452-1133911 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204736
+[2026-12-25 02:18:22] nen+3s: state=2 bgConLai=177s
+[2026-12-25 02:18:22] nen+3s player: video rate=0.00 audio rate=-1.00 pip=TAT audioSession=song
+[2026-12-25 02:18:24] hls audio 403 het thang phuc hoi fragment 972452-1133911 — bo chunk, KHONG giet session
+[2026-12-25 02:18:24] hls 403 WALL fragment 18397888-20355977 (lien tiep 1 grace=NO) — rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=298 ip=2402:800:6347:d445:15f6:... exp=1798204736
+[2026-12-25 02:18:24] hls session 19 DEAD (403 wall) — khong tai them fragment
+[2026-12-25 02:18:24] hls session dead (YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn...) — retry cung duong (q=0 itag=298)
+[2026-12-25 02:18:24] playback FAILED/STALL 1-DUONG q=0 itag=298 client=VISIONOS err=TubePro/21 YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn... retry=1/3 tai 6.9s
+[2026-12-25 02:18:24] 1-DUONG retry 2/3 cung q=0 tai 6.9s — khong ha nac, khong doi duong
+[2026-12-25 02:18:24] build q=0 1-DUONG HLS itag=298 client=VISIONOS
+[2026-12-25 02:18:24] build q=0 HLS remux itag=298 audio=a140 c=VISIONOS (thu duong TS truoc)
+[2026-12-25 02:18:24] nen+10s: state=2 bgConLai=175s
+[2026-12-25 02:18:24] hls open OK session=20 video segs=270 audio segs=152 duration=1511.3s vTimescale=60000 aTimescale=44100
+[2026-12-25 02:18:24] HLS open OK q=0 playlist=http://127.0.0.1:18090/20/p.m3u8
+[2026-12-25 02:18:24] SABR: stream client VISIONOS — 1 duong HLS range thang, khong gan SABR ANDROID
+[2026-12-25 02:18:24] crumb: handover xong — HLS session 20 q=0 at 6.9s
+[2026-12-25 02:18:24] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 6.9s)
+[2026-12-25 02:18:24] hls seek note session 20 target 6.9s seg 1 gen 1 — warm dich+dich+1
+[2026-12-25 02:18:24] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 6.9s)
+[2026-12-25 02:18:24] seek grace: tiep tuc dich 6.9s sau rebuild/fallback (q=0 hls=YES retry=0)
+[2026-12-25 02:18:24] hls NEN: yeu cau segment 0 session 20
+[2026-12-25 02:18:25] hls NEN: tra segment 0 (1385748 byte)
+[2026-12-25 02:18:25] hls NEN: yeu cau segment 1 session 20
+[2026-12-25 02:18:25] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=0 itag=298 hls=YES)
+[2026-12-25 02:18:25] hls NEN: yeu cau segment 0 session 20
+[2026-12-25 02:18:25] hls NEN: tra segment 0 (1385748 byte)
+[2026-12-25 02:18:25] hls NEN: yeu cau segment 1 session 20
+[2026-12-25 02:18:25] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=0 itag=298 hls=YES)
+[2026-12-25 02:18:25] hls NEN: tra segment 1 (2133236 byte)
+[2026-12-25 02:18:25] hls NEN: tra segment 1 (2133236 byte)
+[2026-12-25 02:18:25] hls NEN: yeu cau segment 2 session 20
+[2026-12-25 02:18:25] hls NEN: tra segment 2 (1733924 byte)
+[2026-12-25 02:18:26] hls NEN: yeu cau segment 3 session 20
+[2026-12-25 02:18:26] hls NEN: tra segment 3 (1159960 byte)
+[2026-12-25 02:18:26] hls NEN: yeu cau segment 4 session 20
+[2026-12-25 02:18:26] hls NEN: tra segment 4 (1617740 byte)
+[2026-12-25 02:18:26] hls NEN: yeu cau segment 5 session 20
+[2026-12-25 02:18:27] hls NEN: tra segment 5 (1440644 byte)
+[2026-12-25 02:18:27] hls NEN: yeu cau segment 6 session 20
+[2026-12-25 02:18:27] hls NEN: tra segment 6 (2307324 byte)
+[2026-12-25 02:18:27] hls NEN: yeu cau segment 7 session 20
+[2026-12-25 02:18:27] hls NEN: tra segment 7 (1948432 byte)
+[2026-12-25 02:18:27] hls NEN: yeu cau segment 8 session 20
+[2026-12-25 02:18:28] hls NEN: tra segment 8 (1804048 byte)
+[2026-12-25 02:18:28] hls NEN: yeu cau segment 9 session 20
+[2026-12-25 02:18:29] hls NEN: tra segment 9 (2644220 byte)
+[2026-12-25 02:18:29] hls NEN: yeu cau segment 10 session 20
+[2026-12-25 02:18:29] hls fetch HTTP 403 range 972452-1133911 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204718
+[2026-12-25 02:18:30] nen+10s: state=2 bgConLai=169s
+[2026-12-25 02:18:30] nen+10s player: video rate=0.00 audio rate=-1.00 pip=TAT audioSession=song
+[2026-12-25 02:18:31] hls 403 — dang lay link /player moi cho KwEhZfi3mRE
+[2026-12-25 02:18:31] fetchStreams KwEhZfi3mRE: LUOT 1/8 VISIONOS (VD=CgtFeTZmZy1u, daDangNhap=NO, pot=-)
+[2026-12-25 02:18:31] hlsManifestUrl CAP NHAT cho KwEhZfi3mRE (duong cuoi D6)
+[2026-12-25 02:18:31] fetchStreams KwEhZfi3mRE: LUOT 1/8 VISIONOS formats=[] hlsManifest=CO
+[2026-12-25 02:18:31] streams: chon audio 'Tiếng Việt gốc' (trackId vi.4, cach vung-140, vung vi)
+[2026-12-25 02:18:32] audio tracks: 4 ban — chon Tiếng Việt gốc (itag 140) | Tiếng Anh (US)(139), Tiếng Việt gốc(139, default), Tiếng Anh (US)(140), Tiếng Việt gốc(140, default)
+[2026-12-25 02:18:32] fetchStreams KwEhZfi3mRE: giu vodHlsFallback lam nac cuoi
+[2026-12-25 02:18:32] fetchStreams KwEhZfi3mRE: THANH CONG o LUOT 1/8 VISIONOS (sau 1 luot)
+[2026-12-25 02:18:32] hls refreshed video URL itag=298 ip=2402%3A800%3A6347%3Ad445%3A15f6%3Ab385%3A62b1%3Aab11
+[2026-12-25 02:18:32] hls refreshed audio URL a140
+[2026-12-25 02:18:32] hls fetch HTTP 403 range 972452-1133911 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204745
+[2026-12-25 02:18:32] hls 403 — thu host du phong rr2---sn-8pxuuxa-nbo6k.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204745
+[2026-12-25 02:18:33] hls fetch HTTP 403 range 972452-1133911 rr2---sn-8pxuuxa-nbo6k.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204745
+[2026-12-25 02:18:33] hls 403 — bo qua buoc WARP (ham chua len; khong cho bat tay giua luc phat)
+[2026-12-25 02:18:33] hls audio 403 het thang phuc hoi fragment 972452-1133911 — bo chunk, KHONG giet session
+[2026-12-25 02:18:33] hls audio 6 tai loi (HTTP 403) — bo chunk, giu segment
+[2026-12-25 02:18:33] hls NEN: tra segment 10 (2414672 byte)
+[2026-12-25 02:18:33] hls NEN: yeu cau segment 11 session 20
+[2026-12-25 02:18:33] hls fetch HTTP 403 range 18397888-20355977 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=298 ip=2402:800:6347:d445:15f6:... exp=1798204745
+[2026-12-25 02:18:33] hls fetch HTTP 403 range 972452-1133911 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204745
+[2026-12-25 02:18:34] hls audio 403 het thang phuc hoi fragment 972452-1133911 — bo chunk, KHONG giet session
+[2026-12-25 02:18:34] hls 403 WALL fragment 18397888-20355977 (lien tiep 1 grace=YES) — rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=298 ip=2402:800:6347:d445:15f6:... exp=1798204745
+[2026-12-25 02:18:34] hls segment 11 retry 1/2 sau 0.5s (loi: tai fragment video 11 loi (HTTP 403))
+[2026-12-25 02:18:35] hls fetch HTTP 403 range 18397888-20355977 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=298 ip=2402:800:6347:d445:15f6:... exp=1798204745
+[2026-12-25 02:18:35] hls fetch HTTP 403 range 972452-1133911 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204745
+[2026-12-25 02:18:36] hls 403 WALL fragment 18397888-20355977 (lien tiep 2 grace=YES) — rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=298 ip=2402:800:6347:d445:15f6:... exp=1798204745
+[2026-12-25 02:18:36] hls audio 403 het thang phuc hoi fragment 972452-1133911 — bo chunk, KHONG giet session
+[2026-12-25 02:18:36] hls segment 11 retry 2/2 sau 1.5s (loi: tai fragment video 11 loi (HTTP 403))
+[2026-12-25 02:18:38] hls fetch HTTP 403 range 972452-1133911 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204745
+[2026-12-25 02:18:38] hls fetch HTTP 403 range 18397888-20355977 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=298 ip=2402:800:6347:d445:15f6:... exp=1798204745
+[2026-12-25 02:18:39] hls audio 403 het thang phuc hoi fragment 972452-1133911 — bo chunk, KHONG giet session
+[2026-12-25 02:18:39] hls 403 WALL fragment 18397888-20355977 (lien tiep 3 grace=YES) — rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=298 ip=2402:800:6347:d445:15f6:... exp=1798204745
+[2026-12-25 02:18:39] hls session 20 DEAD (403 wall) — khong tai them fragment
+[2026-12-25 02:18:39] hls session dead (YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn...) — retry cung duong (q=0 itag=298)
+[2026-12-25 02:18:39] playback FAILED/STALL 1-DUONG q=0 itag=298 client=VISIONOS err=TubePro/21 YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn... retry=2/3 tai 6.9s
+[2026-12-25 02:18:39] 1-DUONG retry 3/3 cung q=0 tai 6.9s — khong ha nac, khong doi duong
+[2026-12-25 02:18:39] build q=0 1-DUONG HLS itag=298 client=VISIONOS
+[2026-12-25 02:18:39] build q=0 HLS remux itag=298 audio=a140 c=VISIONOS (thu duong TS truoc)
+[2026-12-25 02:18:39] hls open OK session=21 video segs=270 audio segs=152 duration=1511.3s vTimescale=60000 aTimescale=44100
+[2026-12-25 02:18:40] HLS open OK q=0 playlist=http://127.0.0.1:18090/21/p.m3u8
+[2026-12-25 02:18:40] SABR: stream client VISIONOS — 1 duong HLS range thang, khong gan SABR ANDROID
+[2026-12-25 02:18:40] crumb: handover xong — HLS session 21 q=0 at 6.9s
+[2026-12-25 02:18:40] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 6.9s)
+[2026-12-25 02:18:40] hls seek note session 21 target 6.9s seg 1 gen 1 — warm dich+dich+1
+[2026-12-25 02:18:40] crumb: seek cho — item chua ReadyToPlay, doi KVO (target 6.9s)
+[2026-12-25 02:18:40] seek grace: tiep tuc dich 6.9s sau rebuild/fallback (q=0 hls=YES retry=0)
+[2026-12-25 02:18:40] hls NEN: yeu cau segment 0 session 21
+[2026-12-25 02:18:41] hls NEN: tra segment 0 (1385748 byte)
+[2026-12-25 02:18:41] hls NEN: yeu cau segment 1 session 21
+[2026-12-25 02:18:41] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=0 itag=298 hls=YES)
+[2026-12-25 02:18:41] hls NEN: yeu cau segment 0 session 21
+[2026-12-25 02:18:41] hls NEN: tra segment 0 (1385748 byte)
+[2026-12-25 02:18:42] hls NEN: yeu cau segment 1 session 21
+[2026-12-25 02:18:42] ready: video tracks=0 audio tracks=0 videoSize=0x0 (q=0 itag=298 hls=YES)
+[2026-12-25 02:18:42] hls NEN: tra segment 1 (2133236 byte)
+[2026-12-25 02:18:42] hls NEN: tra segment 1 (2133236 byte)
+[2026-12-25 02:18:42] proxy HLS write client-ngat (errno=32) x2 lan — AVPlayer da dong ket noi (tua/doi video); app khong chet
+[2026-12-25 02:18:42] hls NEN: yeu cau segment 2 session 21
+[2026-12-25 02:18:42] hls NEN: tra segment 2 (1733924 byte)
+[2026-12-25 02:18:42] hls NEN: yeu cau segment 3 session 21
+[2026-12-25 02:18:42] hls NEN: tra segment 3 (1159960 byte)
+[2026-12-25 02:18:42] hls NEN: yeu cau segment 4 session 21
+[2026-12-25 02:18:43] hls NEN: tra segment 4 (1617740 byte)
+[2026-12-25 02:18:43] hls NEN: yeu cau segment 5 session 21
+[2026-12-25 02:18:43] hls NEN: tra segment 5 (1440644 byte)
+[2026-12-25 02:18:43] hls NEN: yeu cau segment 6 session 21
+[2026-12-25 02:18:44] hls NEN: tra segment 6 (2307324 byte)
+[2026-12-25 02:18:44] hls NEN: yeu cau segment 7 session 21
+[2026-12-25 02:18:44] hls NEN: tra segment 7 (1948432 byte)
+[2026-12-25 02:18:44] hls NEN: yeu cau segment 8 session 21
+[2026-12-25 02:18:45] hls NEN: tra segment 8 (1804048 byte)
+[2026-12-25 02:18:45] hls NEN: yeu cau segment 9 session 21
+[2026-12-25 02:18:45] hls NEN: tra segment 9 (2644220 byte)
+[2026-12-25 02:18:46] hls NEN: yeu cau segment 10 session 21
+[2026-12-25 02:18:46] hls fetch HTTP 403 range 972452-1133911 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204718
+[2026-12-25 02:18:47] hls 403 — dang lay link /player moi cho KwEhZfi3mRE
+[2026-12-25 02:18:47] fetchStreams KwEhZfi3mRE: LUOT 1/8 VISIONOS (VD=CgtFeTZmZy1u, daDangNhap=NO, pot=-)
+[2026-12-25 02:18:47] hlsManifestUrl CAP NHAT cho KwEhZfi3mRE (duong cuoi D6)
+[2026-12-25 02:18:47] fetchStreams KwEhZfi3mRE: LUOT 1/8 VISIONOS formats=[] hlsManifest=CO
+[2026-12-25 02:18:47] streams: chon audio 'Tiếng Việt gốc' (trackId vi.4, cach vung-140, vung vi)
+[2026-12-25 02:18:47] audio tracks: 4 ban — chon Tiếng Việt gốc (itag 140) | Tiếng Anh (US)(139), Tiếng Việt gốc(139, default), Tiếng Anh (US)(140), Tiếng Việt gốc(140, default)
+[2026-12-25 02:18:47] fetchStreams KwEhZfi3mRE: giu vodHlsFallback lam nac cuoi
+[2026-12-25 02:18:47] fetchStreams KwEhZfi3mRE: THANH CONG o LUOT 1/8 VISIONOS (sau 1 luot)
+[2026-12-25 02:18:47] hls refreshed video URL itag=298 ip=2402%3A800%3A6347%3Ad445%3A15f6%3Ab385%3A62b1%3Aab11
+[2026-12-25 02:18:47] hls refreshed audio URL a140
+[2026-12-25 02:18:47] hls fetch HTTP 403 range 972452-1133911 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204761
+[2026-12-25 02:18:47] hls 403 — thu host du phong rr2---sn-8pxuuxa-nbo6k.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204761
+[2026-12-25 02:18:47] hls fetch HTTP 403 range 972452-1133911 rr2---sn-8pxuuxa-nbo6k.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204761
+[2026-12-25 02:18:47] hls 403 — bo qua buoc WARP (ham chua len; khong cho bat tay giua luc phat)
+[2026-12-25 02:18:47] hls audio 403 het thang phuc hoi fragment 972452-1133911 — bo chunk, KHONG giet session
+[2026-12-25 02:18:47] hls audio 6 tai loi (HTTP 403) — bo chunk, giu segment
+[2026-12-25 02:18:47] hls NEN: tra segment 10 (2414672 byte)
+[2026-12-25 02:18:47] hls NEN: yeu cau segment 11 session 21
+[2026-12-25 02:18:47] hls fetch HTTP 403 range 18397888-20355977 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=298 ip=2402:800:6347:d445:15f6:... exp=1798204761
+[2026-12-25 02:18:47] hls fetch HTTP 403 range 972452-1133911 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204761
+[2026-12-25 02:18:48] hls audio 403 het thang phuc hoi fragment 972452-1133911 — bo chunk, KHONG giet session
+[2026-12-25 02:18:48] hls 403 WALL fragment 18397888-20355977 (lien tiep 1 grace=YES) — rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=298 ip=2402:800:6347:d445:15f6:... exp=1798204761
+[2026-12-25 02:18:48] hls segment 11 retry 1/2 sau 0.5s (loi: tai fragment video 11 loi (HTTP 403))
+[2026-12-25 02:18:49] hls fetch HTTP 403 range 18397888-20355977 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=298 ip=2402:800:6347:d445:15f6:... exp=1798204761
+[2026-12-25 02:18:49] hls fetch HTTP 403 range 972452-1133911 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204761
+[2026-12-25 02:18:50] hls 403 WALL fragment 18397888-20355977 (lien tiep 2 grace=YES) — rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=298 ip=2402:800:6347:d445:15f6:... exp=1798204761
+[2026-12-25 02:18:50] hls audio 403 het thang phuc hoi fragment 972452-1133911 — bo chunk, KHONG giet session
+[2026-12-25 02:18:50] hls segment 11 retry 2/2 sau 1.5s (loi: tai fragment video 11 loi (HTTP 403))
+[2026-12-25 02:18:52] hls fetch HTTP 403 range 972452-1133911 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=140 ip=2402:800:6347:d445:15f6:... exp=1798204761
+[2026-12-25 02:18:52] hls fetch HTTP 403 range 18397888-20355977 rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=298 ip=2402:800:6347:d445:15f6:... exp=1798204761
+[2026-12-25 02:18:53] hls audio 403 het thang phuc hoi fragment 972452-1133911 — bo chunk, KHONG giet session
+[2026-12-25 02:18:53] hls 403 WALL fragment 18397888-20355977 (lien tiep 3 grace=YES) — rr2---sn-8pxuuxa-nbo6e.googlevideo.com itag=298 ip=2402:800:6347:d445:15f6:... exp=1798204761
+[2026-12-25 02:18:53] hls session 21 DEAD (403 wall) — khong tai them fragment
+[2026-12-25 02:18:53] hls session dead (YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn...) — retry cung duong (q=0 itag=298)
+[2026-12-25 02:18:53] playback FAILED/STALL 1-DUONG q=0 itag=298 client=VISIONOS err=TubePro/21 YouTube chặn luồng này (lỗi 403 sau nhiều lần thử), đang chuyển xuống chất lượng thấp hơn... retry=3/3 tai 6.9s
+[2026-12-25 02:18:53] 1-DUONG het 3 retry q=0 itag=298 — bao loi + Thu lai, khong cascade
+[2026-12-25 02:18:54] gian doan am thanh BAT DAU - video rate=-1.00 (cho het gian doan)
+[2026-12-25 02:18:54] gian doan am thanh BAT DAU - video rate=0.00 (cho het gian doan)
+[2026-12-25 02:21:58] background task het han — dung tai nen
+[2026-12-24 23:24:29] background task re-arm lan 1 (phat nen van BAT)
